@@ -494,6 +494,15 @@ now i got an oss mbsd framework to play around
 Oh...and i havent forgot about beam theory nor FEM
 
 See where this is going?
+<!-- 
+https://youtube.com/shorts/s-dV6CwVYxc -->
+
+{{< youtube "s-dV6CwVYxc" >}}
+
+
+{{< callout type="info" >}}
+PyVision have been a great discovery
+{{< /callout >}}
 
 #### tts and stt
 
