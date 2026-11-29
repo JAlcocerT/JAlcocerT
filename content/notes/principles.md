@@ -1,8 +1,8 @@
 ---
-title: "PocketBase auth keeps identity close to app data"
-date: 2025-08-23
-tags: ["pocketbase", "authentication", "sqlite", "saas"]
-description: "PocketBase fits small apps when authentication, user records, and applic
+title: "Simple principles that work everywhere"
+date: 2026-11-29
+tags: ["principles", "pareto", "productivity", "physics"]
+description: "A short list of portable principles: Pareto, Parkinson's law and validated physics checks."
 ---
 
 
