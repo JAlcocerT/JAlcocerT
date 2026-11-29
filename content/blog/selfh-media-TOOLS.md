@@ -130,7 +130,7 @@ services:
       - TZ=Europe/Madrid
       - WEBUI_PORT=6011
     volumes:
-      - "/home/Docker/qbittorrent/config:/config"
+      - "/home/docker/qbittorrent/config:/config"
       - "/home/jalcocert/Downloads:/downloads"
     ports:
       - 6081:6881
@@ -164,7 +164,7 @@ services:
       - PGID=1000
       - TZ=Etc/UTC
     volumes:
-      - "/home/Docker/radarr/config:/config"
+      - "/home/docker/radarr/config:/config"
     ports:
       - 7878:7878
     restart: unless-stopped

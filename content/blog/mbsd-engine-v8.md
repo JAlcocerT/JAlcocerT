@@ -191,3 +191,13 @@ You only need 3D once you stop characterizing the **source** and start simulatin
 
 **With the W12 and W16 mentioned in the roadmap, are you planning to incorporate "Master and Articulated" rod geometry, or will you treat them as 3/4-bank versions of the current shared-pin logic?** (The latter is usually enough for inertial source-characterization!)
 
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

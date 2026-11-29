@@ -358,3 +358,13 @@ Tighter curve: smaller $R$, larger $\kappa$
 The formula (Frenet-Serret):
 
 $$\kappa = \frac{x'y'' - y'x''}{(x'^2 + y'^2)^{3/2}}$$
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

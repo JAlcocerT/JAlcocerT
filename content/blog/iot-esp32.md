@@ -913,3 +913,13 @@ def tick_timer(timer):
     alph.set_digit(int(t2*100),2);
 timer1.init(freq=2,mode=Timer.PERIODIC,callback=tick_timer)
 ```
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

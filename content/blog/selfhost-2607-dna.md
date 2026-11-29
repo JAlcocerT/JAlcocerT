@@ -276,9 +276,6 @@ Plus...the hard tech part...is [cooked for a while now](https://jalcocert.github
 
 It helps users search, explore, and manage Fabric items like lakehouses, warehouses, reports, and pipelines across workspaces.
 
-[learn.microsoft](https://learn.microsoft.com/en-us/fabric/governance/onelake-catalog-overview)
-
-Key Features
 
 It offers an **Explore tab** for browsing with filters (domains, tags, endorsements, item types), rich metadata (descriptions, schemas, lineage, permissions), and direct actions like querying or analyzing items.
 
@@ -1076,6 +1073,9 @@ Databricks emphasizes data engineering and unified analytics beyond notebooks, w
 I tinkered with maps [earlier this year](https://jalcocert.github.io/JAlcocerT/geo-maps-and-data/#geo-from-r-to-py)
 
 And recently made [a reloaded version](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/)
+
+This time, around **GeoGIS**:
+
 
 <!-- {{< youtube "K9aOr2y4J5s" >}} -->
 

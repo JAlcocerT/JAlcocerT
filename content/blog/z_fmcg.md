@@ -29,47 +29,7 @@ These are products that have a high turnover rate and are sold quickly at a rela
 
 Examples include food and beverages, toiletries, and cleaning supplies.
 
-Logistics for FMCG is a specialized field that focuses on getting these products from the manufacturer to the consumer as efficiently as possible.
-
-> Nielsen is a global leader in market research, providing data and insights into consumer behavior.
-
->> *The Science of whats next*
-
-Their primary clients are the very companies that make and sell FMCG products.
-
-Based on the nature of Nielsen's business they can provide time-series databases: *The Users were likely FMCG brand managers, marketing managers, and sales leaders, as well as their internal data/BI teams.*
-
-Here's why:
-
-* **Time-Series Data:** This type of data is a sequence of data points indexed in time. For FMCG, this is absolutely crucial.
-
-It's how you track **sales trends over time**, compare weekly performance, analyze the impact of a promotion, or see how a new product launch is progressing.
-
-The data would show things like:
-
-* Weekly sales volume of a specific brand of cereal in different retail stores.
-* Daily unit sales of a new P&G shampoo in a particular region.
-* Price changes and their effect on sales over time.
-
-* **Nielsen's Business Model:** Nielsen's core product is this kind of data. 
-
-They collect point-of-sale data from retailers and turn it into actionable insights for their clients. 
-
-A brand like Ferrero wants to know how their Kinder Bueno sales are doing versus a competitor's product, day by day or week by week.
-
-This is exactly what a time-series database is built for.
-
-* **The Clients and their Roles:**
-
-* **Ferrero & Procter & Gamble:** These are classic FMCG companies. The people using the data would be their **brand managers** and **category managers**. Their job is to manage the performance of a specific product line or a whole category (e.g., detergents for P&G). They need to know if their new marketing campaign is working or if they are losing market share to a competitor. The dashboards and reports this candidate created at Nielsen were the tools these managers used to make decisions.
-* **Puleva:** A major Spanish food and dairy company. Same principle as above—they'd use the data to track sales of their milk, yogurts, and other products against their competitors in the Spanish market.
-* **IQVIA:** This is a key detail. IQVIA is a leading provider of data and analytics for the **life sciences and healthcare** industry. This suggests that Nielsen was providing them with data related to health-related FMCG products (e.g., vitamins, over-the-counter medications). The users at IQVIA would be data scientists or business analysts who use the Nielsen data as a component of their larger market analysis and forecasting models.
-
-
-When you **developed the databases** and **provided the recommendations** you become person who understood the raw, complex data and translated it into a user-friendly format (dashboards, KPIs) that the business users from FMCT clients could understand and act upon.
-
-> This is a classic example of a Business Analyst role: bridging the technical and business sides.
-
+Logistics for FMCG is a specialized field that focuses on getting these products from the manufacturer to the consumer as **efficiently as possible**.
 
 ---
 

@@ -203,7 +203,7 @@ sftp://<username>@192.168.1.2:2022 #sftp://jalcocert@192.168.1.2:2022
 If you want a WebDAV connection, you can use the Nextcloud setup seen last summer:
 
 ```txt
-dav://reisikei@192.168.1.11:8080/remote.php/webdav
+dav://youruser@192.168.1.11:8080/remote.php/webdav
 davs://your_nc_user@nextcloud.yourdomain.duckdns.org/remote.php/webdav
 davs://your_nc_user@nextcloud.jalcocertech.com/remote.php/webdav
 ```
@@ -833,7 +833,7 @@ United Kingdom
 Then just login via SSH: *as you are connected to the same Cable Modem, with the Home-private IP*
 
 ```sh
-ssh reisipi@192.168.0.233
+ssh youruser@192.168.0.233
 ```
 
 Once again, remember to set proper tailscale expiry not to loose access when you are far from home!
@@ -895,7 +895,7 @@ Then just:
 #nano ~/.ssh/config
 #Host Pi4
 #  HostName 100.100.100.7
-#  User reisipi
+#  User youruser
 ```
 
 You can optionally make sure that your Pi accepts vscode/windsurf connection:

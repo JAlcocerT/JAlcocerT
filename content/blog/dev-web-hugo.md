@@ -67,7 +67,7 @@ But...you can also use **ARM SBCs with HUGO**
 ```sh
 ssh jalcocert@192.168.0.155
 ssh jalcocert@192.168.0.12
-ssh reisipi@192.168.0.117
+ssh youruser@192.168.0.117
 ```
 
 
@@ -115,7 +115,7 @@ But this *thing* also works in older SBC, like the RPi4
 {{< details title="Setup GO & HUGO - ARM32 📌" closed="true" >}}
 
 ```sh
-ssh reisipi@192.168.0.232
+ssh youruser@192.168.0.232
 ```
 
 ```sh

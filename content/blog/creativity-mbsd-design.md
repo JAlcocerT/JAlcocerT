@@ -567,3 +567,13 @@ yea...a VM...as it cant run docker natively
 #### Mac useful CLIs
 
 1. Open the terminal
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

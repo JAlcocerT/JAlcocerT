@@ -271,3 +271,14 @@ And who knows, I might be making some IoT x DSc project with tech talk around it
 ### Which AC is enough for my house?
 
 There is a rule of thumb [that experts in the field mentioned](https://forocoches.com/foro/showthread.php?t=10355892&page=6):
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

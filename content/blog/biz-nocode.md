@@ -321,3 +321,13 @@ You can give it a try to pocketbase as well
 <!-- 
 https://youtu.be/p7U24YSFrW4?is=6Refm-LlVTokBeug 
 -->
+
+---
+
+## Related Posts
+
+Explore business automation and no-code platforms:
+
+- [Services with SelfHosted PaaS - Netlify/Vercel alternatives](https://jalcocert.github.io/JAlcocerT/selfhosted-paas/)
+- [ChatBots with AI: Langflow and other OSS Tools ](https://jalcocert.github.io/JAlcocerT/free-open-source-chat-bots/)
+- [How to (Dis)qualify Business Opportunities | v2](https://jalcocert.github.io/JAlcocerT/ideas-to-execution/)

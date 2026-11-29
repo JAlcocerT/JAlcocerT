@@ -779,3 +779,14 @@ In short:
 
 * OOP language = centered mainly on objects/classes
 * multi-paradigm language = can do OOP, but also other styles naturally
+
+---
+
+## Related Posts
+
+Deepen your Python skills with these foundational posts:
+
+- [PyStonks v1](https://jalcocert.github.io/JAlcocerT/stonks/)
+- [Web Apps with Flask and cool ChartJS](https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/)
+- [Everything I enjoy about Streamlit. With AI as RE Agent.](https://jalcocert.github.io/JAlcocerT/streamlit-is-cool/)
+- [Geospatial Data Tricks and a GoPro!](https://jalcocert.github.io/JAlcocerT/geospatial-data/)

@@ -272,3 +272,13 @@ Put together at some point this year the MBSD simulator for good. Cool animation
 * tag heuer transponders
 
 * https://www.reddit.com/r/rccars/comments/15iukhz/made_my_own_lap_timer_that_reads_mylaps/
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

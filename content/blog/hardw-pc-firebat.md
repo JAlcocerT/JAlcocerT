@@ -353,7 +353,7 @@ services:
       - PGID=1000
       - TZ=Europe/Rome
     volumes:
-      - /home/Docker/Syncthing/config:/config
+      - /home/docker/Syncthing/config:/config
       - /media/casa/Datos_Copia_2/Datos_Servidor:/data1 #same as filebrowser
     ports:
       - 8384:8384 
@@ -368,7 +368,7 @@ services:
     ports:
       - 8080:80
     volumes:
-      - /home/Docker/FileBrowser/data:/config
+      - /home/docker/FileBrowser/data:/config
       - /media/casa/Datos_Copia_2/Datos_Servidor:/srv #same as Syncthing!
     restart: unless-stopped    
 ```
@@ -397,7 +397,7 @@ services:
     restart: always
     container_name: nextclouddb #https://hub.docker.com/_/mariadb/tags 
     volumes:
-      - /home/Docker/nextcloud/db:/var/lib/mysql
+      - /home/docker/nextcloud/db:/var/lib/mysql
     environment:
       - MYSQL_INITDB_SKIP_TZINFO=1
       - MYSQL_ROOT_PASSWORD=rootpass
@@ -415,7 +415,7 @@ services:
     links:
       - db
     volumes:
-      - /home/Docker/nextcloud/html:/var/www/html #This is where the data will be stored (under ./data/yourselecteduser/files)
+      - /home/docker/nextcloud/html:/var/www/html #This is where the data will be stored (under ./data/yourselecteduser/files)
     environment:
       - MYSQL_PASSWORD=ncpass
       - MYSQL_DATABASE=nextcloud

@@ -7,8 +7,9 @@ description: "Gaining some traction!"
 ---
 
 
-* I got my first assignment as a Data Scientist and applied the knowledge adquired for marketing (and not only) porpouses.
-    - The system show interesting properties
+Working as a Data Scientist has been an amazing challenge and applied the knowledge adquired for marketing (and not only) porpouses.
+
+> The system show interesting properties
 
 * I bought (and sold) my first car.
      - Learnt a lot in this experiment: <!-- <https://fossengineer.com/posts/car_cx_estimation/> --> where I estimated the cx of the car succesfully. 
@@ -30,4 +31,4 @@ description: "Gaining some traction!"
     - <https://jalcocert.github.io/Linux/>
     - <https://jalcocert.github.io/RPi/> 
 
-* Last but not least, I read 15 books.
+* Last but not least, I read 15 books :)

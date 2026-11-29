@@ -405,7 +405,7 @@ services:
     depends_on:
       - influxdb
     environment:
-      - INFLUX_HOST=reisikei.duckdns.org
+      - INFLUX_HOST=yourdomain.duckdns.org
       - INFLUX_PORT=8086
       - DATABASE_NAME=sensor_data
       - MEASUREMENT=mlx_sensor_sec
@@ -454,7 +454,7 @@ SELECT * FROM mlx_sensor #this is the measurement where we are pushing this data
 ```
 
 
-I tested this with DuckDNS: `http://reisipi.duckdns.org` pinting to `http://192.168.3.101:8086`
+I tested this with DuckDNS: `http://youruser.duckdns.org` pinting to `http://192.168.3.101:8086`
 
 
 **and using influxdb in the cloud**
@@ -481,7 +481,7 @@ services:
     # depends_on: #make sure influxdb its ready
     #   - influxdb
     environment:
-      - INFLUX_HOST=reisikei.duckdns.org
+      - INFLUX_HOST=yourdomain.duckdns.org
       - INFLUX_PORT=8086
       - DATABASE_NAME=sensor_data
       - MEASUREMENT=mlx_sensor_sec
@@ -1161,3 +1161,13 @@ Since you are likely using a breadboard now to connect both sensors:
 
 * **The "Power Rail":** Connect the ESP32's **3V3** pin to the red (+) rail on your breadboard and **GND** to the blue (-) rail. 
 * **Shared Power:** Now you can just plug the VIN and GND from both the DHT11 and the MLX90614 into those rails.
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

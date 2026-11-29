@@ -707,3 +707,13 @@ The good old FFT...
 - BRD.md § 4.3 — Balance Analysis Requirements
 - equations.md § 3-4 — Kinematics & Dynamics Equations
 - dev-phases.md § 2.2 — Phase 2.2 Specification
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

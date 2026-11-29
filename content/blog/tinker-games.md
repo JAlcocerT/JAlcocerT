@@ -205,3 +205,13 @@ RetroPie: A Raspberry Pi Gaming Machine
 RetroPie sits on top of a full OS, you can install it on an existing Raspbian, or start with the RetroPie image and add additional software later. It's up to you.
 
 * Consoles - https://retropie.org.uk/docs/Nintendo-Entertainment-System/
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

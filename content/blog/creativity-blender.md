@@ -473,3 +473,13 @@ Autodepth AI: Creates depth maps from images, crucial for many AI-powered 3D wor
 ### More Design as a Code
 
 * https://wiki.freecad.org/Python_scripting_tutorial
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

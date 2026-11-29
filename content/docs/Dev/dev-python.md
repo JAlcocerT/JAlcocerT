@@ -15,13 +15,11 @@ You can do very cool things with it.
 Python can do maaany things... https://github.com/vinta/awesome-python
 {{< /callout >}}
 
-
 ## Python Apps Reliability
 
 A good readme does the trick for any project.
 
 This is a [good Python Project Readme.](https://github.com/JAlcocerT/Streamlit-MultiChat/blob/main/README.md)
-
 
 ### UV
 
@@ -68,8 +66,6 @@ uv add -r requirements.txt
 
 There are several ways to install [Python Dependencies](https://fossengineer.com/python-dependencies-for-ai/).
 
-
-
 {{< details title="Python must have pip & venv ready 📌" closed="true" >}}
 
 ```sh
@@ -80,8 +76,6 @@ sudo apt install python3.10-venv
 ```
 
 {{< /details >}}
-
-
 
 {{< details title="Make the dependencies Work: Venv's in Python 📌" closed="true" >}}
 
@@ -133,12 +127,10 @@ You can potentially use tools like: Jenkins, or Github Actions CI/CD Workflows
 
 {{< /details >}}
 
-
 {{< cards cols="2" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/py-streamlit" title="Streamlit | Docker Config 🐋 ↗" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/py-dash" title="Dash | Docker Config 🐋 ↗" >}}
 {{< /cards >}}
-
 
 ## Python Notebooks
 
@@ -149,3 +141,17 @@ We can do it with the `.ipynb`, Python notebooks, executed in **Google Colaborat
 <!-- [![Python Notebook - RoutePolar](/img/OpenInColab.svg)](https://colab.research.google.com/github/JAlcocerT/Py_RouteTracker/blob/main/Py_RoutePolar.ipynb) -->
 
 [![Python Notebook - RoutePolar](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/JAlcocerT/Py_RouteTracker/blob/main/Py_RoutePolar.ipynb)
+
+---
+
+## Deep Dives & Practical Projects
+
+- [Web Apps with Flask and cool ChartJS](https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/)
+
+- [PyStonks v1](https://jalcocert.github.io/JAlcocerT/stonks/)
+
+- [Everything I enjoy about Streamlit. With AI as RE Agent.](https://jalcocert.github.io/JAlcocerT/streamlit-is-cool/)
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+
+- [Geospatial Data Tricks and a GoPro!](https://jalcocert.github.io/JAlcocerT/geospatial-data/)

@@ -274,3 +274,14 @@ These seeds are **very small**, so if you buried them deep under a thick layer o
 They only need a very thin "dusting" of soil over them—barely enough to cover them.
 
 **If you don't see anything after 21 days**, it usually means the soil was either too cold or the seeds were planted too deep.
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

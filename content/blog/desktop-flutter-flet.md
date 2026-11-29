@@ -935,3 +935,13 @@ you can restart as repository owner—but repository ownership cannot override A
 
   For this controller, restarting would be manageable because little app state is stored—but every user
   would need a manual reinstall and possibly reconfigure Obtainium.
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

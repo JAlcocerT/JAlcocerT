@@ -509,5 +509,3 @@ High performance self-hosted photo and video management solution.
 https://github.com/storytold
 
 https://github.com/andrii-kryvoviaz/slink
-
-

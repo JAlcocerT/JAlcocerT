@@ -504,3 +504,13 @@ v0 = [10, 0, 0, 0, 0, 0, 0, 10/0.34, 10/0.34]  # 10 m/s forward, wheels spinning
 ### References
 
 * https://ereding.etsi.us.es/bibing/proyectos/abreproy/90128/
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

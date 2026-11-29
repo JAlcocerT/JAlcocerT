@@ -74,8 +74,13 @@ Scraping with a browser is heavier and easier to  get blocked if you hit a site 
 
 > Your favorite offline self-hostable maps. City, Country, Planet, you choose. 
 
-https://atlas.dawarich.app/docs/quickstart
+* https://atlas.dawarich.app/docs/quickstart
  
+
+## PoC Trip x ADK
+
+A good excuse to use **google ADK**:
+
 ```sh
 git clone /poc
 cd ./poc/z-poc-trip-planner-v4
@@ -91,6 +96,8 @@ I tried to add [AI capabilities to the trip planner](https://jalcocert.github.io
 It all started [here, messed with other small projects](https://github.com/JAlcocerT/Private/tree/main/Py_Vacations)
 
 ### Weather Data
+
+The same one that can plan your trip, can also plan your home battery energy logic: 
 
 {{< cards cols="1" >}}
   {{< card link="https://docs.streamlit.io/develop/api-reference/media/st.audio" title="ST Audio Component DOCS ↗" >}}
@@ -134,7 +141,6 @@ make cost-overlay-data
 Already got freedom in time?
 
 `https://aegis-freedom.pages.dev/`
-
 
 ### My checklist before travelling
 

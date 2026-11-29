@@ -79,6 +79,8 @@ Im trying not to use any gui apps: `https://learn.chatgpt.com/docs/linux/linux-a
 ```sh
 herdr #lazygit /resume /compact /usage /status
 scoop install uv #winget #choco #https://scoop.sh/#/
+#sudo apt remove gram element-desktop
+#flatpak uninstall com.obsproject.Studio org.signal.Signal app.zen_browser.zen
 ```
 
 > `https://github.com/maddada/Ghostex`
@@ -251,11 +253,17 @@ Building the right thing is about [saying NO](https://leaddev.com/communication/
 
 > Remove as a Feature
 
+If you rather reason around a title and years of experience, instead of outcomes and track record, these case studies are not for you.
+
+Ignore the free [communications patterns](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#six-stakeholder-communication-patterns) that work
+
+Its also not for you if your proven rate of learnings is near zero, despite [pydantic beign now an agentic fwk](https://fossengineer.com/pydantic-ai-python-agent-framework/), great expectations, [baml and genBI solutions](https://jalcocert.github.io/JAlcocerT/shopify-business-data-analytics/#shopify), [open intelligent UI](https://fossengineer.com/open-intelligent-ui-generative-ui-framework/), google [ADK](https://jalcocert.github.io/JAlcocerT/py-vacations/), [jhub](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#different-ways-to-jhub) or a [new data stack](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#new-data-stack) to [jev](https://www.jalcocertech.com/blog/telegram-spam-moderation-classifier-thresholds/) or its OSS selfhosted alternatives...
+
 #### MultiSite OutReach
 
 Now im just doing Weekly Reviews be like [this](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-19.md) or this
 
-So its pretty much automatized.
+Quoting: So its pretty much automatized.
 
 ##### InBound
 
@@ -299,6 +307,8 @@ Mind the applicable regulations and law!
 {{< /callout >}}
 
 1. Via cold mail: `https://app.smartlead.ai/app/email-campaigns-v2`
+
+> I skipped the plan limitations with browser automation to import leads/exports campaigns status
 
 2. Via cold calls: *using tts :)*
 
@@ -761,3 +771,14 @@ dig +short TXT google._domainkey.getleadarchitect.com
 
 
 {{< /details >}}
+
+---
+
+## Related Posts
+
+Learn from related SaaS building and business posts:
+
+- [How are you selling? Webify (v0.1) Edition](https://jalcocert.github.io/JAlcocerT/using-stripe-with-flask/)
+- [We/Books so that you DIY](https://jalcocert.github.io/JAlcocerT/interesting-books-and-diy-offer/)
+- [CRM and No Code Tools for Business](https://jalcocert.github.io/JAlcocerT/no-code-tools-for-business/)
+- [Firebase Auth SDK. Social Login and email verification.](https://jalcocert.github.io/JAlcocerT/firebase-auth-101/)

@@ -345,3 +345,13 @@ Which should you choose?
 * **Choose Rust (Tauri)** if you want the best "modern" experience: small files, high security, and easy to design with web tools.
 * **Choose Python (PySide)** if you are building an internal tool for work where file size doesn't matter and you need a massive library of ready-made widgets.
 * **Choose Go (Wails)** if you already know Go and want to throw a UI onto a cloud or networking tool.
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

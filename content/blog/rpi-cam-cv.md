@@ -64,7 +64,7 @@ Take a picture simply with: <!-- https://www.youtube.com/watch?v=yhM1NhD-kGs -->
 
 ```sh
 raspistill -o pico.jpg
-#scp yourraspbiuser@192.168.0.232:/home/reisipi/pico.jpg . #copy it to windows CMD
+#scp yourraspbiuser@192.168.0.232:/home/youruser/pico.jpg . #copy it to windows CMD
 ```
 
 #### Save Pictures Every 60s

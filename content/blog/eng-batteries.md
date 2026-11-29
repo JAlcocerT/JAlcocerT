@@ -696,3 +696,14 @@ Standard Li-ion is optimal when aiming for maximum total energy capacity per kil
 {{< callout type="info" >}}
 See [a SoC experiment](https://github.com/JAlcocerT/poc/tree/main/physics-electronics/soc-18650) with the esp32
 {{< /callout >}}
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

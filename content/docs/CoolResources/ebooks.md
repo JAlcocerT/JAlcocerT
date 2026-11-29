@@ -67,7 +67,6 @@ You could think about using your books as lead magnets:
   {{< card link="https://jalcocert.github.io/JAlcocerT/docs/entrepreneur/marketing/" title="Marketing | Docs ↗" icon="book-open" >}}
 {{< /cards >}}
 
-
 > Consider that there are [interesting tools](https://jalcocert.github.io/JAlcocerT/docs/coolresources/#interesting-webapps) to work with PDFs!
 
 You can also extract information from PDFs with Kreuzberg:
@@ -75,7 +74,6 @@ You can also extract information from PDFs with Kreuzberg:
 {{< cards cols="1" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/kreuzberg" title="Extract PDF info via Kreuzberg | Docker Config 🐋 ↗" >}}
 {{< /cards >}}
-
 
 ### Epubs
 
@@ -92,9 +90,20 @@ Whats the problem on having these?
   {{< card link="https://ebooks.jalcocertech.com" title="DIY via ebooks" image="/blog_img/entrepre/ebooks.png" subtitle="Distilled knowledge via web/ooks with free value." >}}
 {{< /cards >}}
 
-
 ## Tools for Writters
 
 * https://github.com/languagetool-org/languagetool
 
->  Style and Grammar Checker for 25+ Languages 
+>  Style and Grammar Checker for 25+ Languages
+
+---
+
+## Deep Dives
+
+- [We/Books so that you DIY](https://jalcocert.github.io/JAlcocerT/interesting-books-and-diy-offer/)
+
+- [Ways to get Leads around Cloudflare KV vs workers](https://jalcocert.github.io/JAlcocerT/blog/entrep-saas-waiting-x-ebook/)
+
+- [AI Driven e-books (as a code) with Pandoc](https://jalcocert.github.io/JAlcocerT/ai-driven-ebooks/)
+
+- [A boilerplate to create Landings for lead generation.](https://jalcocert.github.io/JAlcocerT/diy-landing-boilerplate/)

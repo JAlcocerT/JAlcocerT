@@ -488,3 +488,13 @@ Here's a breakdown of the similarities and differences:
 In summary, while both ActiveMQ and RabbitMQ serve the same general purpose of being a message broker, their underlying architecture and strengths differ.
 
 Your choice between the two would depend on your specific project needs, especially concerning the programming language you're using (ActiveMQ for a heavy Java environment, for example), performance requirements, and the complexity of your message routing logic.
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)

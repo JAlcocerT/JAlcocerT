@@ -525,3 +525,13 @@ There are specific engines where you **cannot** ignore the secondary moment:
 * **Inline-5:** As your analysis showed, the I5 has zero secondary force but a non-zero secondary moment. Here, the secondary moment is the *primary* source of the engine's high-frequency "warble."
 * **V6 90°:** The secondary moments are large enough here that they can cause "steering wheel nibble" if not addressed with balance shafts.
 * **Large Displacement Engines:** Because the secondary moment scales with the square of the stroke and the mass of the pistons, a "big block" engine will have secondary moments that are physically powerful enough to shear bolts if left unchecked.
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

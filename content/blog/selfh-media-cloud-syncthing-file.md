@@ -156,7 +156,7 @@ services:
       - PGID=1000
       - TZ=Europe/Rome
     volumes:
-      - /home/Docker/Syncthing/config:/config
+      - /home/docker/Syncthing/config:/config
       - ~/user/Sync-Folder-Data:/data1 #
       - /media/user/TOSHIBA\ EXT/A-SYNC-CLOUD:/data2 #You can add more than one folder, even if different disk
       #- "C:\\DOCKER\\Syncthing\\config:/config" #Example for Windows
@@ -174,8 +174,8 @@ services:
     ports:
       - 8080:80
     volumes:
-      - /home/Docker/FileBrowser/config:/config
-      #- /home/Docker/FileBrowser/data:/srv
+      - /home/docker/FileBrowser/config:/config
+      #- /home/docker/FileBrowser/data:/srv
       - ~/user/Sync-Folder-Data:/srv #same as Syncthing!
     restart: unless-stopped    
 ```
@@ -234,7 +234,7 @@ services:
       - PGID=1000
       - TZ=Europe/Rome
     volumes:
-      - /home/Docker/Syncthing/config:/config
+      - /home/docker/Syncthing/config:/config
       - ~/user/Sync-Folder-Data:/data1
       - /media/user/TOSHIBA\ EXT/A-SYNC-CLOUD:/data2
     ports:
@@ -250,7 +250,7 @@ services:
     ports:
       - 8081:80
     volumes:
-      - /home/Docker/FileBrowser/config:/config
+      - /home/docker/FileBrowser/config:/config
       - ~/user/Sync-Folder-Data:/srv
     restart: unless-stopped   
 
@@ -290,10 +290,10 @@ services:
     environment:
       - NODE_ENV=production
     volumes:
-      - /home/Docker/pigallery/config:/app/data/config
-      - /home/Docker/pigallery/tmp:/app/data/tmp
+      - /home/docker/pigallery/config:/app/data/config
+      - /home/docker/pigallery/tmp:/app/data/tmp
       - db_data:/app/data/db
-      - /home/Docker/:/app/data/images:ro
+      - /home/docker/:/app/data/images:ro
     ports:
       - 8088:80
     restart: unless-stopped

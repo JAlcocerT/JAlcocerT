@@ -92,3 +92,13 @@ Why not combining [blender](https://jalcocert.github.io/JAlcocerT/using-blender-
 ### Python x OpenSCAD
 
 * https://github.com/SolidCode/SolidPython
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

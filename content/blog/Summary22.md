@@ -6,7 +6,7 @@ tags: ["Blog","Year-Review"]
 description: "The come back to cycling and exploring the world :)"
 ---
 
-As part of my yearly summary, that I have been doing for some years already, these are some of the items concerning in a way, FOSS and/or engineering for 2022.
+As part of my yearly summary [series](https://jalcocert.github.io/JAlcocerT/blog/summary21/), that I have been doing for some years already, these are some of the items concerning in a way, FOSS and/or engineering for 2022.
 
 I learnt more about Big Data - PySpark
 - <https://fossengineer.com/guide-python-PySpark/>
@@ -28,6 +28,6 @@ I traveled in a way I never did before:
 
 - <https://fossengineer.com/trip-bike-poland-hungary/>
 
-I came back to Turkey for the first time since 2019 and realized that I am even in a better position that I could have wished back then.
+I came back to Turkey and realized that I am even in a better position that I could have wished back then.
 
 I read 20 books.

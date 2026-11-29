@@ -596,3 +596,13 @@ A Burmester-designed four-bar hinge "tucks" the trunk lid away precisely, follow
 He took the chaos of 3D motion and found the **hidden geometric circles** buried inside it.
 
 **Does it make sense why we call these "Precision Points"? Burmester wasn't trying to be "close enough"; he was finding the exact mathematical points where the physics of a circle and the needs of a machine met perfectly.**
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

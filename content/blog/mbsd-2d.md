@@ -484,3 +484,13 @@ In this specific context, the diagram isn't showing a single "trip" or trajector
 | **Bicycle Context** | Does *this specific* bike fall over? | At *what speeds* is this bike design stable? |
 
 > You can potentially see how the "Self-Stability" region of your bicycle changes if you alter the mass of the front wheel ($m_5$)
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

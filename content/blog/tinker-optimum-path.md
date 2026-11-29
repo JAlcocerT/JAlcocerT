@@ -657,3 +657,13 @@ How to use this for the Best Lap
 If you tell your **Genetic Algorithm** to use an ellipse instead of a circle, it will "discover" that it can brake much later than it can accelerate.
 
 This will naturally force the agent to prioritize **Trail Braking**—where it gradually trades that high braking grip for cornering grip as it enters the turn.
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

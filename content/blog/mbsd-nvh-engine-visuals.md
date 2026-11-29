@@ -500,3 +500,12 @@ In your 135-frame GIF for the I4:
 
 1.  **Force Plot:** You will see a strong, high-frequency Red vector (Secondary Force) oscillating vertically.
 2.  **Moment Plot:** You will see a flat line at zero.
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)

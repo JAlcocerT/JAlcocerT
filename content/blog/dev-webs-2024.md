@@ -292,7 +292,7 @@ services:
     ports:
       - 8081:80
     volumes:
-      - /home/Docker/FileBrowser/config:/config
+      - /home/docker/FileBrowser/config:/config
       - /home/datafolder/Z_BACKUP_DATA/data1:/srv #tweak this
     restart: always       
 ```

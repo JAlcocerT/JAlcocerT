@@ -369,7 +369,7 @@ services:
       - "11434:11434" #Ollama API
     volumes:
       #- ollama_data:/root/.ollama
-      - /home/Docker/AI/Ollama:/root/.ollama
+      - /home/docker/AI/Ollama:/root/.ollama
     networks:
       - ollama_network      
 
@@ -383,7 +383,7 @@ services:
     # add-host:
     #   - "host.docker.internal:host-gateway"
     volumes:
-      - /home/Docker/AI/OllamaWebUI:/app/backend/data
+      - /home/docker/AI/OllamaWebUI:/app/backend/data
     restart: always          
     networks:
       - ollama_network    

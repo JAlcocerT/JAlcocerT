@@ -88,3 +88,14 @@ Because head styles use different tool sizes, here is how common FPV/hobby metri
 * **Heat-Set Insert Pocket:** Model at **$\varnothing$ 4.0 mm – 4.2 mm** (check insert specsheet; leave $\ge 1.5\text{ mm}$ wall thickness).
 * **Nut Trap / Pocket:** Model flat-to-flat width at **5.7 mm – 5.8 mm** (standard M3 nut is $5.5\text{ mm}$).
 * **Button Head Recess (Counterbore):** Model pocket at **$\varnothing$ 6.0 mm** wide, **$1.8\text{ mm} - 2.0\text{ mm}$** deep.
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

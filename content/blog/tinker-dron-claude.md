@@ -330,3 +330,14 @@ Which should you choose?
 
 * **For Beginners:** Stick with **CVZone**. It abstracts the scary math and lets you build projects like "Virtual Paint" or "Gesture Volume Control" in an afternoon.
 * **For Professional Apps:** Use **YOLOv11** or **SAM 2** directly. They offer more precision and are the industry standards for tasks like self-driving car logic or medical imaging.
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

@@ -1318,3 +1318,14 @@ Yes, and here is why that is the right choice for a **DIY Boilerplate**:
 | **Micro-Copy** | Add a small note under the button like "No credit card required" to reduce the "fear" of clicking. |
 
 Since you have the "long form" structure ready, the most important thing is to make sure your **Primary CTA** (the one in the Hero) and your **Final CTA** (the Email Form) stand out visually.
+
+---
+
+## Related Posts
+
+Learn from related SaaS building and business posts:
+
+- [How are you selling? Webify (v0.1) Edition](https://jalcocert.github.io/JAlcocerT/using-stripe-with-flask/)
+- [We/Books so that you DIY](https://jalcocert.github.io/JAlcocerT/interesting-books-and-diy-offer/)
+- [CRM and No Code Tools for Business](https://jalcocert.github.io/JAlcocerT/no-code-tools-for-business/)
+- [Firebase Auth SDK. Social Login and email verification.](https://jalcocert.github.io/JAlcocerT/firebase-auth-101/)

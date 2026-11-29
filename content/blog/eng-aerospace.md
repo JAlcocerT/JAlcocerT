@@ -1219,3 +1219,14 @@ https://www.youtube.com/watch?v=Vn91hH05-zI
 -->
 
 {{< youtube "Vn91hH05-zI" >}}
+
+---
+
+## Related Posts
+
+Explore related electronics, drones, and aerospace projects:
+
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [Enough Electronics for a Dron or...Canbus](https://jalcocert.github.io/JAlcocerT/electr-diode/)
+- [Electro-Magnetism for tinkerers](https://jalcocert.github.io/JAlcocerT/electromagnetism-101/)
+- [Using DJI Tello Drone with Python](https://jalcocert.github.io/JAlcocerT/dji-tello-python-programming/)

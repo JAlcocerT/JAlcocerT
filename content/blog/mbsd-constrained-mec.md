@@ -444,3 +444,13 @@ Numerical integration is the only practical approach:
 4. Blender renders each timestep as a frame
 
 This pipeline is why MBSD + Blender can animate any 2D mechanism you throw at it.
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

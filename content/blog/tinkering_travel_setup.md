@@ -227,11 +227,11 @@ services:
     restart: always
     container_name: nextclouddb
     volumes:
-      - /home/Docker/nextcloud/db:/var/lib/mysql
+      - /home/docker/nextcloud/db:/var/lib/mysql
     environment:
       - MYSQL_INITDB_SKIP_TZINFO=1
-      - MYSQL_ROOT_PASSWORD=rootpass
-      - MYSQL_PASSWORD=ncpass
+      - MYSQL_ROOT_PASSWORD=your_root_password
+      - MYSQL_PASSWORD=your_nc_password
       - MYSQL_DATABASE=nextcloud
       - MYSQL_USER=nextcloud
 #    networks: ["nginx_nginx_network"] #optional 
@@ -245,7 +245,7 @@ services:
     links:
       - nextclouddb
     volumes:
-      - /home/Docker/nextcloud/html:/var/www/html
+      - /home/docker/nextcloud/html:/var/www/html
     environment:
       - MYSQL_PASSWORD=ncpass
       - MYSQL_DATABASE=nextcloud

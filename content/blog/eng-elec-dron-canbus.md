@@ -1335,3 +1335,14 @@ If you look inside older cars, you'll find pins wired up here instead of pins 6 
 | **16** | **Battery Power (+12V)** | Unswitched 12V juice directly from the battery (Always Live). |
 
 Your custom interface maps exactly to pins **5**, **6**, and **14**, which isolates the vehicle's high-speed brain network while safely disregarding all the unneeded noise! Ready to make your trip to the vehicle cabin?
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

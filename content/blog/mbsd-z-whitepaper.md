@@ -646,3 +646,13 @@ In these environments, the standard workflow typically boils down to three core 
 1. **`whitepaper.md`**: Foundational math, architecture, and constraints (the technical reference manual).
 2. **`roadmap.md`**: Phases, release gates, and target milestones.
 3. **Implementation Issues / PRs**: Acting as the lightweight PRD/FRD layer.
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

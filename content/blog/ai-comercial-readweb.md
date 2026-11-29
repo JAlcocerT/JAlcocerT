@@ -78,7 +78,7 @@ After executing the script...
 
 ```sh
 ./run_pracuj.sh
-#/home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
+#/home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
 
 #just with python would do the same
 #python3 pracuj_v3.py
@@ -91,7 +91,7 @@ sudo apt install sqlite3
 sqlite3 --version
 
 sqlite3 ./job_offers_v3.db
-#sqlite3 /home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/job_offers_v3.db
+#sqlite3 /home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/job_offers_v3.db
 
 #SELECT * FROM your_table_name ORDER BY your_primary_key_column DESC LIMIT 5;
 #SELECT name FROM sqlite_master WHERE type='table';
@@ -123,14 +123,14 @@ Up to you!
 
 ```sh
 nano run_pracuj.sh
-chmod +x /home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
+chmod +x /home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
 ./run_pracuj.sh
 
 crontab -e
 #0 0 * * * /path/to/your/run_pracuj.sh >> /path/to/your/logfile.log 2>&1
-0 23 * * * /home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
+0 23 * * * /home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
 crontab -l
-#python3 pracuj_v3.py >> /home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/script_output.log 2>&1
+#python3 pracuj_v3.py >> /home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/script_output.log 2>&1
 ```
 
 {{< /details >}}

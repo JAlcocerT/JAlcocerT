@@ -21,7 +21,6 @@ sudo apt install -y r-base r-base-dev
 This repository has a lot https://github.com/qinwf/awesome-R and I have done an [**R Recap** on this one](https://jalcocert.github.io/JAlcocerT/r-language-101/)
 {{< /callout >}}
 
-
 ## Data Driven R
 
 What I enjoy **about R**, is that it can do very cool data stuff.
@@ -51,7 +50,6 @@ Flexdashboard can be [hosted statically](https://jalcocert.github.io/JAlcocerT/c
 {{< /cards >}}
 
 You can also render *or [knit](https://jalcocert.github.io/JAlcocerT/r-knitt-package-guide/)* the html of those flexdashboards and add them to your [Staticaly Generated Sites](https://jalcocert.github.io/JAlcocerT/create-your-website/).
-
 
 ### Shiny Apps
 
@@ -85,3 +83,11 @@ Get a `.md` file and render it to pdf with R.
 Together with a cool [cover that you can create on canva](https://www.canva.com/s/templates?query=ebook), you can have a pdf ebook.
 
 See this [folder with an example](https://github.com/JAlcocerT/JAlcocerT/tree/main/Z_ebooks).
+
+---
+
+## Deep Dives & Practical Guides
+
+- [How to create and deploy Flexdashboard with R](https://jalcocert.github.io/JAlcocerT/guide-r-flexdashboards-in-github-pages/)
+
+- [Generating Webs with R - Knit Package](https://jalcocert.github.io/JAlcocerT/r-knitt-package-guide/)

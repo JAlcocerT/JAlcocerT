@@ -297,3 +297,13 @@ For example, a Polymarket proxy wallet factory address on Polygon is: `0xaB45c5A
 * https://polygonscan.com/address/0xaB45c5A4B0c941a2F231C04C3f49182e1A254052
 
 These proxy wallet contracts hold users' positions and USDC used within Polymarket's ecosystem, facilitating a smooth user experience.
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)

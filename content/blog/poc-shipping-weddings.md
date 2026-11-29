@@ -351,3 +351,13 @@ dig slubnechwile.com
 1. `https://claude.ai/design`
 
 2. `https://stitch.withgoogle.com/`
+
+---
+
+## Related Posts
+
+Explore related proof-of-concept projects and implementations:
+
+- [How to PoC](https://jalcocert.github.io/JAlcocerT/poc-101/)
+- [A boilerplate to create Landings for lead generation.](https://jalcocert.github.io/JAlcocerT/diy-landing-boilerplate/)
+- [AI|BI Tools and PoCs with PyGWalker](https://jalcocert.github.io/JAlcocerT/ai-bi-tools/)

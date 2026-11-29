@@ -294,3 +294,14 @@ uv run scripts/bulk_add_monitors.py
 ```
 
 [![Star History Chart](https://api.star-history.com/svg?repos=louislam/uptime-kuma,bluewave-labs/checkmate,henrygd/beszel,0xfurai/peekaping&,type=Date)](https://star-history.com/louislam/uptime-kuma&bluewave-labs/checkmate&henrygd/beszel&0xfurai/peekaping&Date)
+
+---
+
+## Related Posts
+
+Learn from related SaaS building and business posts:
+
+- [How are you selling? Webify (v0.1) Edition](https://jalcocert.github.io/JAlcocerT/using-stripe-with-flask/)
+- [We/Books so that you DIY](https://jalcocert.github.io/JAlcocerT/interesting-books-and-diy-offer/)
+- [CRM and No Code Tools for Business](https://jalcocert.github.io/JAlcocerT/no-code-tools-for-business/)
+- [Firebase Auth SDK. Social Login and email verification.](https://jalcocert.github.io/JAlcocerT/firebase-auth-101/)

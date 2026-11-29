@@ -4,6 +4,11 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  # Weekly rebuild so future-dated posts (Hugo buildFuture is off) go live on
+  # their date without a push. Fridays 08:30 UTC = 09:30 CET, after the
+  # consolidation posts' 09:00 CET publish time.
+  # schedule:
+  #   - cron: "30 8 * * 5"
 
 permissions:
   contents: read

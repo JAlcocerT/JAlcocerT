@@ -10,13 +10,9 @@ draft: false
 
 Think about having: SSG -> CMS, like `/keystatic` for UI edits -> CI/CD Builds as per git changes -> exposed via NGINX with https with some kind of authentication. -->
 
-
-
-
 ## Authentication
 
 There are several ways to achieve this.
-
 
 * https://github.com/voidauth/voidauth
 
@@ -46,7 +42,6 @@ Or Streamlit x Pocketbase as seen [here](https://jalcocert.github.io/JAlcocerT/s
 {{< /cards >}}
 
 #### FastAPI x Login x Astro
-
 
 To get such [simple auth around sqlite](https://jalcocert.github.io/JAlcocerT/audio-recap/#the-fastapi-speech-rater) was a great surprise:
 
@@ -126,7 +121,6 @@ After a successful login, Tinyauth generates a session that is primarily managed
 
 {{< /details >}}
 
-
 {{< details title="JTW vs Server Side Session Storage  👇 📌" closed="true" >}}
 
 Yes, a **JSON Web Token (JWT)** is a type of **Bearer Token**.
@@ -152,7 +146,6 @@ The choice between a JWT (token-based) and a traditional session (server-side) s
 | **Revocation** | **Poor.** Once a token is issued, it's valid until it expires. Immediate revocation (like a forced logout or permission change) requires a separate **blacklist** lookup, which defeats the stateless benefit. | **Excellent.** To log a user out, the server simply deletes the session record from the database/store. Revocation is instantaneous. |
 | **Performance** | **Faster Validation.** The server only verifies the cryptographic signature, avoiding a database lookup for every request. | **Slower Validation.** Every request requires a database/cache lookup to find and validate the session ID. |
 | **Data Storage** | The **client** stores the data (in the token/cookie). This data is visible (though signed) to the client. | The **server** stores the data. The client only stores an opaque, random session ID. |
-
 
 * **Choose JWT** if you are building a **stateless API**, a system with **many microservices**, or if **high performance and horizontal scalability** are your top priorities. Use short-lived tokens and refresh tokens to manage the revocation issue.
 * **Choose Traditional Sessions** if you are building a **monolithic application**, or if **real-time session revocation** (instant logout, immediate permission changes) and stronger security control are absolutely critical.
@@ -214,8 +207,6 @@ The configuration file allows you to define a list of allowed **emails** and/or 
 >     - "mycorp.com"  # Allows any user from this domain
 > ```
 
-
-
 ## Email Verification
 
 Use any of the following to not just [authenticate](#authentication), but **verify emails**:
@@ -233,3 +224,17 @@ But for pure [serverless](https://jalcocert.github.io/JAlcocerT/docs/dev/serverl
   {{< card link="https://jalcocert.github.io/JAlcocerT/social-signin-101/#1-firebase-authentication-" title="Using Firebase Authentication" image="/blog_img/entrepre/public-build/slidev-editor/firebaseauth-1.png" subtitle="Together with the journal SSG" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/firebase-auth-101/" title="Understanding Firebase Auth" image="/blog_img/web/Firebase/auth/fb-auth1-methods.png" subtitle="Configuring Google Firebase auth" >}}
 {{< /cards >}}
+
+---
+
+## Deep Dives & Implementation Guides
+
+- [Social Auth for any SaaS x Firebase](https://jalcocert.github.io/JAlcocerT/social-signin-101/)
+
+- [Mailtrap as PocketBase SMTP](https://jalcocert.github.io/JAlcocerT/email-verification-pocketbase/)
+
+- [Firebase Auth SDK. Social Login and email verification.](https://jalcocert.github.io/JAlcocerT/firebase-auth-101/)
+
+- [Vide Coding. For websites and more...](https://jalcocert.github.io/JAlcocerT/vide-coding/#authorization)
+
+- [How are you selling? Webify (v0.1) Edition](https://jalcocert.github.io/JAlcocerT/using-stripe-with-flask/)

@@ -565,3 +565,14 @@ A drone motor does not have physical brushes or a mechanical commutator to rub a
 
 Scalextric (Brushed)       --> Mechanical Commutator (flips polarity via friction)
 Drone Motor (Brushless)    --> ESC (flips polarity electronically across 3 phases)
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

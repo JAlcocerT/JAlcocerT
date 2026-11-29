@@ -127,7 +127,7 @@ To this:
 * https://docs.nextcloud.com/server/31/user_manual/en/files/access_webdav.html
 
 ```txt
-dav://reisikei@192.168.1.11:8080/remote.php/webdav
+dav://youruser@192.168.1.11:8080/remote.php/webdav
 davs://your_nc_user@nextcloud.yourdomain.duckdns.org/remote.php/webdav
 davs://your_nc_user@nextcloud.jalcocertech.com/remote.php/webdav
 ```

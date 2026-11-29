@@ -409,7 +409,7 @@ services:
     image: mynode_webapp:cyclingthere #node:20.12.2
     container_name: webcyclingthere
     volumes:
-      - /home/reisipi/dirty_repositories/cyclingthere:/app
+      - /home/youruser/dirty_repositories/cyclingthere:/app
       - .:/app
     working_dir: /app
     command: tail -f /dev/null

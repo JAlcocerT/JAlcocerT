@@ -76,7 +76,16 @@ See also [the OpenAI way](https://github.com/JAlcocerT/Streamlit-MultiChat/blob/
 
 ## Other OSS Audio Apps
 
-
 * https://github.com/beyondcode/writeout.ai
 
 > MIT |Transcribe and translate your audio files - for free
+
+---
+
+## Deep Dives
+
+- [Ask the Web with Streamlit and AI - Looking for a Job?](https://jalcocert.github.io/JAlcocerT/scrap-and-chat-with-the-web/)
+
+- [How to create music with AI Tools](https://jalcocert.github.io/JAlcocerT/music-with-ai-tools/)
+
+- [Selfhosted TTS](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/)

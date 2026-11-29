@@ -85,7 +85,7 @@ python3 -m venv scrap_remote_offers_venv
 source scrap_remote_offers_venv/bin/activate
 
 #./run_pracuj.sh
-#/home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
+#/home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/run_pracuj.sh
 
 #just with python would do the same
 python3 pracuj_v3.py
@@ -104,7 +104,7 @@ We will have records:
 
 ```sh
 sqlite3 ./job_offers_v3.db
-#sqlite3 /home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/job_offers_v3.db
+#sqlite3 /home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/job_offers_v3.db
 
 #SELECT * FROM your_table_name ORDER BY your_primary_key_column DESC LIMIT 5;
 
@@ -236,7 +236,7 @@ cd cv-check/Scrap_Pracuj
 nano run_pracuj_v3.sh
 pwd
 
-chmod +x /home/reisipi/cv-check/Scrap_Pracuj/run_pracuj_v3.sh
+chmod +x /home/youruser/cv-check/Scrap_Pracuj/run_pracuj_v3.sh
 ./run_pracuj_v3.sh
 ```
 
@@ -261,14 +261,14 @@ Now, CRON will execute the script **every day**:
 ```sh
 crontab -e
 #0 0 * * * /path/to/your/run_pracuj.sh >> /path/to/your/logfile.log 2>&1
-0 23 * * * /home/reisipi/cv-check/Scrap_Pracuj/run_pracuj_v3.sh
+0 23 * * * /home/youruser/cv-check/Scrap_Pracuj/run_pracuj_v3.sh
 ```
 
 See that **the CRON job is there**:
 
 ```sh
 crontab -l
-#python3 pracuj_v3.py >> /home/reisipi/dirty_repositories/cv-check/Scrap_Pracuj/script_output.log 2>&1
+#python3 pracuj_v3.py >> /home/youruser/dirty_repositories/cv-check/Scrap_Pracuj/script_output.log 2>&1
 ```
 
 ---

@@ -50,7 +50,6 @@ Plot your IoT Data with Grafana or any of these [BI Tools](https://jalcocert.git
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/grafana" title="Grafana" image="/blog_img/iot/grafana.png" subtitle="HomeLab Container Setup 🐋 ↗" >}}
 {{< /cards >}}
 
-
 ## Sensors
 
 1. The DHT sensors are quite popular and very simple to get started:
@@ -63,3 +62,17 @@ Plot your IoT Data with Grafana or any of these [BI Tools](https://jalcocert.git
   {{< card link="https://jalcocert.github.io/RPi/posts/rpi-iot-MLX90614/" title="MLX90614 with a Pi" image="/blog_img/iot/sensor-mlx.jpg" subtitle="Infrared (Contactless) Temperature Sensor Project with a Raspberry" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/pico-w/#ha-x-mqtt" title="HA x MQTT x PicoW" image="/blog_img/iot/picoW/ha/ha-dash-mqtt-temp.png" subtitle="Testing a PicoW with Home Assistant" >}}
 {{< /cards >}}
+
+---
+
+## Deep Dives & Practical Builds
+
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+
+- [(AIoT) How to QnA Sensor Data](https://jalcocert.github.io/JAlcocerT/langchain-chat-with-sensor-data/)
+
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+
+- [IoT x Plants x PyScipe BoM](https://jalcocert.github.io/JAlcocerT/plants-102-and-iot/)

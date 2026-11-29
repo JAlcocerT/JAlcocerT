@@ -320,3 +320,13 @@ This makes "Inverse Kinematics" for non-holonomic systems (like autonomous drivi
 | **Constraint Focus** | Restricts "where" you can be | Restricts "how" you can move |
 | **Example** | Revolute joint, gear pair | Rolling wheel, ice skate, sled |
 | **Solver Impact** | Reduces coordinate space | Restricts velocity space only |
+
+---
+
+## Related Posts
+
+Deepen your multi-body dynamics knowledge:
+
+- [OOP 101 for Engineers - Pendulum x 3Bodies](https://jalcocert.github.io/JAlcocerT/object-oriented-programming-101/)
+- [Engineering 101](https://jalcocert.github.io/JAlcocerT/engineering-101/)
+- [Engine videos](https://jalcocert.github.io/JAlcocerT/visualizing-engine-nvh/)

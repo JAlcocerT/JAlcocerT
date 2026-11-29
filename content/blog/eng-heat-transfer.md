@@ -606,3 +606,14 @@ Its files end in `.mo`.
 However, the "Py" in **PySpice**, **PyMarl**, and **PyMAPDL** (another thermal tool) indicates that they are **interfaces**. 
 
 They act like a translator: you write Python code, and the interface translates it into the "native tongue" of the heavy-duty simulation engine running in the background.
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)

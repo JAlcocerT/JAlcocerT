@@ -420,8 +420,8 @@ services:
     ports:
       - 8080:80
     volumes:
-      - /home/Docker/FileBrowser/config:/config
-      - /home/Docker/FileBrowser/data:/srv #same as Syncthing!
+      - /home/docker/filebrowser/config:/config
+      - /home/docker/filebrowser/data:/srv #same as Syncthing!
     restart: unless-stopped    
 
 networks:
@@ -513,3 +513,14 @@ rsync -avz root@157.678.45.123:/root/Docker/FileBrowser/ ./
 ```
 
 6. [Optionally] You can use **[Selfhostable Photo Management tools](/JAlcocerT/photo-management-tools)** and see what have been uploaded to Filebrowser
+
+---
+
+## Related Posts
+
+Learn from related SaaS building and business posts:
+
+- [How are you selling? Webify (v0.1) Edition](https://jalcocert.github.io/JAlcocerT/using-stripe-with-flask/)
+- [We/Books so that you DIY](https://jalcocert.github.io/JAlcocerT/interesting-books-and-diy-offer/)
+- [CRM and No Code Tools for Business](https://jalcocert.github.io/JAlcocerT/no-code-tools-for-business/)
+- [Firebase Auth SDK. Social Login and email verification.](https://jalcocert.github.io/JAlcocerT/firebase-auth-101/)

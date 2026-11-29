@@ -628,7 +628,7 @@ services:
       - PGID=1000
       - TZ=Etc/UTC
     volumes:
-      - /home/Docker/grav/config:/config
+      - /home/docker/grav/config:/config
     ports:
       - 80:80
     restart: unless-stopped

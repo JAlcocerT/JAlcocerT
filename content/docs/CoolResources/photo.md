@@ -17,7 +17,6 @@ Chances are you have a camera and a [good enough smartphone](https://jalcocert.g
 
 ---
 
-
 1. https://github.com/KDE/digikam
 
 ```sh
@@ -25,7 +24,6 @@ flatpak install flathub org.kde.digikam
 ```
 
 2. PhotoQT
-
 
 3. dupeGuru
 
@@ -51,7 +49,6 @@ sudo apt install dupeguru
 5. Darktable, RawTherapee *as OSS alternatives to adobe lightroom*
 
 5. For background removal, try...
-
 
 The best open source background removal tool currently known is **withoutbg**, an open-source application that works locally on your device without uploading images to the cloud, ensuring privacy.
 
@@ -81,3 +78,13 @@ Withoutbg is the best if you want open-source, local, privacy-focused background
 * https://github.com/danielgatis/rembg
 
 > MIT |  Rembg is a tool to remove images background 
+
+---
+
+## Deep Dives
+
+- [Tools for better Photo Management and BackUps](https://jalcocert.github.io/JAlcocerT/photo-management-tools/)
+
+- [Awsome Photo Galleries for your Blog](https://jalcocert.github.io/JAlcocerT/open-source-photo-gallery/)
+
+- [More Photo and Video fun stuff](https://jalcocert.github.io/JAlcocerT/photo-video-tinkering/)

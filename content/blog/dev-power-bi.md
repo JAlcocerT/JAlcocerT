@@ -935,3 +935,13 @@ Here are the essential sections for a comprehensive **Technical Specification (T
 The "Architect's Checklist"
 
 If you are missing any of these sections, you have a **Technical Debt** risk.
+
+---
+
+## Related Posts
+
+Explore related optimization and tinkering projects:
+
+- [Just Data Animations x Kilo Code](https://jalcocert.github.io/JAlcocerT/ai-scripts-and-animated-data/)
+- [Dron Telemetry 101](https://jalcocert.github.io/JAlcocerT/betaflight-dron-telemetry/)
+- [FEM and a Self-Optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/)
