@@ -1,6 +1,6 @@
 ---
 title: "[JAlcocerTech] Services and BiP"
-date: 2026-11-20T09:20:21+01:00
+date: 2026-11-28T09:20:21+01:00
 draft: false
 tags: ["Roadmap26","CF KV","Scoop","Grype vs Syft vs Trivy vs Gitleaks"]
 description: 'All you need is to have vision (and agents).'
@@ -11,6 +11,10 @@ math: true
 **Tl;DR**
 
 Shipping is [the foundation](https://www.seangoedecke.com/shipping-is-the-foundation/)
+
+https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md
+
+https://github.com/JAlcocerT/jalcocertech/tree/main-site-cloudflare-hub
 
 **Intro**
 
@@ -508,7 +512,7 @@ PyVision have been a great discovery
 
 For `yt-distil` i was using lately local stt
 
-And to acelerate my yt video creation, Ive been using voicebox, properly backedup lately with my voice cloned to read the captions.
+And to acelerate my yt video creation, Ive been [using voicebox](https://fossengineer.com/voicebox-local-ai-voice-studio/), properly backed up lately with my voice cloned to read the captions.
 
 What are some use cases around this?
 
@@ -518,6 +522,8 @@ What are some use cases around this?
 2. Prepare for ~~tech~~ interviews
 3. Improve your speech, articulation fluency
 4. Ship a PoC after a conversation in a plane
+
+> Ive also put together a speech sparring as a PWA via a PIO (for the records, in 35 min)
 
 
 #### Homelab Hardening
@@ -601,7 +607,7 @@ There is much more to say now https://github.com/JAlcocerT/slubne-chwile-y26/tre
 
 Started in [May/June](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-snapshot/#iot-crops-and-energy)
 
-And recently plugged a [Shelly to improve my selfhosting](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/):
+And recently plugged a [**Shelly** to improve my energy selfhosting data](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/):
 
 ```sh
 npx wrangler pages project list
@@ -610,6 +616,14 @@ npx wrangler pages project list
 * https://go-solar.pages.dev - *which i needed to migrate away from Carto as it now requires API key*
 * https://aerothermics-landing.pages.dev
 * https://solar-trajectory.pages.dev  
+
+For tinkering, reclaim some independencem [blackout prep work](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#blackout-prep-work) or off-grid setup
+
+Whatever, this is just interesting to understand our lifestyle footprint in the planet :)
+
+```sh
+cd ./poc/go-solar-water
+```
 
 {{% details title="Integrations for sizing... 🚀" closed="true" %}}
 
@@ -636,6 +650,12 @@ Only **three** give you both solar radiation and precipitation together out of t
 If you want a **single unified pipeline** that pulls both solar and rain for any coordinate in Europe without merging separate sources, stick to **Open-Meteo** (for speed and Home Assistant compatibility) or **ERA5-Land** (for maximum scientific detail).
 
 {{% /details %}}
+
+If you enjoyed the TRVZB, you can get inspired by ppl on the internet that have done:
+
+1. OSS thermostats: *a functional and good looking*
+2. PPL that changed a diesel setup to aerothermics and go from 3k$a winter to 0.5k in heating
+3. PPL doing [HVAC CFD simulations with openfoam](https://www.youtube.com/watch?v=2gq0v0pNupA), yep, [fluidmechanics](https://jalcocert.github.io/JAlcocerT/fluids/) + [heat transfer](https://jalcocert.github.io/JAlcocerT/heat-transfer-ice/#can-freecad-do-this) around [this OSS physics stack](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-snapshot/#open-physics).
 
 ### EayP v5 x EmDash x Monolith
 

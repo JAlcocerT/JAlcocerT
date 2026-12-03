@@ -689,7 +689,7 @@ In essence, Typbot offers a ready chatbot-building experience with self-hosted o
 * https://gitlab.com/baserow/baserow
 * https://gitlab.com/baserow/baserow/-/blob/develop/LICENSE
 
-Can be SelfHosted or use: https://baserow.io/database
+Can be SelfHosted or use: `https://baserow.io/database`
 
 > Baserow is an open source no-code database and Airtable alternative.
 

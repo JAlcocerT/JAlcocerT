@@ -235,15 +235,11 @@ and the [data driven insulation](https://jalcocert.github.io/JAlcocerT/data-driv
 
 Coming from [this post](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-snapshot/).
 
-
-https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md
-
-https://github.com/JAlcocerT/jalcocertech/tree/main-site-cloudflare-hub
-
-
 ## Real Engineering
 
-Lets use [open physics](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-snapshot/#open-physics) to do cool stuff
+Use such [open physics stack](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-snapshot/#open-physics) to do cool stuff: energy, fluid mechanics, heat transfer, mechanics (movement, FEM)...whatever you want!
+
+> Its all about taking best practices from science and blend them with the software development ones
 
 ### Energy Solutions
 
@@ -264,9 +260,9 @@ Luckily, we can simulate that in advance:
 https://youtu.be/Jf6WlQyYer0 -->
 
 1. PV optimum orientation
-2. PV+Heat
-3. PV+Batteries
-4. PV + 
+2. PV + Heat
+3. PV + Batteries
+4. PV + Batteries + Heat
 5. Building x Sun rays
 6. AC for my house: [whats enough?](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#which-ac-is-enough-for-my-house)
 

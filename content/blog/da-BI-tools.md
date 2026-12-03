@@ -709,8 +709,6 @@ Additional Databases and Tools:
 - **Elasticsearch (ES)**
 - **InfluxDB**
 - **Graphite**
-- **OPENFoam**
-
 
 Whatever BI technology you are using, make sure to understand how it adds values to the final users.
 

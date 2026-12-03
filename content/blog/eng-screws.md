@@ -1,6 +1,6 @@
 ---
 title: "Screws are a thing"
-date: 2026-12-01
+date: 2026-12-09
 draft: false
 tags: ["3D","Design","Freecad x Calculix BESO","CADcraft","FEM x mbsd"]
 description: 'Another rabbit-hole..'

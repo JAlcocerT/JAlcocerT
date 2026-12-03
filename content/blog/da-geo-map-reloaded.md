@@ -14,13 +14,13 @@ Doing cool stuff with [geo data, *sun* and blender](#blender-x-gis)
 
 **Intro**
 
-* WHY Im writting this post: *Bc*
-* WHAT [Ive learnt](#conclusions) with it: *Ive ended*
+* WHY Im writting this post: *Bc I got to know the GIS concept*
+* WHAT [Ive learnt](#conclusions) with it: *Ive ended up tinkering with the French DFV data again and simulating how mountains affect the sun hours of a given building*
 
 
 Coming from [this post](https://jalcocert.github.io/JAlcocerT/geo-maps-and-data/#geo-from-r-to-py)
 
-I got to know about ArcGis and GeoGis.
+I got to know about **ArcGis and GeoGis**.
 
 Ive seen ppl doing cool stuff with: [blenderGis adon](https://www.youtube.com/watch?v=4R4xRH-Nyac), [maplibre and maptiler](https://www.youtube.com/watch?v=uPM2gNSWX9o&list=PLAxJ4-o7ZoPcfLJ0w7k-woHJXkbjSiKb3) and [f4map](https://www.youtube.com/results?search_query=f4map)
 <!-- 
@@ -86,6 +86,7 @@ cd ./poc/building-geo-to-blender
 
 ## SelfHosted GPX
 
+Some tools for the routes and related GPX's:
 
 0. GPXStudio - https://github.com/gpxstudio/gpx.studio
 
@@ -141,14 +142,7 @@ https://www.youtube.com/watch?v=pK_fSEp_OzQ
 
 7. [GeoPulse](https://fossengineer.com/selfhosting-geopulse/)
 
-8. Others:
-
-https://github.com/mendhak/gpslogger/
-
-https://github.com/dietrichmax/colota
-
-
-https://github.com/dawarich-app/atlas
+8. Others: `https://github.com/mendhak/gpslogger/`, `https://github.com/dietrichmax/colota`, `https://github.com/dawarich-app/atlas`
 
 ### Mobile GPX Apps
 
@@ -159,16 +153,17 @@ https://github.com/dawarich-app/atlas
 
 ## GoPro GPS
 
-https://box2overtake.com/blog/pitlane/#try-it
-https://github.com/jlleongarcia/Py_RouteTracker
-https://pitlane.box2overtake.com/
+A friend has put together: https://box2overtake.com/blog/pitlane/#try-it
+
+> https://github.com/jlleongarcia/Py_RouteTracker
+
+> > https://pitlane.box2overtake.com/
 
 ## Building around GeoData
 
 ### French DFV Prices x Geo
 
-
-If you like housing analytics and you live in France, you are in paradise:
+If you like **housing analytics** and you live in France, you are in paradise:
 
 ```sh
 python scripts/build_transaction_map.py
@@ -241,7 +236,7 @@ Pass 2 — the raster that overturned step 7's diagnosis
 
 **10. Composite → `composite_map.py`.** Blend the raster onto real OSM tiles. Nominally an illustration; actually the georeferencing check — the pale corridor lands exactly on the Valentin and the D918.
 
-## The shape underneath it
+**The shape underneath it**
 
 Three habits did most of the work, and they're all lifted from your existing projects rather than invented:
 
@@ -251,11 +246,11 @@ Three habits did most of the work, and they're all lifted from your existing pro
 
 - **Refuse rather than degrade.** Both the point script and the raster script *exit* with the march radius that would fit instead of letting rays edge-clamp — because edge-clamping silently flattens distant ridges into a sunnier answer and leaves no trace in the output.
 
-Stack: Python stdlib for the data plumbing, numpy for the marching, scipy for the statistics, Pillow for the rasters, matplotlib for the charts, Leaflet for the maps. No database, no GDAL, no npm.
+> Stack: Python stdlib for the data plumbing, numpy for the marching, scipy for the statistics, Pillow for the rasters, matplotlib for the charts, Leaflet for the maps. No database, no GDAL, no npm.
 
 ### Solar Rays x Buildings in a Geolocation
 
-For an off-grid or heat-pump build, annual totals are the wrong statistic and December is the whole design constraint.
+For an off-grid or heat-pump build, annual totals are the wrong statistic and **December is the whole design constraint**.
 
 Yep, [the sun is interesting](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#the-sun-is-interesting).
 
@@ -282,6 +277,8 @@ cd ./poc/blender-
 
 
 #### Coasting behind an ebike
+
+I was behind an ebike in a section of this ride:
 
 > https://www.komoot.com/es-es/tour/3144407523
 
@@ -366,7 +363,7 @@ cd ./tinker/hermesagent/mbsd/bike-practicas-cdm
 Do more *with a feedback loop*.
 {{< /callout >}}
 
-Not sure about you, but im doing:
+Not sure about you, but im doing stuff:
 
 ```mermaid
 flowchart LR
@@ -419,7 +416,7 @@ flowchart LR
 
 1. For Spain
 
-* https://penotariado.com/inmobiliario/en/housing-price-finder
+* `https://penotariado.com/inmobiliario/en/housing-price-finder`
 
 You can correlate [with household income](https://www.ine.es/ADRH/?config=config_ADRH_2023.json&showLayers=ADRH_2023_Renta_media_por_hogar_cache&level=5)
 

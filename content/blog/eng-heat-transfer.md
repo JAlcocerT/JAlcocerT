@@ -543,6 +543,15 @@ The main approaches:
 
 **OpenFOAM** (via the `reactingFoam` or `XiFoam` solvers) is the main OSS option. `XiFoam` implements the flame wrinkling model for SI engines; `reactingFoam` handles diesel spray combustion with injector models.
 
+```sh
+sudo apt update && sudo apt install openfoam14
+```
+
+```sh
+sudo apt update && sudo apt install -y gmsh paraview
+gmsh --version && paraview --version
+```
+
 #### Which Model for Which Question
 
 | Question | Model |

@@ -2,7 +2,7 @@
 title: "Energy around a SelfHosted environment"
 date: 2026-11-12
 draft: false
-tags: ["PV vs SAHP vs HVAC","Shelly x INA226","Tech Talk","SCADA"]
+tags: ["PV vs SAHP vs HVAC","Shelly x INA226","Tech Talk","SCADA","SONOFF TRVZB"]
 description: 'Its happening'
 url: 'selfhosting-energy-monitoring'
 math: true
@@ -10,7 +10,7 @@ math: true
 
 **TL;DR**
 
-Ive connected a Shelly to home and my iot dashboard.
+Ive connected a Shelly and a TRVZB to home and my iot dashboard.
 
 ---
 
@@ -175,9 +175,11 @@ In theory paired with the shelly the system would know when to feed or not energ
 
 The bluetti setup as SAI/UPS have saved me from some energy cuts affecting my modem and my x300 homelab.
 
-It stores 18Ah and i can plug solar panels with open circuit voltage of up to 28V.
+It **stores 18Ah** and i can plug solar panels with open circuit voltage of up to 28V.
 
 For bigger more efficient panels, you'd need panels with 48V
+
+> This one will provide enough power for a one day WFH without power for your router and laptop
 
 #### 1s 18650 x TP
 
@@ -215,24 +217,33 @@ pie title ESP32 Energy
          "VoltageDivider" : 1
 ```
 
+I made some [tweaks to the script](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2/z-setups) to make the esp32 last longer [during winter time](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-setups/esp32_panel_dht_pump_winter.ino):
+
+
 {{< callout type="info" >}}
 After simulating the sun you can gather, you might consider [a 1s2p](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#1s2p-5v) setup to accomodate further cloudy days
 {{< /callout >}}
 
-#### 3s 18650 x BMS x PWM
+Remember that for series setups like: 3s 18650 x BMS x PWM, the BMS is required to manage the voltage of each individual cell
 
-I applied this one for the watering setup.
+When you have them in paralel, you dont need one as they are all independetly and can be simply charge until their max voltage 
+
+> You can apply any of those setups for your automatic watering setup
+
+Just consider that it will have enough voltage for your pump/motor and that it will have enough energy capacity to resist the load any given number of days you design for
 
 
 ---
 
 ## Solar
 
-If you just got potential, its time for you to make power:
+If you just got potential, its time for you to **make power**:
 
 {{< callout type="info" >}}
 See [a panel I-V](https://github.com/JAlcocerT/poc/tree/main/physics-electronics/solar-panel) with the esp32
 {{< /callout >}}
+
+While tinkering during summer with solar, there were few interesting concepts:
 
 ### MPPT vs PWM
 
@@ -264,15 +275,16 @@ Last time i left it at [building geo PL](https://github.com/JAlcocerT/poc/tree/m
 
 Ive covered recently few projects that help with house design: [house planner](https://fossengineer.com/selfhosting-house-planner-floor-plan-3d/), 
 
-1. House Planner post (fossengineerpapermod/content/posts/house-planner-post.md) — best match. It works with true-scale 2D floor plans, 3D previews, rooms, plot/site context, utilities, underfloor heating, estimates, and versions. Use this first to test layout options.
-2. CADCraft post (fossengineerpapermod/content/posts/cadcraft-post.md) — useful if your architect can provide DXF/DWG files. It is focused on 2D drafting, layers, dimensions, snaps, hatches, and technical drawings.
+1. [House Planner](https://fossengineer.com/selfhosting-house-planner-floor-plan-3d/) — best match. It works with true-scale 2D floor plans, 3D previews, rooms, plot/site context, utilities, underfloor heating, estimates, and versions. Use this first to test layout options.
+2. [CADCraft](https://fossengineer.com/cadcraft-rust-autocad-alternative/) — useful if your architect can provide DXF/DWG files. It is focused on 2D drafting, layers, dimensions, snaps, hatches, and technical drawings.
 3. BIMCraft post (fossengineerpapermod/content/posts/bimcraft-post.md) — useful for developing the plans into a structured building model with walls, doors, windows, rooms, levels, MEP, schedules, and IFC. However, it is early-stage and dated December 2026, so it is future-dated relative to today.
-4. FreeCAD post (fossengineerpapermod/content/posts/freecad-post.md) — useful for parametric architectural details, custom furniture, stairs, cabinetry, and technical components, but less convenient for quickly planning an entire house.
-5. Blender post (fossengineerpapermod/content/posts/blender-post.md) — useful after the layout is fixed, for interior visualization, materials, lighting, and realistic walkthroughs.
+4. [FreeCAD](https://fossengineer.com/selfhosting-freecad/) post — useful for parametric architectural details, custom furniture, stairs, cabinetry, and technical components, but less convenient for quickly planning an entire house.
+5. [Blender](https://fossengineer.com/selfhosting-blender/) post (fossengineerpapermod/content/posts/blender-post.md) — useful after the layout is fixed, for interior visualization, materials, lighting, and realistic walkthroughs.
 
-> architect 2D plan → House Planner → CADCraft/BIMCraft → Blender
+> Architect 2D plan → House Planner → CADCraft/BIMCraft → Blender
 
-I did not find your actual architect plan files in the Desktop folders, only the Fossengineer repository. If you provide the PDF, image, DXF, or DWG plans, I can tell you exactly which tool fits them and what can be extracted or redesigned.
+> > Having in mind geo tools like [blenderGIS](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/#blender-x-gis) or RustGIS can be helpful!
+
 
 #### What to do with excess sun energy?
 
@@ -292,7 +304,7 @@ It seems that calling dashboard to such project is an understatement.
 
 And it actually makes sense.
 
-In facts, such systems are a self-hosted SCADA (one of [PLC](https://en.wikipedia.org/wiki/Programmable_logic_controller)).
+In facts, such systems are a **self-hosted SCADA** (one of [PLC](https://en.wikipedia.org/wiki/Programmable_logic_controller)).
 
 {{< cards >}}
   {{< card link="https://ebooks.jalcocertech.com" title="Free Knowledge ↗" icon="book-open" >}}
@@ -317,11 +329,34 @@ Anyways, im consolidating now all learnings around solar of the year: including 
 
 Using [these brand assets](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
 
-
-
 ### Blackout Prep work
 
-Get to know your [consumptions data](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy-consumption-data-points)
+Or interesting stuff you can tinker with for the price of the latest iphone
+
+1. Get to know your [consumptions data](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy-consumption-data-points).
+
+Not just the totals and avg per day
+
+But the actual consumption pattern (TIME matters!)
+
+> For this, Ive used the Shelly Pro EM-50A
+
+2. Think about plan B's: batteries are a thing and having the CM and homelab with [the bluetti as USP](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) is a nice first step to avoid micro-cuts and keep with your WFH setup without interruptions
+
+> When the 18Ah= are short for your 3/4kwh daily consumption, you can think about some battery+micro-inverters to which you can plug and play some solar panels
+
+
+3. Gain awareness of other energies that you are using at home, like heating water for radiators in winter, for which you can make some automations around devices like the Sonoff `https://www.zigbee2mqtt.io/devices/TRVZB.html`
+
+![alt text](/blog_img/data-experiments/iot-dashboard-v2-trvzb.png)
+
+At `http://192.168.1.2:3038/?tab=heating`
+
+> The installation was really simple, I didnt even need to use the included adapters, as M30×1.5 threads worked out of the box
+
+> > I havent figure out a way to measure this with the same details as the Shelly does
+
+4. Collecting rain water and being aware on how to process it for consumption is another topic and a nice *Capex vs Opex* talk :)
 
 
 ### HomeLab Updates 1126
@@ -385,24 +420,37 @@ I was tired of quite frequently wifi issues with my ISP router and swap it for [
 
 #### Router x VPN
 
-[This](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/#travel-router-as-home-router) worked and I updated my CM.
+[This](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/#travel-router-as-home-router) worked and I updated my CM to say bye for good to the ISP one.
 
-* https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns
+The travel router, for its purpose, as I didnt want to have it ON all day.
 
 `http://192.168.8.1/#/lanip` - `#/multiwan`
 
 {{< callout type="info" >}}
-You can have same SSID for `5g` & `2.4g` and the latter will be needed for the shelly connectivity
+You can have same SSID for `5g` & `2.4g` as the latter will be needed for the shelly connectivity
 {{< /callout >}}
+
+You can also choose which devices' traffic is routed through the VPN, should you want to configure one.
+
+Why not all devices?
+
+Well, some apps, like Disney Plus can complain that you are not were you should be or they somehow realize that you are using a VPN. Probably they have some list of IPs or the [name of typical providers](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#proton-for-all).
+
+I can imagine thats sth you can avoid with a VPS and wgeasy.
+
+Also used this chance to improve the DNS setup:
+
+* https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns
 
 
 #### x DNS
 
-Technitium x [Unbound](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#unbound-dns) has been interesting in the dell.
+Technitium x [Unbound](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#unbound-dns) has been interesting in the dell and omarchy.
 
 Ive been wondering to bring the setup to the homelab and use it from the router from each device at home.
 
-https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#proton-for-all
+Ive tested for few weeks first withing Omarchy, asking codex to add to blacklist strange DNS queries programmaticaly
+
 
 ---
 
@@ -482,6 +530,10 @@ When portability, static output, rollback and githistory matter just go for a  g
 {{< /callout >}}
 
 > You can also have a look to: `https://github.com/sveltia/sveltia-cms` or to foldergram
+
+### SONOFF TRVZB
+
+A modulating thermostatic valve
 
 ---
 

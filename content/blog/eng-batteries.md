@@ -56,6 +56,8 @@ The financial and energy breakdown for a trip in the Cupra EV:
 
 This has been very useful for my automatic watering setup
 
+Ive gained confidence around DC, even saw the internals of the typical DC car plugs:
+
 <!-- https://youtube.com/shorts/1nK0-MDh7LY -->
 
 {{< youtube "1nK0-MDh7LY" >}}

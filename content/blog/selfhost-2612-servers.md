@@ -1,9 +1,9 @@
 ---
 title: "Just SelfHosted"
-date: 2026-12-01T23:20:21+01:00
+date: 2026-12-04
 draft: false
 tags: ["DNS x SSL","Glances","BackUps x P2P","Nala"]
-description: 'Selfhosting.'
+description: 'Selfhosting in the AI era.'
 url: 'selfhosting-and-servers-review'
 ---
 
@@ -32,7 +32,11 @@ https://github.com/swingmx/swingmusic
 
 This has been my route towards OSS.
 
-Some are still paiting OSS as mad max.
+```sh
+whois fossengineer.com | grep -i -E "(creation|created|registered)"
+```
+
+Some are still painting OSS as mad max.
 
 With chaos and things breaking all the time.
 
@@ -135,6 +139,7 @@ https://github.com/lissy93/personal-security-checklist
 Security, OSTINT etc matters and these can help:
 
 1. `https://github.com/fail2ban/fail2ban`
+
 2. For security monitoring, consider [these homelab hardening notes](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-bip/#homelab-hardening) and [skills](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills/security-audit/scripts)
 
 ### Networking
@@ -352,6 +357,7 @@ npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
 
 2. Write / blog: *margin CMS, field notes CMS*
 
+3. Speech Sparring
 
 
 ### Learnings with HomeLab
@@ -401,7 +407,7 @@ TCP is while UDP...
 
 Seed Phrase vs. Private Key
 
-Your 12 words (often called a **seed phrase** or **recovery phrase**) are **not** your private key, but they are the **master key** that can generate all of your individual private keys.
+The 12 words (often called a **seed phrase** or **recovery phrase**) are **not** your private key, but they are the **master key** that can generate all of your individual private keys.
 
 * [2510](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-oct-2025/#files-files-files)
 * [2509](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/)
@@ -416,7 +422,11 @@ More notes in [activating HA](https://github.com/JAlcocerT/Home-Lab/tree/main/je
 
 Take [seriously your homelab security](https://jalcocert.github.io/JAlcocerT/homelab-security/)
 
-If you dont, you might get strange ads within Umami web analytics UI.
+{{< callout type="info" >}}
+**Security** is [a process](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-bip/#homelab-hardening), not a snapshot.
+{{< /callout >}}
+
+> If you dont, you might get strange ads within Umami web analytics UI :)
 
 ## Configuring an OS
 
@@ -479,9 +489,14 @@ I compared [clouds](https://jalcocert.github.io/Linux/docs/linux__cloud/cloud/#o
 
 ### ProtonCLI x Rust
 
+The OSS file syncs clients are far from perfect.
+
 How about [taking this](https://proton.me/blog/proton-drive-cli) and making a desktop that doesnt is cool?
 
 * https://github.com/ProtonDriveApps/sdk
+
+
+You have:
 
 > How about doing the same for Nextcloud?
 

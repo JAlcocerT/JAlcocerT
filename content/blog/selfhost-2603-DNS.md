@@ -606,6 +606,8 @@ If you want to tinker with CLIs: have a look to tmux and ghostty.
 
 Well, not for all as they dont have a proton drive linux desktop app....yet.
 
+Despite being development an ecosystem recently, it seems, this concerns the community.
+
 {{< cards cols="1" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/rclone" title="Rclone | Docker Config 🐋 ↗" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/blob/main/sftp-go" title="STFP-Go | HomeLab Config 🐳 ↗"  >}}

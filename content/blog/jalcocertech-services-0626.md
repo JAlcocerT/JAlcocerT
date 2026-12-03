@@ -537,12 +537,16 @@ choco install opencode
 
 Across the physics series, I have been building tinkering with **this OSS stack**:
 
+{{< callout type="info" >}}
+There is nothing stopping you for using these programmatically and record each design decision as a code
+{{< /callout >}}
+
 Geometry / CAD / Rendering
 
-- CadQuery - Python-first parametric CAD; your preferred agentic CAD bridge.
-- OpenSCAD - simple code-based CSG CAD, good for lightweight STL-style parts.
-- FreeCAD - GUI CAD, FEM workbench, STEP/IGES workflows.
-- Blender - mesh-based rendering, animation, visual realism, Python scripting.
+- **CadQuery** - Python-first parametric CAD; your preferred agentic CAD bridge.
+- **OpenSCAD** - simple code-based CSG CAD, good for lightweight STL-style parts.
+- **FreeCAD** - GUI CAD, FEM workbench, STEP/IGES workflows.
+- **Blender** - mesh-based rendering, animation, visual realism, Python scripting.
 - Build123d - mentioned as a more Pythonic CadQuery-like alternative.
 - Three.js - WebGL visualization / web rendering.
 - Matter.js - 2D physics engine for web demos.
@@ -556,8 +560,8 @@ MBSD / Mechanics / Symbolic Math
 
 FEM / Structural / Multiphysics:
 
-- FreeCAD FEM
-- CalculiX
+- **FreeCAD FEM**
+- **CalculiX**
 - Elmer FEM
 - Code_Aster
 - Salome-Meca
@@ -566,14 +570,14 @@ FEM / Structural / Multiphysics:
 - SfePy
 - CALFEM for Python
 - Akantu
-- Gmsh
+- **msh**
 - Netgen
-- PyVista
+- **PyVista**
 - ParaView
 
 CFD / Fluids:
 
-- OpenFOAM
+- **OpenFOAM**
 - FreeCAD CfdOF
 - Elmer FEM
 - pySPH
@@ -587,20 +591,20 @@ Thermal / Thermodynamics:
 - OMPython
 - PyMarl
 - HeatraPy
-- PySpice was also mentioned in the broader thermal/electronics tooling context.
+- PySpice *was also mentioned in the broader thermal/electronics tooling context*
 
 Electronics / Electromagnetism / IoT:
 
-- KiCad
+- **KiCad**
 - Atopile
-- PySpice
+- **PySpice**
 - OpenModelica
 - Schemdraw
 - [Velxio](https://fossengineer.com/selfhosting-velxio-arduino/)
 - Arduino IDE
 - ESPHome
-- EMQX
-- MQTT
+- **EMQX**
+- **MQTT**
 - Prometheus
 - Grafana
 - TimescaleDB
@@ -612,7 +616,7 @@ Content / Visualization
 - Matplotlib - plots, GIFs, validation visuals.
 - D3.js - mentioned as promising for data/visualization.
 
-If I had to reduce your physics OSS stack to the “core pipeline,” it is:
+If I had to reduce the **physics OSS stack** to the “core pipeline,” it is:
 
 SymPy / NumPy / SciPy
 → MBSD Python framework
@@ -621,7 +625,7 @@ SymPy / NumPy / SciPy
 → PyVista / ParaView / Blender / Three.js / Remotion
 → MQTT / EMQX / Grafana for real-world sensor feedback
 
-The strongest recurring pattern in your posts is: physics as code → geometry as code → simulation as code → visualization as code → sensors to ground the model.
+The strongest recurring pattern is: physics as code → geometry as code → simulation as code → visualization as code → sensors to ground the model.
 
 ### DNS is a thing
 

@@ -297,11 +297,11 @@ While the "math" matches up beautifully for **Laminar Flow** (smooth water), it 
 
 ### Tools
 
-1. https://github.com/projectchrono/chrono
+1. `https://github.com/projectchrono/chrono`
 
 > High-performance C++ library for multiphysics and multibody dynamics simulations
 
-2. https://github.com/OpenModelica/OpenModelica
+2. `https://github.com/OpenModelica/OpenModelica`
 
 > OpenModelica is an open-source Modelica-based modeling and simulation environment intended for industrial and academic usage.
 
@@ -314,7 +314,24 @@ While the "math" matches up beautifully for **Laminar Flow** (smooth water), it 
 FreeCAD has two relevant workbenches:
 
 - **FEM Workbench** — structural and thermal FEM via CalculiX and Elmer solvers, with a GUI mesh generator. Good for static stress and simple heat transfer, not CFD.
-- **CfdOF Add-on** — a CFD workbench built on top of **OpenFOAM**. 
+- **CfdOF Add-on** — a CFD workbench built on top of **OpenFOAM**.
+
+```sh
+sudo apt update && sudo apt install openfoam14
+```
+
+```sh
+sudo apt update && sudo apt install -y gmsh paraview
+gmsh --version && paraview --version
+```
+
+You can do [such experiments](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/drone/48-transient-blade-resolved-cfd):
+
+![alt text](/blog_img/data-experiments/blade-resolved-case-0.12s.gif)
+
+{{< callout type="warning" >}}
+Such experiment of 0,12s took 98 min and 7.7gb of space - *Punto a punto, instante a instante*
+{{< /callout >}}
 
 You define geometry in FreeCAD, mesh it (SnappyHexMesh or cfMesh), set boundary conditions, and run OpenFOAM in the background. 
 

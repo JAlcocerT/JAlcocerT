@@ -3,7 +3,7 @@ title: "Selfhosted TTS"
 date: 2026-10-25
 draft: false
 tags: ["Kokoro","VoiceBox","SunoAI x music","VPS x DR Test","ONT x DHCP"]
-description: 'A homelab that speaks.'
+description: 'A homelab that speaks and a keychron J2'
 url: 'selfhosted-tts'
 ---
 
