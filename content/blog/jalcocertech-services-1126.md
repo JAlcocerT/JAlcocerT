@@ -12,10 +12,6 @@ math: true
 
 Shipping is [the foundation](https://www.seangoedecke.com/shipping-is-the-foundation/)
 
-https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md
-
-https://github.com/JAlcocerT/jalcocertech/tree/main-site-cloudflare-hub
-
 **Intro**
 
 * WHY Im writting this post: *Bc ive taken the PHF fwk, PIOs concepts to [go from inbound reactive fwk to an outbound generative one](#a-change-of-mindset)*
@@ -220,6 +216,9 @@ mindmap
 McKinsey’s framework Three Horizons of Growth, and it focuses on managing innovation across different timeframes rather than product lifecycle actions.   
 
 BCG Growth-Share Matrix (Cash Cows, Stars, Dogs, Question Marks) is ~ PLC.
+
+![Porsche design](/blog_img/outro/porsche.png)
+
 
 ---
 
@@ -537,6 +536,7 @@ Together with some [**skills** & scripts](https://github.com/JAlcocerT/poc_webs_
 ```sh
 # sudo bash -c 'audit_parent=$(mktemp -d /tmp/auditmagnet-host-XXXXXX) && .agents/skills/security-audit/scripts/security-audit.sh --image auditmagnet-prod:202611 --source . --output-dir "$audit_parent/run" --host'
 sudo bash -c 'audit_parent=$(mktemp -d /tmp/auditmagnet-host-XXXXXX) && .agents/skills/security-audit/scripts/security-audit.sh --image auditmagnet-prod:202611 --source . --output-dir "$audit_parent/run" --host && chown -R "$SUDO_USER:$SUDO_USER" "$audit_parent" && echo "Report saved to: $audit_parent/run"'
+
 #sudo chmod -R a+rX /tmp/auditmagnet-host-6Woowg
 #curl -sSfL https://get.anchore.io/syft | sudo sh -s -- -b /usr/local/bin
 #curl -sSfL https://get.anchore.io/grype -o install-grype.sh
@@ -564,7 +564,7 @@ Coming from [here](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-u
 2. Zettel blog notes, weekly work summarizer
 3. huashu design
 4. blog post editor, image gen
-5. testing: https://github.com/DietrichGebert/ponytail with caveman
+5. testing: `https://github.com/DietrichGebert/ponytail` with caveman
 
 Most importantly: *homelab security checks skills, together with [web stuff](https://github.com/JAlcocerT/jalcocertech-core/tree/main/.claude/skills/site-analytics-review) from performance,search and cf analytics skills, a [lead hub](https://github.com/JAlcocerT/jalcocertech-core/tree/main/leads-hub/hub) like [inbound leads checks](https://github.com/JAlcocerT/jalcocertech-core/tree/main/.codex/skills/leads-review)*.
 

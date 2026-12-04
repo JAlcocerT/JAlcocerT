@@ -1,8 +1,8 @@
 ---
 title: "Just SelfHosted"
-date: 2026-12-04
+date: 2026-12-05
 draft: false
-tags: ["DNS x SSL","Glances","BackUps x P2P","Nala"]
+tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs"]
 description: 'Selfhosting in the AI era.'
 url: 'selfhosting-and-servers-review'
 ---
@@ -15,6 +15,12 @@ Five (+) years with selfhosting...
 
 * Why Im writting this post:
 * What Ive learnt with it:
+
+
+https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md
+
+https://github.com/JAlcocerT/jalcocertech/tree/main-site-cloudflare-hub
+
 
 Put the time and the digital world is yours.
 
@@ -84,7 +90,7 @@ https://www.bitdoze.com/self-hosted-apps-cloudflare-workers/#second-brain--723-
 https://www.bitdoze.com/deploy-emdash-cloudflare-workers/
 https://www.bitdoze.com/emdash-send-email/
 
-
+* https://selfhosted.show
 https://github.com/Pouzor/homelable?ref=selfh.st
 
 Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
@@ -296,6 +302,21 @@ You can also create your own, for example: *so that your battery wont charge ove
 
 ## Conclusions
 
+BLDC pump
+
+vs stepper/servos (brushed) like the sg90
+
+
+
+
+https://levels.io/
+
+Compensations be like https://www.levels.fyi/2025/
+
+> https://www.levels.fyi/heatmap/europe/
+
+
+
 Selfhosting and self-learning about servers have opened my mind by brute force these last years.
 
 {{< cards >}}
@@ -318,12 +339,55 @@ docker system df
 ```
 
 
+Mermaid...
+
+```mermaid
+xychart
+    title "Sales Revenue"
+    x-axis [jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec]
+    y-axis "Revenue (in $)" 4000 --> 11000
+    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+    line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
+```
+
+{{< hextra/feature-grid >}}
+ 
+  {{< hextra/feature-card
+    title="Pi's are cool"
+    subtitle="Single Board Computers and IoT Stuff"
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
+    link="https://jalcocert.github.io/RPi/"
+  >}}
+
+  {{< hextra/feature-card
+    title="How could I miss AI?"
+    subtitle="If this is what I do for free. Imagine..."
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(142,53,74,0.15),hsla(0,0%,50%,0));"
+    link="https://www.jalcocertech.com"
+  >}}
+
+    {{< hextra/feature-card
+    title="Who said Web-3?"
+    subtitle="Code is Law."
+    style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
+    link="https://jalcocert.github.io/web3/"
+  >}}
+{{< /hextra/feature-grid >}}
+
+
 ---
 
 ## FAQ
 
 
-### PWAs Ive ship
+### PWAs
+
+These has been the tech surprise of the year.
+
+Examples: *Spliit, betaflight, files.md, [snapdrop](https://github.com/SnapDrop/snapdrop)/[pairdrop](https://github.com/schlagmichdoch/PairDrop), [vert](https://fossengineer.com/selfhosting-vert-local-file-converter/#what-is-vert), compress.lol which [i forked](https://github.com/JAlcocerT/compress.lol) when talking about [WASM](https://jalcocert.github.io/JAlcocerT/wasm/)...*
+PWAs can even make the gopro telemetry fully in the browser with ffmpeg: https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/
+
+#### PWAs Ive ship
 
 {{< filetree/container >}}
   {{< filetree/folder name="config" >}}
@@ -381,7 +445,7 @@ Location data can also be interesting and you can gather it with [Dawarich](http
 
 Wondering which [OS to get started](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/#which-linux-to-get-started)?
 
-Id leave ZorinOS/[Omarchy](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#omarchy) for daily driver
+Id leave ZorinOS/[Omarchy](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#omarchy) for daily driver, as some people are concerned that ubuntu is bringing too many Ai features, you can also consider [linux mint](https://www.linuxmint.com/)
 
 To buckup your code, I was wondering with: some custom scripts, [git-sync](https://github.com/AkashRajpurohit/git-sync)...but you can do it with a local Forgejo
 
@@ -524,3 +588,78 @@ High performance self-hosted photo and video management solution.
 https://github.com/storytold
 
 https://github.com/andrii-kryvoviaz/slink
+
+
+
+#### Serverless
+
+Im not forgetting the [CSR learnings](https://jalcocert.github.io/JAlcocerT/csr-and-js/) from last year.
+
+And its great that ideas like `multibodysystemdynamics.pages.dev` or `aegis-freedom.pages.dev` can be shipped in ~1h.
+
+But...there is more to serverless.
+
+Is in not just static things, but services that need a server, somewhere.
+
+Just that you dont manage it for once.
+
+1. Ive enjoyed using **Cloudflare R2** for s3 compatible object storage.
+
+{{< cards >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/hugo-pocketbase-and-r2/" title="CF R2 x Weds" image="/blog_img/web/agujapunto-r2-firebase/r2-101.png" subtitle="Launching the wedding project this year with R2 integration | Post" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/hugo-pocketbase-and-r2/" title="CF R2 x PB" image="/blog_img/web/agujapunto-r2-firebase/r2-101.png" subtitle="Previous year I tested Cloudflare R2 with PB| Post" >}}
+{{< /cards >}}
+
+2. Combined with **firebase authentication + FireStore** for my first ever public launch.
+
+> Pulling registered users from those tables and setting automatic emails campaigns *(lean DRIP)* [with Mailtrap and GHA](https://jalcocert.github.io/JAlcocerT/iterating-and-improving-a-micro-saas/#mailtrap-orchestrated-via-gha) was so cool
+
+> > The magic happens at [this gha workflow](https://github.com/JAlcocerT/slubne-chwile-y26/actions/workflows/drip.yml)
+
+Plus a cool example of [lean engineering](https://jalcocert.github.io/JAlcocerT/lean/). 
+
+No need for glue when there are no *data silos* by design.
+
+{{< cards >}}
+  {{< card link="https://github.com/JAlcocerT/slubnechwile-chwile-y26" title="Slubne-Chwile - Automated Sales Pipeline ↗" icon="github" >}}
+{{< /cards >}}
+
+So there we have also the...
+
+3. Serverless **Lean DRIP email** sequences
+
+Who would have thought that you can use GHA to send automatical emails for people who opt-in into your micro-SaaS.
+
+With a cool template and API based.
+
+4. Creating invoices with `.json` via [the serverless SPA](https://github.com/JAlcocerT/serverless-invoices).
+
+Which I deployed last year to `https://serverless-invoices.pages.dev/invoices?lang=en` 
+
+At this [post](https://jalcocert.github.io/JAlcocerT/csr-and-js/#csr-examples).
+
+It just keeps working with the power of CSR under the hood.
+
+5. Betaflight pwa is just amazing and it works offline too
+
+6. Getting GoPro Telemetry embedded in a video via PWA is also amazing
+
+#### Server HomeLab Selfhosting
+
+I have been still using my homelab
+
+Just that the **focus** this year has been **stability**.
+
+Specially around nextcloud for the family and friends
+
+The crucial P3 Plus nvme with up to 5000mb/s is doing good. 
+
+I got a 1tb samsung 870 qvo as SO drive with up to 560mb/s
+
+I kept enjoying termix and since recently, also tmux, *ghostty and [herdr](https://fossengineer.com/herdr-terminal-agent-multiplexer/)*:
+
+```sh
+sudo apt update && sudo apt install tmux -y
+```
+
+Trying for the first time the mac ecosystem was also interesting.

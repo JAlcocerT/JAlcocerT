@@ -1586,7 +1586,6 @@ And...to create N ebooks :)
 
 5. Reading from time to time, people that inspires
 
-* https://www.randomgarage.com
 * https://www.nickgracilla.com/posts/year-in-review-template/
 * https://blog.cavelab.dev/2022/01/a-person-that-writes/
 

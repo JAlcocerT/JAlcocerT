@@ -1,6 +1,6 @@
 ---
 title: "What a Year...2026"
-date: 2026-11-30
+date: 2026-12-04
 draft: false
 tags: ["Year-Review","FY26","Looking back","Learnings"]
 description: 'Flee, my friend, into your solitude! I see you stung by poisonous flies'
@@ -13,54 +13,19 @@ The taste of goodbye
 
 **Intro**
 
-* WHY Im writting this post: *Bc*
+* WHY Im writting this post: *Bc...Have the [last 3 years](https://jalcocert.github.io/JAlcocerT/this-year-was-crazy/) been...9?*
 * WHAT [Ive learnt](#conclusions) with it: *Ive ended*
 
-
-Have the [last 3 years](https://jalcocert.github.io/JAlcocerT/this-year-was-crazy/) been...9?
-
 Coming from [last year review](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/), with the habit i started [some time back](https://jalcocert.github.io/JAlcocerT/blog/summary20/).
-
-
 
 I havent read new books, but have gone [back to my notes](https://github.com/JAlcocerT/jalcocertech-services/tree/master/docs/destilled-ebooks/z-read-books-notes), understood my [patterns and blinspots](https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-summary.md), specially to form [an operator 101](https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md). 
 
 This has been possible thanks to some `/skills`.
 
-
-
-https://github.com/Arthur031221/Rumbleback
-
-
-https://levels.io/
-
-Compensations be like https://www.levels.fyi/2025/
-
-> https://www.levels.fyi/heatmap/europe/
-
-
-[Some readers](https://bcantrill.dtrace.org/2026/09/05/the-revolt-of-the-reader/) are getting tired of llm slop, [particularly the ai assisted summaries](https://map.simonsarris.com/p/resist-summary) some, also [encourage to ignore workslop](https://www.seangoedecke.com/how-to-protect-yourself-from-workslop/)
-
-I really appreciate when i find ppl [genuinely writting](https://map.simonsarris.com/p/fujifilm-x100-vs-leica-q-vs-ricoh) and [commenting about learnings/mistakes](https://map.simonsarris.com/p/designing-a-new-old-home-mistakes)
-
-> I also liked the concept of ToC with *Designing a New Old Home series, Table of Contents* and the one of paid subscribers at the end of the series :)
-
-
-
 There are many [possibilities around 2.4ghz](https://fossengineer.com/2-4ghz-radio-protocols/#the-short-version), depending on how you encode info
 
 
-
-<!-- A compute framework for turning complex data into vectors.
-https://github.com/superlinked/superlinked -->
-la hula kula
-
 Whats working, whats not and whats next?
-
-<!-- https://youtu.be/2xAx08rBejc -->
-
-{{< youtube "2xAx08rBejc" >}}
-
 
 
 {{< youtube "iwFSTYUL1yw" >}}
@@ -777,87 +742,6 @@ From that point I started making quick videos: from [intro to tech talks](https:
 
 20. I ended up learning quite a lot about electronics, sent to manufacture my first pcb and wrap it all around the automatic watering setup, with a dashboard ofc
 
-
-#### Serverless
-
-Im not forgetting the [CSR learnings](https://jalcocert.github.io/JAlcocerT/csr-and-js/) from last year.
-
-And its great that ideas like `multibodysystemdynamics.pages.dev` or `aegis-freedom.pages.dev` can be shipped in ~1h.
-
-But...there is more to serverless.
-
-Is in not just static things, but services that need a server, somewhere.
-
-Just that you dont manage it for once.
-
-1. Ive enjoyed using **Cloudflare R2** for s3 compatible object storage.
-
-{{< cards >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/hugo-pocketbase-and-r2/" title="CF R2 x Weds" image="/blog_img/web/agujapunto-r2-firebase/r2-101.png" subtitle="Launching the wedding project this year with R2 integration | Post" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/hugo-pocketbase-and-r2/" title="CF R2 x PB" image="/blog_img/web/agujapunto-r2-firebase/r2-101.png" subtitle="Previous year I tested Cloudflare R2 with PB| Post" >}}
-{{< /cards >}}
-
-2. Combined with **firebase authentication + FireStore** for my first ever public launch.
-
-> Pulling registered users from those tables and setting automatic emails campaigns *(lean DRIP)* [with Mailtrap and GHA](https://jalcocert.github.io/JAlcocerT/iterating-and-improving-a-micro-saas/#mailtrap-orchestrated-via-gha) was so cool
-
-> > The magic happens at [this gha workflow](https://github.com/JAlcocerT/slubne-chwile-y26/actions/workflows/drip.yml)
-
-Plus a cool example of [lean engineering](https://jalcocert.github.io/JAlcocerT/lean/). 
-
-No need for glue when there are no *data silos* by design.
-
-{{< cards >}}
-  {{< card link="https://github.com/JAlcocerT/slubnechwile-chwile-y26" title="Slubne-Chwile - Automated Sales Pipeline ↗" icon="github" >}}
-{{< /cards >}}
-
-So there we have also the...
-
-3. Serverless **Lean DRIP email** sequences
-
-Who would have thought that you can use GHA to send automatical emails for people who opt-in into your micro-SaaS.
-
-With a cool template and API based.
-
-4. Creating invoices with `.json` via [the serverless SPA](https://github.com/JAlcocerT/serverless-invoices).
-
-Which I deployed last year to `https://serverless-invoices.pages.dev/invoices?lang=en` 
-
-At this [post](https://jalcocert.github.io/JAlcocerT/csr-and-js/#csr-examples).
-
-It just keeps working with the power of CSR under the hood.
-
-5. Betaflight pwa is just amazing and it works offline too
-
-6. Getting GoPro Telemetry embedded in a video via PWA is also amazing
-
-#### Server HomeLab Selfhosting
-
-I have been still using my homelab
-
-Just that the **focus** this year has been **stability**.
-
-Specially around nextcloud for the family and friends
-
-The crucial P3 Plus nvme with up to 5000mb/s is doing good. 
-
-I got a 1tb samsung 870 qvo as SO drive with up to 560mb/s
-
-I kept enjoying termix and since recently, also tmux, *ghostty and [herdr](https://fossengineer.com/herdr-terminal-agent-multiplexer/)*:
-
-```sh
-sudo apt update && sudo apt install tmux -y
-```
-
-Trying for the first time the mac ecosystem was also interesting.
-
-#### PWAs
-
-These has been the tech surprise of the year.
-
-Examples: *Spliit, betaflight, files.md, [snapdrop](https://github.com/SnapDrop/snapdrop)/[pairdrop](https://github.com/schlagmichdoch/PairDrop), [vert](https://fossengineer.com/selfhosting-vert-local-file-converter/#what-is-vert), compress.lol which [i forked](https://github.com/JAlcocerT/compress.lol) when talking about [WASM](https://jalcocert.github.io/JAlcocerT/wasm/)...*
-PWAs can even make the gopro telemetry fully in the browser with ffmpeg: https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/
-
 #### Tech Talks
 
 1. About langchain connected to a database...v2. [Post](https://jalcocert.github.io/JAlcocerT/plug-and-play-data-analytics/). [Video](https://youtu.be/XS0vLK9x9nc).
@@ -870,49 +754,19 @@ PWAs can even make the gopro telemetry fully in the browser with ffmpeg: https:/
 
 5. [Tomatoes IoT](https://jalcocert.github.io/JAlcocerT/home-lab-tools-for-iot/#the-tech-talk) end to end setup: *with arduino-cli, electronics simulations, components and their connections, mqtt and zigbee...*
 
-99. Duckdb x motherduck
-
-~33...now 46...60 and 16post/22 days january
-
-And ending Q1 of 2026...89.
-
-Passed 100 published in Aug. 145 end of sept
-
-Ok, its cooked as software.
-
-```sh
-#du -sh .
-#find ./content/blog -maxdepth 1 -type f -name "*.md" | wc -l #posts count
-
-find content/blog -name '*.md' -print0 |
-xargs -0 awk '
-  FNR==1 { 
-    post_date=""; 
-    printed=0 
-  }
-
-  /^date:/ && !printed {
-    gsub(/^date:[[:space:]]*/, "", $0)
-    post_date = substr($0, 1, 10)
-    if (post_date >= "2026-01-01" && post_date <= "2026-12-31") {
-      print FILENAME ": " post_date
-      printed=1
-      count++
-    }
-  }
-
-  END {
-    print "TOTAL:", count+0
-  }'
-```
+99. Duckdb x motherduck...
 
 ### Outro
 
 I climbed again [(again)](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/#outro--random) to the top of a country:
 
+La Hula Kula
+
+<!-- https://youtu.be/2xAx08rBejc -->
+
+{{< youtube "2xAx08rBejc" >}}
 
 #### How this year surprised me
-
 
 I was not expecting to:
 
@@ -923,8 +777,6 @@ I was not expecting to:
 5. for the n-th time realize that we are not doing good questions at all neither improve our questioning process
 6. still find people at 30+ y.o with the startup mode of 0 earnings now, no reasonable process to get better, but trust me bro that ill reach 150k MRO soon *(and finding ppl who buy those stories)*
 7. Create my [first pcb](https://github.com/JAlcocerT/poc/tree/main/iot-esp-water/esp32-cpp-mqtt-pump/power-stage-104), with 3d prints around it to encapsulate it
-
-
 
 #### Quotes
 
@@ -1006,7 +858,7 @@ A certain Negative cash flow year one then...uncertainty
 
 Most likely, you can get away and have an answer for your BA questions or for the BI dashboarding ones.
 
-There are questions that dont have a single reply: *coming from [last year section](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/#interesting-concepts)*
+There are questions that dont have a single reply: *coming from [last year section](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/#interesting-concepts)* and having [Ikigai in mind](https://jalcocert.github.io/JAlcocerT/ideas-to-execution-with-dao/#about-ikigai)
 
 1. **What you love:** Your passions, hobbies, and things that bring you pure joy.
 2. **What you are good at:** Your skills, talents, and natural strengths.
@@ -1014,14 +866,10 @@ There are questions that dont have a single reply: *coming from [last year secti
 4. **What you can be paid for:** The market demand or career paths that provide financial stability.
 
 * Whats freedom?: *Possibility of acting or the absence of obstacles*? *[are you free](https://jalcocert.github.io/JAlcocerT/poc-101/#are-you-free)?* is [moderm freedom](https://lukesmith.xyz/articles/modern-freedom-means-being-a-slave-to-impulses/) different?
-  * https://aegis-freedom.pages.dev/
-  * https://option-wheel.pages.dev/
+  * `https://aegis-freedom.pages.dev/`
+  * `https://option-wheel.pages.dev/`
 
-* what are you optimizing for? whats the intent?
-
-<!-- 
-https://www.youtube.com/watch?v=luvIuM5GLHc 
--->
+* What are you optimizing for? whats **the intent**?
 
 * How do you apply rationality to your consumption patters? are you buying things you dont need to impress ppl you dont like? *Fight Club*
 
@@ -1089,6 +937,14 @@ or the only thing is there can be is active *and deferred active*?
 
 3. Interest reflect [the price of time](https://jalcocert.github.io/JAlcocerT/the-ideas-bucket-can-be-empty/#the-market-of-time) and most likely, you are doing [the options wheel](https://jalcocert.github.io/JAlcocerT/branded-jalcocertech/#the-wheel-strategy), just that with your time as a way to transfer [risk and opportunities](https://jalcocert.github.io/JAlcocerT/branded-jalcocertech/#risk-and-opportunities) to others [like your employer](https://jalcocert.github.io/JAlcocerT/branded-jalcocertech/#employment-vs-the-wheel) that catches the long tail distribution  - *Remember the [power law](https://jalcocert.github.io/JAlcocerT/powerlaw-and-series-with-python/)?*
 
+{{% details title="Wheel and Upsides 🤯" closed="true" %}}
+
+* **Step 1 (The Put - Selling a CSP):** You say to the market, *"I will take the risk of this stock going down, but you have to pay me an upfront fee right now for the trouble."*
+
+* **Step 2 (The Call - Selling a CC):** You say to the market, *"I own these beautiful shares now. I will give you the lottery ticket probability of the stock flying to the moon, but you have to pay me an upfront fee right now for that upside privilege."*
+
+{{% /details %}}
+
 3. Zettlekasten: *visible at `/notes` [here](https://jalcocert.github.io/JAlcocerT/notes/)*
 
 4. Accountability laundring/assimetry, underfiltering, weaponized incompetence
@@ -1109,7 +965,7 @@ or the only thing is there can be is active *and deferred active*?
 
 12. `/now`
 
-13. SaaS ~~Software~~ Silence as a Service
+13. SaaS ~~Software~~ which some understand as Silence as a Service
 
 #### Interesting Posts
 
@@ -1135,6 +991,7 @@ For DIY
 Cars:
 
 1. SuperfastMatt
+2. [M539Restorations](https://www.youtube.com/@M539Restorations)
 
 Robotics/Fpv:
 
@@ -1142,11 +999,16 @@ Robotics/Fpv:
 2. Mediocre Nerd
 3. nils_vo
 4. Chris rosser
+5. [@Jushua Bardwell](https://www.youtube.com/watch?v=vQKXGVMLVYU&list=PLwoDb7WF6c8l24IM83wIS94XzhuMVC2gx&index=2) - teaches how to make drones :)
 
 Aero:
 
 1. LetsGoAviate
 2. SteFly (glider)
+
+Tech
+
+1. https://www.youtube.com/@betterstack/videos
 
 ### For Next year...
 
@@ -1161,28 +1023,80 @@ I release a whitepaper around a OSS mbsd framework and learnt [how that doc rela
 2. Sharing what I know with people around me. In person.
 3. Slowly getting better at action cam videos and ffmpeg / kdenlive. *Just for fun.*
 
-5. Reading from time to time, people that inspires
+5. Reading from time to time, **people that inspires**
 
-* https://www.randomgarage.com
+{{% details title="Interesting blog posts... 🚀" closed="true" %}}
+
+[Some readers](https://bcantrill.dtrace.org/2026/09/05/the-revolt-of-the-reader/) are getting tired of llm slop, [particularly the ai assisted summaries](https://map.simonsarris.com/p/resist-summary) some, also [encourage to ignore workslop](https://www.seangoedecke.com/how-to-protect-yourself-from-workslop/)
+
+I really appreciate when i find ppl [genuinely writting](https://map.simonsarris.com/p/fujifilm-x100-vs-leica-q-vs-ricoh) and [commenting about learnings/mistakes](https://map.simonsarris.com/p/designing-a-new-old-home-mistakes)
+
+> I also liked the concept of ToC with *Designing a New Old Home series, Table of Contents* and the one of paid subscribers at the end of the series :)
+
+* `https://blog.bartzz.com/hybrid-gas-and-boiler-hot-water-with-solar-power/` - Was inspiring for my Shelly setup
+* https://www.seangoedecke.com/, which Ive got the pleasure to read and get inspired on a reminder that [hsupping is the foundation](https://www.seangoedecke.com/shipping-is-the-foundation/) and [how to ship](https://www.seangoedecke.com/how-to-ship/)
 * https://www.nickgracilla.com/posts/year-in-review-template/
 * https://blog.cavelab.dev/2022/01/a-person-that-writes/
 
-* https://selfhosted.show
 * https://selfh.st/
+
+{{% /details %}}
 
 6. Keep writting, but less and MORE QUALITY.
 
 I said: < 2/week **AND <60/year** <<< 170
 
+
+{{% details title="Writing patterns 🤯" closed="true" %}}
+
+~33...now 46...60 and 16post/22 days january
+
+And ending Q1 of 2026...89.
+
+Passed 100 published in Aug. 145 end of sept
+
+Ok, its cooked as software.
+
+```sh
+#du -sh .
+#find ./content/blog -maxdepth 1 -type f -name "*.md" | wc -l #posts count
+
+find content/blog -name '*.md' -print0 |
+xargs -0 awk '
+  FNR==1 { 
+    post_date=""; 
+    printed=0 
+  }
+
+  /^date:/ && !printed {
+    gsub(/^date:[[:space:]]*/, "", $0)
+    post_date = substr($0, 1, 10)
+    if (post_date >= "2026-01-01" && post_date <= "2026-12-31") {
+      print FILENAME ": " post_date
+      printed=1
+      count++
+    }
+  }
+
+  END {
+    print "TOTAL:", count+0
+  }'
+```
+
+{{% /details %}}
+
+
 Which has not happened at all.
 
-> Having a daily information framework / journal in place helps, condense with zetlekasten
+> Having a daily information framework / journal in place helps, condensed with zetlekasten for portability
 
 > > But just publish quolume (QxV) to my domain
 
 7. Keep far (far away), from people that: *say that want X, do Z instead*.
 
-Special mention to the ones that pay more in car insurance that what they spend in finding new clients.
+{{% details title="Special mention to the ones that... 🚀" closed="true" %}}
+
+pay more in car insurance that what they spend in finding new clients.
 
 Yep
 
@@ -1190,9 +1104,11 @@ those also state that have a business about to be started. Always.
 
 For the ones who say that will do things, but the thing they do post 9-5 is nothing.
 
-For the very alergic to the risk...well...keep your ~0% at the bank. 
+For the very alergic to the risk...well...keep your ~0% (real, not nominal) at the bank. 
 
 Its very safe there.
+
+{{% /details %}}
 
 8. [x] Order/clean papers / old tech. Donate.
 
@@ -1200,9 +1116,13 @@ Its very safe there.
 
 10. Reading books - To act *not just archive knowledge, but learn, which means different behaviour to same inputs*
 
+{{% details title="Special mention to the ones that... 🚀" closed="true" %}}
+
 Like around marketing and sales: Cashvertising, ...
 
-11. Review these tech notes monthly
+{{% /details %}}
+
+11. [x] Review these tech notes monthly
 
 > And thx to the `logseq x repo`, I said by to my monthly personal review that I was doing for years on one-note
 
@@ -1212,27 +1132,31 @@ Like around marketing and sales: Cashvertising, ...
 
 #### Stop Doing
 
-1. [x] Opening *more and more* a shallow tech stack. 
-2. Keeping 50+ tabs on chrome. *Not watching content on the phone*
-3. Stop building w/o a focus strategy / clear intent.
+1. [x] Opening *more and more* a shallow tech stack: *tech stack doesnt matter anymore tbh*
 
-Like with **random avatars** - *Like I did In the AIssistant example and many others*
+2. Keeping 50+ tabs on chrome. *Not watching content on the phone*
+
+3. Stop building w/o a focus strategy / clear intent: *unless its categorized as be just for fun, with no financial validation in mind*
 
 4. Been supply constrained and offer below market quotes for DFY products/services.
 
-Been there. Done that 🤯
+{{% details title="Been there. Done that 🤯" closed="true" %}}
+
+Like with **random avatars** - *Like I did In the AIssistant example and many others*
+
+I stopped doing SSG customizations, yet provided free ebook guide for the ones that dont want to pay
+
+Else, use a PaaS or watch a yt tutorial to setup wordpress and deal with PHP :)
+
+
+{{% /details %}}
 
 #### Start Doing
 
 1. Promoting what I do via youtube/jalcocertech.com/fossengineer. *Curated niche posts, expanding knowledge I already gained here*
+2. Share and resonate with new peers on reddit/twitter/youtube/whatever forums. Its not ycombinator, nor producthunt but its sth
+3. New workflows and wraps are nice, but just over things that are worth doing. *Lean: DELETE before you Automate.*
 
-Like these articles: 
-
-2. Share interesting animations as a code on reddit/twitter/youtube/whatever forums. Its not ycombinator, nor producthunt but its sth
-2. x30>x24 youtube tech videos, more elaborated, *probably without AI voice*
-3. Go all-in to find new clients
-4. Not scalable but clients want it? Sell w high gross margin to the ones who can benefit
-5. New workflows and wraps are nice, but just over things that are worth doing. *Lean: DELETE before you Automate.*
 
 
 ### Discovery of the Years
@@ -1255,7 +1179,7 @@ Wait...how many years already?!?!
 
 #### Closed Projects
 
-Aka ~~,failed apps'~~: *projects where i just learnt*
+Aka ~~,failed apps'~~: *projects where i ~~just~~ learnt*
 
 1. ~~ClingThere~~ and ~~BaJ~~
 2. ~~bctmeet~~ you artists can serve yourself [here](https://jalcocert.github.io/JAlcocerT/link-artists/)
@@ -1268,20 +1192,38 @@ Aka ~~,failed apps'~~: *projects where i just learnt*
 9. ~~PyInsightChAIn~~ Understand crypto with AI? Just copy paste the code yourself :)
 10. ~~IoDoctor reloaded~~: A second opinion, No kyc, [no receta](https://github.com/cssninjaStudio/dokto)
 
-A collection of *stupid ideas* to test AI models.
-
-1. App for dogs
-2. App counter for knitting
-3. Pomodoro / Focus to do
-4. DJi Tello Android
-
-Else, use a PaaS or watch a yt tutorial to setup wordpress.
-
 The good thing about closing projects, is that you realise that *they were not meant to be* from its conception.
 
 Maybe you were trying to jump with a not so efficient method
 
 See `https://en.wikipedia.org/wiki/Dick_Fosbury` for inspiration
+
+{{% details title="A collection of *stupid ideas* to test AI models 🤯" closed="true" %}}
+
+1. App for dogs
+2. App counter for knitting
+3. Pomodoro / Focus to do
+4. [DJi Tello Android](https://jalcocert.github.io/JAlcocerT/desktop-apps-with-rust/#tello-x-rust)
+
+Calculators (CSR based)			
+
+AI powered podcast (?)	Get a Blog (or how to ebook)	ES/EN finance blog ~ 
+
+PyStocks | LiberoCompass/LiberoPortfolio - Web	Twitter/X
+	E-Comerce CozyKnittingClub		travelmap
+	knitting app para medidas - vs excel based		polar steps
+			countries been app / find penguins
+	Daily Stoic - AI Powered Web Podcast (Text2Audio + YT?)		
+	openengineer.ing		
+
+Intentar venta en allegro de 3dprints 
+Cajas para PCs 
+Utiles para cocina 
+Utiles para bicicletas 
+
+Bodas - SlubneChwile				
+~~Portfolio CreAItor	Wordpress MigrAItion~~
+~~CV CreAItor,Speech RAIter,AIssistant - PPT, ...~~			
 
 YT Tech Videos - JAlcocerTech
 
@@ -1298,10 +1240,18 @@ YT - GoPro/DJI Telemtry Overlay Python
 			
 ~~AI Powered shorts ~ PyStocks~~
 
+YT Tech Videos - JAlcocerTech. You dont need that much tech skills, but marketing skills `https://www.vrsen.ai/`		
 
-* **Step 1 (The Put):** You say to the market, *"I will take the risk of this stock going down, but you have to pay me an upfront fee right now for the trouble."*
+YT Shorts/Videos 4K: BeyondaJourney / IoTrack				
 
-* **Step 2 (The Call):** You say to the market, *"I own these beautiful shares now. I will give you the lottery ticket probability of the stock flying to the moon, but you have to pay me an upfront fee right now for that upside privilege."*
+YT Videos with Streamlit // FinanceInMotion // visualAIzed				
+
+Finance in Motion / Unfolding Data (YT + ChartJS / Matplotlib / Remotion)			AI Powered shorts ~ PyStocks	
+
+Automations n8n chatbots etc				
+
+{{% /details %}}
+
 
 ```mermaid
 graph LR
@@ -1324,36 +1274,7 @@ graph LR
     style D fill:#ffcccb,stroke:#333,stroke-width:2px
     style G fill:#d4edda,stroke:#333,stroke-width:2px
 ```
-
-Calculators (CSR based)			
-
-AI powered podcast (?)	Get a Libertarian Blog (or how to ebook)	ES/EN finance blog ~ 
-
-PyStocks | LiberoCompass/LiberoPortfolio - Web	Twitter/X
-	E-Comerce CozyKnittingClub		travelmap
-	knitting app para medidas - vs excel based		polar steps
-			countries been app / find penguins
-	Daily Stoic - AI Powered Web Podcast (Text2Audio + YT?)		
-	openengineer.ing		
-
-Intentar venta en allegro de 3dprints 
-Cajas para PCs 
-Utiles para cocina 
-Utiles para bicicletas 
-
-Bodas - SlubneChwile				
-~~Portfolio CreAItor	Wordpress MigrAItion~~
-~~CV CreAItor,Speech RAIter,AIssistant - PPT, ...~~				
-
-YT Tech Videos - JAlcocerTech. You dont need that much tech skills, but marketing skills `https://www.vrsen.ai/`		
-
-YT Shorts/Videos 4K: BeyondaJourney / IoTrack				
-
-YT Videos with Streamlit // FinanceInMotion // visualAIzed				
-
-Finance in Motion / Unfolding Data (YT + ChartJS / Matplotlib / Remotion)			AI Powered shorts ~ PyStocks	
-
-Automations n8n chatbots etc				
+	
 
 > Options to take into consideration when creating: *brand colors, seo, check links, no 404*
 
@@ -1404,51 +1325,6 @@ graph LR
     style D fill:#f8d7da,stroke:#dc3545,stroke-width:1px
     style E fill:#fff3cd,stroke:#ffc107,stroke-width:1px
 ```
-
-Mermaid...
-
-```mermaid
-xychart
-    title "Sales Revenue"
-    x-axis [jan, feb, mar, apr, may, jun, jul, aug, sep, oct, nov, dec]
-    y-axis "Revenue (in $)" 4000 --> 11000
-    bar [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
-    line [5000, 6000, 7500, 8200, 9500, 10500, 11000, 10200, 9200, 8500, 7000, 6000]
-```
-
-{{< hextra/feature-grid >}}
- 
-  {{< hextra/feature-card
-    title="Pi's are cool"
-    subtitle="Single Board Computers and IoT Stuff"
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
-    link="https://jalcocert.github.io/RPi/"
-  >}}
-
-  {{< hextra/feature-card
-    title="How could I miss AI?"
-    subtitle="If this is what I do for free. Imagine..."
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(142,53,74,0.15),hsla(0,0%,50%,0));"
-    link="https://www.jalcocertech.com"
-  >}}
-
-    {{< hextra/feature-card
-    title="Who said Web-3?"
-    subtitle="Code is Law."
-    style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
-    link="https://jalcocert.github.io/web3/"
-  >}}
-{{< /hextra/feature-grid >}}
-
-
-BLDC pump
-
-vs stepper/servos (brushed) like the sg90
-
-https://github.com/gsampallo/mqtt_valvula
-
-
-<!-- ![Porsche design](/blog_img/outro/porsche.png) -->
 
 ---
 

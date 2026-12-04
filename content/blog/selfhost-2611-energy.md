@@ -300,6 +300,8 @@ You can charge your fpv batteries, like the 4s ovonic i got of 1300mah aka 19.2w
 
 ## Conclusions
 
+Starting with some ppl that inspired like `https://github.com/gsampallo/mqtt_valvula` or `https://www.randomgarage.com/2018/12/raspberry-pi-automated-irrigation-system.html` Ive put together sth nice around home data and the automatic garden watering.
+
 It seems that calling dashboard to such project is an understatement.
 
 And it actually makes sense.
@@ -350,7 +352,13 @@ But the actual consumption pattern (TIME matters!)
 
 ![alt text](/blog_img/data-experiments/iot-dashboard-v2-trvzb.png)
 
-At `http://192.168.1.2:3038/?tab=heating`
+At `http://192.168.1.2:3038/?tab=heating`you can notice the **histeresis cycles** going :)
+
+I got heating 26% of the time (6h/24h) moving between 23 and 22C
+
+actually after switching off the sensor keeps going up to ~23.5C, that peaks is reached in ~15min
+
+most heating episodes are ~26-30 min and the cool down ~80min, so the going down from 23.5 to 22C is in 60min
 
 > The installation was really simple, I didnt even need to use the included adapters, as M30×1.5 threads worked out of the box
 
