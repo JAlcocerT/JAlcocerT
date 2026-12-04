@@ -202,7 +202,7 @@ relate it with non lineality and caos theory
 
 After helping my friend who works as radiophysics and shipped its page at: `box2overtake.com`
 
-I cant wait to see what this other friend will be able to share with the world with the proper platform.
+I cant wait to see what [this other friend](https://www.ganser-crs.ch/ganser-crs/team/) will be able to share with the world with the proper platform.
 
 Material science, diesel injectors, math and piano notes...
 

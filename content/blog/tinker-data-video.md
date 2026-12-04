@@ -600,8 +600,6 @@ While both involve links and pins, the double pendulum is a **dynamic system**, 
 
 * **Chaos:** At high energies, the double pendulum is famously chaotic. A change of $0.001^\circ$ in the starting position will result in a completely different path after just a few swings.
 
-Comparison at a Glance
-
 | Feature | Slider-Crank | Double Pendulum |
 | --- | --- | --- |
 | **Equation Type** | Algebraic (Trig) | Differential (Calculus) |

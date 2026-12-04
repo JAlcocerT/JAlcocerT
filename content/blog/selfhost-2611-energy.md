@@ -219,6 +219,7 @@ pie title ESP32 Energy
 
 I made some [tweaks to the script](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2/z-setups) to make the esp32 last longer [during winter time](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-setups/esp32_panel_dht_pump_winter.ino):
 
+I had to [reupload the script](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2/z-setups/1s) after changing my router
 
 {{< callout type="info" >}}
 After simulating the sun you can gather, you might consider [a 1s2p](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#1s2p-5v) setup to accomodate further cloudy days
@@ -232,33 +233,37 @@ When you have them in paralel, you dont need one as they are all independetly an
 
 Just consider that it will have enough voltage for your pump/motor and that it will have enough energy capacity to resist the load any given number of days you design for
 
-
 ---
 
 ## Solar
 
 If you just got potential, its time for you to **make power**:
 
-{{< callout type="info" >}}
-See [a panel I-V](https://github.com/JAlcocerT/poc/tree/main/physics-electronics/solar-panel) with the esp32
-{{< /callout >}}
+Some ppl have already wondered [if solar was worth it](https://blog.ktz.me/was-solar-worth-it/): tldr it was a ~6% ROI with a massive installation for 2000kwh/month, compared with a 4kwh battery + 2kw solar *+ thermal battery for water + aerothermia*
+
+> I say massive, bc [the cupra EV](#energy-data-points) I rented sometime back, was doing 1630km with 211kwh of energy - 12.9kwh per 100km - or ~24 days of a 500wh/day fridge :)
+
+> > As im doing less than 150kwh/month, I can really imagine how big the aerothermia for the heating/cooling would have to be, nor the places I could go for 1750kwh=13600km A MONTH 🤯
 
 While tinkering during summer with solar, there were few interesting concepts:
 
-### MPPT vs PWM
+{{< callout type="info" >}}
+See [a panel I-V](https://github.com/JAlcocerT/poc/tree/main/physics-electronics/solar-panel) with the esp32
+{{< /callout >}}
+
+1. MPPT vs PWM
 
 {{< callout type="info" >}}
 See [a panel I-V](https://github.com/JAlcocerT/poc/tree/main/physics-electronics/solar-panel) with the esp32
 {{< /callout >}}
 
-### Charging via CC-CV
-
+2. Charging via CC-CV
 
 {{< callout type="info" >}}
 MPPT chooses the panel point, but [CC/CV charges the battery safely](https://github.com/JAlcocerT/poc/tree/main/physics-electronics/cc-cv-cn3722) with the esp32
 {{< /callout >}}
 
-### Measuring solar W with INA
+3. Measuring solar W with INA
 
 ```sh
 flatpak uninstall --unused
@@ -270,21 +275,23 @@ I started the experiments earlier [this year](https://youtube.com/shorts/cHIPjAG
 
 Last time i left it at [building geo PL](https://github.com/JAlcocerT/poc/tree/main/building-geo-pl/renders) that was considering the OSM buildings.
 
-
 ### House 2D to 3D
 
 Ive covered recently few projects that help with house design: [house planner](https://fossengineer.com/selfhosting-house-planner-floor-plan-3d/), 
 
 1. [House Planner](https://fossengineer.com/selfhosting-house-planner-floor-plan-3d/) — best match. It works with true-scale 2D floor plans, 3D previews, rooms, plot/site context, utilities, underfloor heating, estimates, and versions. Use this first to test layout options.
+
 2. [CADCraft](https://fossengineer.com/cadcraft-rust-autocad-alternative/) — useful if your architect can provide DXF/DWG files. It is focused on 2D drafting, layers, dimensions, snaps, hatches, and technical drawings.
+
 3. BIMCraft post (fossengineerpapermod/content/posts/bimcraft-post.md) — useful for developing the plans into a structured building model with walls, doors, windows, rooms, levels, MEP, schedules, and IFC. However, it is early-stage and dated December 2026, so it is future-dated relative to today.
+
 4. [FreeCAD](https://fossengineer.com/selfhosting-freecad/) post — useful for parametric architectural details, custom furniture, stairs, cabinetry, and technical components, but less convenient for quickly planning an entire house.
+
 5. [Blender](https://fossengineer.com/selfhosting-blender/) post (fossengineerpapermod/content/posts/blender-post.md) — useful after the layout is fixed, for interior visualization, materials, lighting, and realistic walkthroughs.
 
 > Architect 2D plan → House Planner → CADCraft/BIMCraft → Blender
 
 > > Having in mind geo tools like [blenderGIS](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/#blender-x-gis) or RustGIS can be helpful!
-
 
 #### What to do with excess sun energy?
 
@@ -294,7 +301,7 @@ Charge an electric motorbike?
 
 Heat water and storage it for consumption?
 
-You can charge your fpv batteries, like the 4s ovonic i got of 1300mah aka 19.2wh
+You can charge your fpv batteries, like the 4s ovonic I got of 1300mah aka 19.2wh
 
 ---
 
@@ -325,7 +332,7 @@ Ive upgraded recently the carto as it required an API:
 
 > https://go-solar.pages.dev/
 
-Anyways, im consolidating now all learnings around solar of the year: including iot, batteries and what not
+Anyways, im consolidating now all learnings around solar of the year: *including iot, batteries and what not*
 
 ### Tech Talk
 
@@ -345,10 +352,9 @@ But the actual consumption pattern (TIME matters!)
 
 2. Think about plan B's: batteries are a thing and having the CM and homelab with [the bluetti as USP](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) is a nice first step to avoid micro-cuts and keep with your WFH setup without interruptions
 
-> When the 18Ah= are short for your 3/4kwh daily consumption, you can think about some battery+micro-inverters to which you can plug and play some solar panels
+> When the `18Ah=288Wh` are short for your 3/4kwh daily consumption, you can think about some battery+micro-inverters to which you can plug and play some solar panels
 
-
-3. Gain awareness of other energies that you are using at home, like heating water for radiators in winter, for which you can make some automations around devices like the Sonoff `https://www.zigbee2mqtt.io/devices/TRVZB.html`
+3. Gain awareness of other energies that you are using at home, like [heating water for radiators](#sonoff-trvzb) in winter, for which you can make some automations around devices like the Sonoff `https://www.zigbee2mqtt.io/devices/TRVZB.html`
 
 ![alt text](/blog_img/data-experiments/iot-dashboard-v2-trvzb.png)
 
@@ -358,11 +364,7 @@ I got heating 26% of the time (6h/24h) moving between 23 and 22C
 
 actually after switching off the sensor keeps going up to ~23.5C, that peaks is reached in ~15min
 
-most heating episodes are ~26-30 min and the cool down ~80min, so the going down from 23.5 to 22C is in 60min
-
-> The installation was really simple, I didnt even need to use the included adapters, as M30×1.5 threads worked out of the box
-
-> > I havent figure out a way to measure this with the same details as the Shelly does
+Most heating episodes are ~26-30 min and the cool down ~80min, so the going down from 23.5 to 22C is in 60min
 
 4. Collecting rain water and being aware on how to process it for consumption is another topic and a nice *Capex vs Opex* talk :)
 
@@ -532,16 +534,98 @@ It runs best on Cloudflare, but it's not locked to it.
 [Emdash](https://fossengineer.com/selfhosting-emdash-astro-cms/) uses `SSR/server` output, monolith uses another SSR/api so that when you edit in CMS its saved to the DB then next refresh loads the new content from the db (inside monolith the db stores .md though) - None of them are SSG with a git based workflow were you edit .md - commit - ci/cd - astro built - static html deploy
 {{< /callout >}}
 
-
-{{< callout type="warning" >}}
-When portability, static output, rollback and githistory matter just go for a  gitbased cms
-{{< /callout >}}
-
 > You can also have a look to: `https://github.com/sveltia/sveltia-cms` or to foldergram
+
+
+{{< callout type="info" >}}
+When portability, static output, rollback and githistory matter just go for a gitbased cms
+{{< /callout >}}
 
 ### SONOFF TRVZB
 
-A modulating thermostatic valve
+A modulating thermostatic valve!
+
+> The installation was really simple, I didnt even need to use the included adapters, as M30×1.5 threads worked out of the box
+
+> > I havent figure out a way to measure this with the same details as the Shelly does
+
+{{< callout type="info" >}}
+Dismounting the one was simple, just setting it to warm=5, then turn CCW the M30
+{{< /callout >}}
+
+
+### Energy Data Points
+
+Household and appliances
+
+- Fridge: ~500 Wh/day ≈ 0.5 kWh/day ≈ 15 kWh/month
+- Dishwasher: ~800 Wh/run
+- Air fryer: ~500 Wh/run
+- Kettle: 0.06 kWh/run; ~5 kWh/month
+- Washing machine: 1.13 kWh per 2-hour run
+- Washing machine, 40°C: ~0.17–0.56 kWh/run
+- Washing machine, 60°C: ~1.1 kWh/run; ~10 kWh/month
+- Coffee machine: ~0.01 kWh/run; ~1 kWh/month
+- Typical Spanish household: ~100–125 kWh/month, with peaks up to ~300 kWh/month
+- Heating example: 4 kWh thermal output per 1 kWh electricity
+
+Computers, servers and electronics
+
+- One laptop while working: ~150 Wh/day
+- Two laptops: ~350–400 Wh/day
+- Two-laptop Bluetti workflow: ~0.4 kWh/day; ~8–10 kWh/month
+- Homelab + router: ~0.65 kWh/day; ~20 kWh/month
+- CM + x300 homelab: ~600 Wh/month / 0.6 kWh/month — likely worth checking, as this may be intended as 600 Wh/day
+- CM + x300 elsewhere: ~20 kWh/month
+- Lenovo X13 measured capacity: 46.15 Wh versus original 54.7 Wh
+- 10,000 mAh power bank: ~37 Wh internally; ~31.45 Wh usable at 5 V after conversion losses
+
+Portable batteries and drones
+
+- Bluetti Elite 30 V2: 288 Wh / 18 Ah
+- Bluetti usable AC energy: ~245 Wh after inverter losses
+- FPV drone battery: 4.18 Wh
+- 4S Ovonic FPV battery: 19.2 Wh
+- Drone (FPV) energy profile: ~90 W hovering, ~130 W session average, peaks above 1 kW
+- Drone estimated cruise energy: ~2.2–3.0 Wh/km
+- Portable power station comparison: 2,000 Wh = 2 kWh
+- 3–4 kWh/day: mentioned as a larger household energy requirement
+
+Cupra EV rental
+
+- Initial estimate: ~15 kWh/100 km
+- Measured trip: 1,630 km using approximately 211 kWh
+- Measured efficiency: ~12.9 kWh/100 km
+- Energy charged during the trip: ~189 kWh
+- Estimated battery capacity: ~62.6 kWh
+- Individual charging sessions: 31.02 kWh, 15.81 kWh and 21.58 kWh
+- Equivalent: 500 Wh/day fridge for ~24 days ≈ 100 km in the Cupra
+- 1,750 kWh equivalent: approximately 13,600 km in the Cupra
+
+Solar, grid and heating
+
+- Typical home consumption example: ~100 kWh/month
+- High-consumption example: ~300 kWh/month
+- Annual household electricity example: ~1,600 kWh/year
+- Solar production for a 3–3.6 kW system: ~3,000–3,500 kWh/year
+- Solar production for a 10 kWp system: ~15,000–17,000 kWh/year
+- Solar monthly production example: ~1,300–1,600 kWh/month
+- Solar + large system example: ~2,000 kWh/month
+- Thermal energy example: ~684 kWh thermal in a worst month
+- Average thermal energy: ~220 kWh thermal/month
+- Generator fuel equivalent: ~9–9.5 kWh chemical energy per litre of gasoline
+- Electricity generated from one litre of gasoline: ~2 kWh at ~22% efficiency
+
+EV and fuel comparisons
+
+- Diesel chemical energy: ~10 kWh/litre
+- Diesel car comparison: ~60 kWh/100 km in chemical energy
+- EV comparison: 13.03 kWh/100 km
+- Cupra battery: ~58 kWh usable / ~62 kWh gross, depending on the section
+
+The clearest real-world measurements are probably the fridge (~0.5 kWh/day), homelab (~20 kWh/month), Bluetti (288 Wh), laptop (~150 Wh/day) and Cupra (211 kWh over 1,630 km).
+
+
 
 ---
 

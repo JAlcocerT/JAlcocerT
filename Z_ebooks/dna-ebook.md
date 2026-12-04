@@ -392,8 +392,6 @@ The fact table remains the same, but the dimension tables are now normalized.
 * `Category Dimension` table: `category_key`, `category_name`.
 * `Brand Dimension` table: `brand_key`, `brand_name`.
 
-**Key Differences at a Glance**
-
 | Feature | Star Schema ⭐ | Snowflake Schema ❄️ |
 | :--- | :--- | :--- |
 | **Structure** | A central fact table with a single layer of denormalized dimensions. | A central fact table with normalized dimensions that have sub-dimensions. |

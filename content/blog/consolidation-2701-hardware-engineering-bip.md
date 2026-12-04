@@ -85,9 +85,7 @@ The noise became [videos](https://jalcocert.github.io/JAlcocerT/visualizing-engi
 
 **When is 2D not enough?** For engine balance, a 2D phasor model still works.
 For [aircraft](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/),
-3D is a must: the propeller and crankshaft act as a gyroscope that couples
-pitch and yaw. I wrote that one to understand what I'll feel during ULM/PPL
-training, and to test the framework on something it hadn't seen.
+3D is a must: the propeller and crankshaft act as a gyroscope that couples pitch and yaw. 
 
 The framework now has a [whitepaper](https://jalcocert.github.io/JAlcocerT/whitepaper-mbsd/),
 because the engine behind [multibodysystemsdynamics.com](https://multibodysystemsdynamics.com/)

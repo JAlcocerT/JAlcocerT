@@ -158,7 +158,7 @@ I got some [public scripts to modify DNS programmatically](https://github.com/JA
 
 I tried pihole, have a look to adguard and `https://github.com/0xERR0R/blocky`
 
-But technitium has been my go to recently
+But technitium has been my go to recently, [some ppl](https://www.karthihegde.dev/posts/dns_tampering) have experienced their ISP messing up with their DNS
 
 * `https://selfh.st/survey/2026-results/`
 
@@ -307,7 +307,9 @@ BLDC pump
 vs stepper/servos (brushed) like the sg90
 
 
+https://arena.ai/leaderboard
 
+https://artificialanalysis.ai/models
 
 https://levels.io/
 
@@ -374,18 +376,19 @@ xychart
   >}}
 {{< /hextra/feature-grid >}}
 
-
 ---
 
 ## FAQ
-
 
 ### PWAs
 
 These has been the tech surprise of the year.
 
 Examples: *Spliit, betaflight, files.md, [snapdrop](https://github.com/SnapDrop/snapdrop)/[pairdrop](https://github.com/schlagmichdoch/PairDrop), [vert](https://fossengineer.com/selfhosting-vert-local-file-converter/#what-is-vert), compress.lol which [i forked](https://github.com/JAlcocerT/compress.lol) when talking about [WASM](https://jalcocert.github.io/JAlcocerT/wasm/)...*
+
 PWAs can even make the gopro telemetry fully in the browser with ffmpeg: https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/
+
+[Ppl are doing cool things around threejs](https://www.youtube.com/watch?v=NH2pyPoNbG8), so ive leveled up the mbsd app.
 
 #### PWAs Ive ship
 
@@ -423,23 +426,22 @@ npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
 
 3. Speech Sparring
 
-
 ### Learnings with HomeLab
 
 A homelab can be useful for your trips: `https://viajes.jalcocertech.com`
 
-https://akashrajpurohit.com/blog/initial-vps-setup-checklist-first-30-minutes/
+But, you better mantain it properly: `https://akashrajpurohit.com/blog/initial-vps-setup-checklist-first-30-minutes/`
+
+ssh is your friend, see: `https://blog.bartzz.com/ssh-tunnel-cmd-generator/` and `https://blog.bartzz.com/local-remote-and-dynamic-port-forwarding/`
+
+Some peopleput playbooks so you can spn a homelab easily:
+
+* https://github.com/MrModest/homeserver
+* https://github.com/JamesTurland/JimsGarage
 
 {{< callout type="info" >}}
-Among VPS's I tried: hetzner, DO,
+Among VPS's I tried: hetzner, DO, ...
 {{< /callout >}}
-
-ssh is your friend https://blog.bartzz.com/ssh-tunnel-cmd-generator/
-
-https://blog.bartzz.com/local-remote-and-dynamic-port-forwarding/
-
-https://github.com/MrModest/homeserver
-
 
 Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/)
 
@@ -448,6 +450,9 @@ Wondering which [OS to get started](https://jalcocert.github.io/JAlcocerT/selfho
 Id leave ZorinOS/[Omarchy](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#omarchy) for daily driver, as some people are concerned that ubuntu is bringing too many Ai features, you can also consider [linux mint](https://www.linuxmint.com/)
 
 To buckup your code, I was wondering with: some custom scripts, [git-sync](https://github.com/AkashRajpurohit/git-sync)...but you can do it with a local Forgejo
+
+
+* [2609]
 
 * [2608]
 
@@ -467,7 +472,7 @@ TCP is while UDP...
 `scp` and rsync are great tools to sync files
 {{< /callout >}}
 
-* [2511](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-nov-2025): Selfhosted adventures with umbrelOS and running a BTC node
+* [2511](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-nov-2025): Selfhosted adventures with umbrelOS and running a BTC node, aka downloading ~800GB of data back then!
 
 Seed Phrase vs. Private Key
 
@@ -494,7 +499,7 @@ Take [seriously your homelab security](https://jalcocert.github.io/JAlcocerT/hom
 
 ## Configuring an OS
 
-Get a nice browser like: [zen](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/#new-software), helium
+Get a nice browser like: [zen](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/#new-software), helium,...
 
 
 {{< cards cols="1" >}}
@@ -517,7 +522,11 @@ docker system prune --all --volumes #release space from old containers
 
 ## Self-Hosting Infrastructure
 
-### Nextcloud — `nextcloud/server` (AGPL-3.0-or-later)
+
+{{% details title="Nextcloud, Pangolin... 🤯" closed="true" %}}
+
+
+Nextcloud — `nextcloud/server` (AGPL-3.0-or-later)
 
 **Key insight:** The flagship full-platform Google Workspace replacement. PHP 8.2+ backend, Vue 3 frontend, 28 bundled apps + 300+ in the App Store. v34, MariaDB recommended, Redis required for HA.
 
@@ -525,13 +534,17 @@ docker system prune --all --volumes #release space from old containers
 
 **FAQ patterns that worked well:** Nextcloud vs rsync (platform vs file-transfer primitive), Nextcloud vs BorgBackup (live access vs disaster recovery — complement each other with append-only Borg for ransomware resilience).
 
-### Pangolin — `fosrl/pangolin` (AGPL-3 + Fossorial Commercial)
+Pangolin — `fosrl/pangolin` (AGPL-3 + Fossorial Commercial)
 
 **Key insight:** Cloudflare Tunnel + Tailscale in one self-hosted platform. Three-container stack: `pangolin` (Next.js control plane) + `gerbil` (WireGuard data plane, needs `CAP_NET_ADMIN` + `SYS_MODULE`) + `traefik` v3.6 (sharing gerbil's network namespace via `network_mode: service:gerbil`).
 
 **Compose gotcha worth preserving:** Ports `80`/`443` are declared on the `gerbil` service in the compose, not on `traefik` — because Traefik shares gerbil's network namespace. Not a typo, the design.
 
 **Workaround:** Rootless Podman / locked-down Kubernetes can't grant `SYS_MODULE`. Load WireGuard kernel module on the host first (`modprobe wireguard`), then `SYS_MODULE` can be dropped from the compose.
+
+
+{{% /details %}}
+
 
 
 ### How many users can a Pi4 2GB handle
@@ -559,7 +572,6 @@ How about [taking this](https://proton.me/blog/proton-drive-cli) and making a de
 
 * https://github.com/ProtonDriveApps/sdk
 
-
 You have:
 
 > How about doing the same for Nextcloud?
@@ -584,12 +596,6 @@ git clone /JalcocerT/foldergram
 > Some time back i [tried immich](https://fossengineer.com/selfhosting-immich/) but i didnt like that my folder order is not respected and also neither need the [heavy face recognition](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-oct-2025/#files-files-files) feature that i dont care about
 
 High performance self-hosted photo and video management solution.
-
-https://github.com/storytold
-
-https://github.com/andrii-kryvoviaz/slink
-
-
 
 #### Serverless
 
@@ -662,4 +668,4 @@ I kept enjoying termix and since recently, also tmux, *ghostty and [herdr](https
 sudo apt update && sudo apt install tmux -y
 ```
 
-Trying for the first time the mac ecosystem was also interesting.
+Trying for the first time the mac ecosystem was also interesting with an M2 CPU.

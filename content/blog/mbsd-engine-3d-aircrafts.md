@@ -249,6 +249,7 @@ But it was about time to try [freecad around the new multi-body](https://github.
 
 <!-- https://youtu.be/3W7d2ajYpPI -->
 
+With the next version:
 
 {{< youtube "mFcojiog0S4" >}}
 
@@ -332,33 +333,46 @@ Who could have guessed: *for bicycles and for airplanes we have to level up the 
 ## FAQ
 
 
+### Preparing the Practical
+
+After passing the [theoretical exam for ULM/PPL](https://jalcocert.github.io/JAlcocerT/engineering-102/#prep-ulm-x-ppl):
+
+```sh
+cd ./poc/ulm-ppl #https://ulm-ppl-test.pages.dev/
+```
+
+> `https://jalcocertech.com/ulm-ppl`
+
+You will need to review the awsome series from Mi Rincon Aeronautico: https://www.youtube.com/playlist?list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQXk_K who is now [building an ICP](https://www.youtube.com/@mirinconaeronautico3020)
+
+<!-- 
+https://www.youtube.com/watch?v=TPko_rVc0sY&list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQXk_K&index=20
+https://www.youtube.com/watch?v=rPCMsYS-4oE&list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQXk_K&index=1&pp=iAQB -->
+
+{{< youtube "rPCMsYS-4oE" >}}
 
 <!-- www.youtube.com/watch?v=ijI3iOOcEog -->
 
 {{< youtube "ijI3iOOcEog" >}}
 
+### Outro
+
+A very nice project from Neuronautics:
+
 {{< youtube "TiTb08qBEKY" >}}
 
 <!-- 
 https://www.youtube.com/watch?v=TiTb08qBEKY -->
+<!-- https://www.youtube.com/watch?v=qfWpPEgea2A -->
+
+{{< youtube "qfWpPEgea2A" >}}
 
 
-* https://app.fireflies.ai/perks
-* Perplexity and commet (from W11 only on the desktop) 
+{{< youtube "rlLwSr-wIAg" >}}
+<!-- 
+https://www.youtube.com/watch?v=rlLwSr-wIAg -->
 
-do we really need `betterpic` and similar tool?
 
-Or have they been superseeded by image 2 from openai?
-
-https://skills.sh/
-
-https://www.youtube.com/watch?v=qfWpPEgea2A&t=191s
-
-https://www.youtube.com/watch?v=rlLwSr-wIAg&t=431s
-
-https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf
-
-aristotel onassis
 
 <!-- engine starting
 https://www.youtube.com/shorts/mzWr2ZGf7OU
@@ -369,13 +383,8 @@ derivatives
 The Trillion Dollar Equation
 https://www.youtube.com/watch?v=A5w-dEgIU1M
  -->
-
-
 <!-- 
 https://www.youtube.com/shorts/D8Q0Y6R4NiI -->
-
-
-
 
 ---
 

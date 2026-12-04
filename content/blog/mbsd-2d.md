@@ -86,7 +86,7 @@ flowchart LR
 A **holonomic** constraint is an equation of the form `C(q, t) = 0` that
 must hold at every time. 
 
-"Holonomic" means it depends only on positions (and possibly explicit time), not on velocities. 
+> [Holonomic](https://moorepants.github.io/learn-multibody-dynamics/holonomic-eom.html) means it depends only on positions (and possibly explicit time), not on velocities. 
 
 All the joints in this series are holonomic.
 

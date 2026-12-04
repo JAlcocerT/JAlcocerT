@@ -28,7 +28,7 @@ Ive been following this roadmap, to get couple of fully OSS MIT licensed repos o
 
 So what?
 
-You can now experiment around [syspension types](#suspensions-types)
+You can now experiment around [syspension types](#suspensions-types) and be thankful for people like [moorepants](https://github.com/moorepants/learn-multibody-dynamics) that has put together an OSS multibody book: https://moorepants.github.io/learn-multibody-dynamics/references.html
 
 {{< youtube "o_ZJoXKoIIs" >}}
 
@@ -78,6 +78,14 @@ Earlier this year I experimented (in 2D) around this:
 
 
 ## Suspension design space
+
+https://www.youtube.com/watch?v=azcqyTw-3Rg
+
+https://www.youtube.com/watch?v=X4PEVU7psMo
+
+https://www.youtube.com/watch?v=aNxSigpIhxA
+
+https://www.youtube.com/watch?v=gaelXhngh5A
 
 ![alt text](/blog_img/mec/design_space_contours.png)
 
@@ -233,6 +241,11 @@ Some are having difficulties to find use cases when building is easier than ever
   {{< card link="https://ebooks.jalcocertech.com" title="DIY via ebooks" image="/blog_img/entrepre/ebooks.png" subtitle="Distilled knowledge via web/ooks with free value." >}}
 {{< /cards >}}
 
+You can use these for:
+
+* https://github.com/philenius/formula-student-germany-score-calculator
+* https://dewesoft.com/blog/formula-student-vehicle-dynamics-model-validation
+
 I couldnt avoid to email again to [Gabe Morris](https://github.com/gabemorris12/mechanism) :)
 
 Also to the creator of https://github.com/moorepants/learn-multibody-dynamics
@@ -247,13 +260,14 @@ There are **other oss mbsd fwks** with interesting potential to have a look:
 
 * https://www.mbdyn.org/ - MBDyn graphical post-processor for blender
   * https://github.com/zanoni-mbdyn/blendyn
+* https://github.com/pydy/pydy
 
 * Some people put together mbd x fem - https://mbdfem.com/ 
 - Project Chrono/PyChrono
 - Exudyn
 - Siconos
 - OpenModelica
-- MBDyn
+- [MBDyn](https://www.mbdyn.org/Team.html)
 - preCICE
 
 https://www.youtube.com/watch?v=NxZ1tf8J1oY
@@ -469,6 +483,10 @@ https://www.youtube.com/shorts/nvphBAYeAVo
 -->
 
 {{< youtube "nvphBAYeAVo" >}}
+
+### Gears
+
+https://www.youtube.com/watch?v=ySlAhz1s1To
 
 ---
 

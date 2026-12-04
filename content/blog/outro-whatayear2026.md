@@ -39,12 +39,6 @@ It seems that [my external situation changed faster than *my internal OS*](https
 
 A change of mindset causes overtime a change of life outputs overtime (for better or worst).
 
-{{< cards cols="2" >}}
-  {{< card link="https://github.com/" title="Core ↗" icon="github" >}}
-  {{< card link="https://github.com/" title="Services ↗" icon="github" >}}
-{{< /cards >}}
-
-
 ### Curated Posts / Videos
 
 
@@ -771,8 +765,11 @@ La Hula Kula
 I was not expecting to:
 
 1. Learn about plants
+
 2. Make a decent come back to real *world* engineering: the mbsd framework with NVH analysis, the electronics simulations for EMR kickback that helped me relate with fpv/drone builds, watering plant systems, the power layer electronic design, the first 3d prints and the cool hydrofoils
+
 3. That going into the FPV world with the A1/A3 license made me [prepare the ULM/PPL](https://ulm-ppl-test.pages.dev/) for bigger flying things [here](https://github.com/JAlcocerT/poc/tree/main/ulm-ppl)
+
 4. To see the gap between whats possible vs whats expected grow instead of shrinking
 5. for the n-th time realize that we are not doing good questions at all neither improve our questioning process
 6. still find people at 30+ y.o with the startup mode of 0 earnings now, no reasonable process to get better, but trust me bro that ill reach 150k MRO soon *(and finding ppl who buy those stories)*
@@ -834,7 +831,7 @@ A certain Negative cash flow year one then...uncertainty
 
 16. How long can you continue moving towards your goals without a possitive feedback?
 
-17. Kaczka kura aby dzura
+17. Kaczka kura aby dziura
 
 18. Riesgos del juego o mediocrity garantizada?
 
@@ -853,6 +850,25 @@ A certain Negative cash flow year one then...uncertainty
 25. 0 track record. 0 agentic capabilities.
 
 26. who, what, by when
+
+
+
+
+do we really need `betterpic` and similar tool?
+
+Or have they been superseeded by image 2 from openai?
+
+https://skills.sh/
+
+
+
+https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf
+
+aristotel onassis
+
+* https://app.fireflies.ai/perks
+* Perplexity and commet (from W11 only on the desktop) 
+
 
 #### Open Questions
 
@@ -1005,14 +1021,34 @@ Aero:
 
 1. LetsGoAviate
 2. SteFly (glider)
+3. https://www.youtube.com/@neuronautics_Lab/videos
 
 Tech
 
 1. https://www.youtube.com/@betterstack/videos
 
+Design
+
+1. https://www.youtube.com/@griffinwdesigns/videos
+2. https://www.youtube.com/watch?v=7FU98O0JLHs
+
+
 ### For Next year...
 
 The fwk: keep / stop / start.
+
+Ill be...
+
+* getting the [ULM-PPL](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#faq) somewhere in the world: [Aerolite 103](https://en.wikipedia.org/wiki/Aero-Works_Aerolite_103), cesnas, wait for me!
+* Tinkering with physical AI: cfd+fem [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU) included
+* Doing energy solutions!
+
+
+{{< cards cols="2" >}}
+  {{< card link="https://github.com/JAlcocerT/jalcocertech-core" title="Core ↗" icon="github" >}}
+  {{< card link="https://github.com/JAlcocerT/jalcocertech-services" title="Services ↗" icon="github" >}}
+{{< /cards >}}
+
 
 #### Keep Doing
 
@@ -1037,7 +1073,7 @@ I really appreciate when i find ppl [genuinely writting](https://map.simonsarris
 * https://www.seangoedecke.com/, which Ive got the pleasure to read and get inspired on a reminder that [hsupping is the foundation](https://www.seangoedecke.com/shipping-is-the-foundation/) and [how to ship](https://www.seangoedecke.com/how-to-ship/)
 * https://www.nickgracilla.com/posts/year-in-review-template/
 * https://blog.cavelab.dev/2022/01/a-person-that-writes/
-
+* https://blog.ktz.me/archive/
 * https://selfh.st/
 
 {{% /details %}}
@@ -1047,7 +1083,7 @@ I really appreciate when i find ppl [genuinely writting](https://map.simonsarris
 I said: < 2/week **AND <60/year** <<< 170
 
 
-{{% details title="Writing patterns 🤯" closed="true" %}}
+{{% details title="Writing patterns... 🤯" closed="true" %}}
 
 ~33...now 46...60 and 16post/22 days january
 
