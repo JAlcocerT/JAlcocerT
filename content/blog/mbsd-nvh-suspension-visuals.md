@@ -2,7 +2,7 @@
 title: "Suspension videos with mbsd"
 date: 2026-11-19
 draft: false
-tags: ["MBSD v0-9-8 x Active Damping","LMS Filter","ccx","vibe modelling"]
+tags: ["MBSD v0-9-8 x Active Damping","LMS Filter","ccx","vibe modelling","PyVista"]
 description: 'A light framework that can do stuff.'
 url: 'visualizing-suspension-nvh'
 ---
@@ -13,15 +13,34 @@ Geometry, time & Newtonian / Lagrangian mechanics.
 
 **Intro**
 
-* WHY Im writting this post: 
-* What [Ive learnt](#conclusions) with it: *Ive ended*
+* WHY Im writting this post: *bc its so obvious to me that we are going to doing [git native mechanical engineering](#pyvista) pretty soon*
+* What [Ive learnt](#conclusions) with it: *Ive ended up getting to know about [PyVista](#pyvista) and a nice though around [resonance](#about-resonance)*
 
-Some months ago, cc 4.6 was not there for [engine balance](https://github.com/JAlcocerT/engine-balance)
+Some months ago, `cc 4.6` was not there for [engine balance](https://github.com/JAlcocerT/engine-balance)
 
+But...things have changed.
+
+Still, I see that we are non un-stucked from Traditional engineering tools often make a project look like a document: a large proprietary file contains geometry, parameters, solver state, and the latest result.
+
+{{< callout type="warning" >}}
+That can be useful for interaction, but it makes the reasoning behind a design difficult to review, reproduce, diff, test, or reuse.
+{{< /callout >}}
+
+If we want to use *digital* agents for designing real stuf, we better be sure that decisions are inspectable AS CODE.
+
+This is where all digital versus real engineering boundaries start to get difused
+
+And if like me, you were into simulations, there are great opportunities.
+
+Simulations are an environment that try to represent the physics of the real world
+
+Then...we can have those digital agents with engineering hats having a goal that satisfy design constrans, as well as nature
+
+Crazy
 
 ## MBSD OSS Fwk
 
-Ive been following this roadmap, to get couple of fully OSS MIT licensed repos out there:
+Ive been following this roadmap, to get couple of **fully OSS MIT licensed** repos out there for rigid multi-body 2D and 3D
 
 1. 
 2. 
@@ -43,6 +62,8 @@ Via [the web](https://multibodysystemsdynamics.com/open-source/): `https://githu
 ## Suspensions Types
 
 Suspensions: Double Wishbone, macpherson...
+
+Yep, I was grasping the surface already
 
 <!-- 
 https://www.youtube.com/shorts/cx21pJaPVTc 
@@ -73,11 +94,15 @@ Earlier this year I experimented (in 2D) around this:
 
 ![alt text](/blog_img/mec/quarter_car_frfs.png)
 
+> Now you have this simulator withing the PWA:
 
 ### Half car
 
+The obvious next step
 
 ## Suspension design space
+
+Because this is all abou topology.
 
 https://www.youtube.com/watch?v=azcqyTw-3Rg
 
@@ -148,8 +173,6 @@ You’ve shown that the "Best" suspension doesn't exist—only the best suspensi
 > where the control loop is simulated in time. Full enumerated
 > assumption list in FAQ §[Q9](#q9-whats-the-full-list-of-model-assumptions-for-the-suspension-chapters) below.
 
-Summarised in the callout at the top of this chapter; here's the full enumerated list, with what each assumption costs.
-
 | # | Assumption | Failure mode |
 |---:|---|---|
 | 1 | **2-DOF planar quarter-car** (sprung `m_s` + unsprung `m_u`, vertical only) | not 1-DOF, not 3-DOF; misses body roll, pitch, warp |
@@ -165,8 +188,7 @@ Summarised in the callout at the top of this chapter; here's the full enumerated
 
 Each assumption is a deliberate choice for clarity and tractability; each has a known failure mode. 
 
-Production NVH workflows usually relax #4 / #5 / #7 first (the bump-stop / tyre-detachment /
-non-linear-damper layer), then #2 (full-car coupling), and only escalate to MBSD when the linear story breaks down.
+Production NVH workflows usually relax #4 / #5 / #7 first (the bump-stop / tyre-detachment / non-linear-damper layer), then #2 (full-car coupling), and only escalate to MBSD when the linear story breaks down.
 
 The same dimensional-reduction argument made in the [Dimensional Reduction reference chapter](2d-physics-dimensional-generalization.md)applies here: the suspension is genuinely 3D, but under #1, #2, #8 it factorises into a planar quarter-car analysis whose linear output (FRFs, RMS metrics) is exact within the stated hypotheses.
 
@@ -245,6 +267,10 @@ You can use these for:
 
 * https://github.com/philenius/formula-student-germany-score-calculator
 * https://dewesoft.com/blog/formula-student-vehicle-dynamics-model-validation
+
+Or to just...superseeding in 1h [like so](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator) what was a thesis around bike dynamics ~10y back
+
+> Yes, superseeding, not just migrating from [matlab](https://github.com/JAlcocerT/Bike_dynamic_simulator) to [python](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator), that was possible [earlier this year](https://jalcocert.github.io/JAlcocerT/cycling-and-the-4-bars-mechanism/#bike-dynamics-thesis) already!
 
 I couldnt avoid to email again to [Gabe Morris](https://github.com/gabemorris12/mechanism) :)
 
@@ -372,11 +398,27 @@ https://www.youtube.com/watch?v=cUwp7mj6dYo
 
 > An awsome channel btw `https://www.youtube.com/@KevinHayward7/videos`
 
-Here they do a custom sportcar simulation with a detailed tyre contact patch
+![alt text](/blog_img/data-experiments/fem-experiment.png)
 
-https://www.youtube.com/watch?v=a4Ez2nISc8k
 
-`https://appliedracingdynamics.com/`
+When beam theory is not enough, you can jump towards FEM analysis of your suspension components, even the full car exo-structure:
+
+{{< youtube "s-dV6CwVYxc" >}}
+
+<!-- https://youtube.com/shorts/s-dV6CwVYxc -->
+
+In this amazing video, you have inspirating for design decisions around making an UPRIGHT, for which you'll need FEM, not beam theory:
+
+{{< youtube "-G53PEPOBKo" >}}
+
+<!-- 
+https://www.youtube.com/watch?v=-G53PEPOBKo -->
+
+Thanks to that video I discovered that some people post their **car design as OSS**: https://grabcad.com/library/andre-cars-inverter-sportscar-1
+
+Here they do a custom sportcar simulation with a **detailed tyre contact patch**: `https://appliedracingdynamics.com/`
+
+{{< youtube "a4Ez2nISc8k" >}}
 
 <!-- 
 https://www.youtube.com/watch?v=f0ZobiOtSsM -->
@@ -470,9 +512,11 @@ https://www.youtube.com/watch?v=uJSgTbthTtE
 
 A 1D system can resonate when excited in one particular way
 
-A 'real' one discretized to N dimensions, in N ways.
+A 'real' one, discretized to N dimensions, in N ways.
 
-Think how this applies to the people you bring next to you. 
+and we are...N dimensional, arent we?
+
+> Think how this applies to the people you bring next to you :)
 
 ### Steering vs Turning
 
@@ -486,7 +530,28 @@ https://www.youtube.com/shorts/nvphBAYeAVo
 
 ### Gears
 
-https://www.youtube.com/watch?v=ySlAhz1s1To
+<!-- https://www.youtube.com/watch?v=ySlAhz1s1To -->
+
+{{< youtube "ySlAhz1s1To" >}}
+
+
+### PyVista
+
+The freecad flow on top of the mbsd-core is nice
+
+But i got to know about: https://pyvista.org/ that allow for 3d Plotting withing python itself.
+
+Why it matters to me?
+
+Well...
+
+Design should have the reproducibility practices of software and science, not the document-centric workflow of proprietary CAD.
+
+Or, more practically...
+
+> Git-native mechanism engineering: executable models, reproducible experiments, automated verification, and CAD/FEM interoperability.
+
+
 
 ---
 

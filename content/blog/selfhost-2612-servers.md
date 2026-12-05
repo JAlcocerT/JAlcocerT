@@ -650,6 +650,8 @@ It just keeps working with the power of CSR under the hood.
 
 6. Getting GoPro Telemetry embedded in a video via PWA is also amazing
 
+7. Last but not least, its crazy that we can have a real time **bike simulator** that can run in your browser, with the full physics and with nice graphs **thanks to [ThreeJS](https://threejs.org/)**
+
 #### Server HomeLab Selfhosting
 
 I have been still using my homelab

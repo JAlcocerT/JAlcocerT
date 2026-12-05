@@ -3,7 +3,7 @@ title: "3D Dynamics - Vibrations and aircrafts"
 date: 2026-10-26T10:20:21+01:00
 draft: false
 tags: ["Mechanical Engineering","MBSD v0-9-0 x Airplanes Engine Mount","ULM/PPL"]
-description: 'Simulating before jumping to a plane.'
+description: 'Simulating before jumping to a plane. (AeroSandbox vs OpenFOAM) x STL'
 url: 'aircraft-engine-analysis'
 ---
 
@@ -13,17 +13,14 @@ The moment 2D mechanics is not enough.
 
 **Intro**
 
-* WHY Im writting this post: *Bc I want to fully understand all 3d effects that will affect me during my ULM/PPL prep and as a way to test my mbsd oss fwk*
-* What [Ive learnt](#conclusions) with it: *Ive ended*
-
+* WHY Im writting this post: *Bc I want to fully understand all 3d effects and [CFD](#cfd) that will affect me during my ULM/PPL prep and as a way to test my mbsd oss fwk*
+* What [Ive learnt](#conclusions) with it: *Ive ended up simulating [how an RC plane works from its STLs](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/plane), with Aerosandbox, Paraview, PyDMD and Xarray*
 
 The dimension reduction worked great for cars.
 
 But how about airplanes?
 
 Can we use [2D or 3D is a must](#summary-2d-vs-3d-for-aircraft)?
-
-
 
 ## 3D Dynamics x Airplanes
 
@@ -343,7 +340,7 @@ cd ./poc/ulm-ppl #https://ulm-ppl-test.pages.dev/
 
 > `https://jalcocertech.com/ulm-ppl`
 
-You will need to review the awsome series from Mi Rincon Aeronautico: https://www.youtube.com/playlist?list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQXk_K who is now [building an ICP](https://www.youtube.com/@mirinconaeronautico3020)
+You will need to review the awsome series from `Mi Rincon Aeronautico`: https://www.youtube.com/playlist?list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQXk_K who is now [building an ICP](https://www.youtube.com/@mirinconaeronautico3020)
 
 <!-- 
 https://www.youtube.com/watch?v=TPko_rVc0sY&list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQXk_K&index=20
@@ -352,6 +349,8 @@ https://www.youtube.com/watch?v=rPCMsYS-4oE&list=PLJZONA27OlBqEmWMyuyXD6p1xiFxQX
 {{< youtube "rPCMsYS-4oE" >}}
 
 <!-- www.youtube.com/watch?v=ijI3iOOcEog -->
+
+In [the US some ppl](https://www.youtube.com/watch?v=VZirEFp24-I) pass the practical in ~2weeks
 
 {{< youtube "ijI3iOOcEog" >}}
 
@@ -385,6 +384,41 @@ https://www.youtube.com/watch?v=A5w-dEgIU1M
  -->
 <!-- 
 https://www.youtube.com/shorts/D8Q0Y6R4NiI -->
+
+#### CFD
+
+Got to know about: https://github.com/peterdsharpe/AeroSandbox
+
+As a lighter alternative than [OpenFOAM](https://jalcocert.github.io/JAlcocerT/fluids/#oss-programs-and-python-libraries-for-fluid-mechanics) (with tradeofs, ofc)
+
+> Aircraft design optimization made fast through computational graph transformations (e.g., automatic differentiation). Composable analysis tools for aerodynamics, propulsion, structures, trajectory design, and much more.
+
+{{< callout type="info" >}}
+Ive tested out with some [dron simulations](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/drone)
+{{< /callout >}}
+
+Unlike the rigid solid simplifications, to do sth valuable with fluids, we need time and also point per point analysis
+
+![alt text](/blog_img/data-experiments/blade-resolved-case-0.12s.gif)
+
+{{< callout type="warning" >}}
+This means that CFD simulations are expensive computationally!
+{{< /callout >}}
+
+Expensive as [this](https://github.com/JAlcocerT/multi-body/blob/master/external/pyvista-use-cases/drone/48-transient-blade-resolved-cfd/learnings.md): 0.005s of simulation took 10min, 0.12s took 98min and 7.7gb of space for [a dron propeller flow](https://www.youtube.com/watch?v=mNsjqgwPZNM)
+
+{{< callout type="info" >}}
+With the mesh I chose: ~1s -> 1000min -> 80gb
+{{< /callout >}}
+
+You can still follow this: question + model + assumptions + executable setup + result + validation + limitations + next decision
+
+Be smart, use a fidelity ladder, rather than the most expensive model from the beginning, like: analytical estimate
+→ reduced-order model
+→ steady CFD
+→ transient CFD
+→ resolved geometry and turbulence
+→ coupled multiphysics or FSI
 
 ---
 

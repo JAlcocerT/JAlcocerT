@@ -224,25 +224,38 @@ BCG Growth-Share Matrix (Cash Cows, Stars, Dogs, Question Marks) is ~ PLC.
 
 ## Conclusions
 
-Since [last month](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-oct/) ive ended up were I played around PIOs
+Since [last month](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-oct/) ive ended up were I played around PIOs quite easily.
 
-Now, I have:
+Its few levels of abstraction above, HOW's are not allowed, as you'd be leaving inteligence in the table.
+
+Is this the proof that software is so cheap that we can afford it for a single use now?
+
+Some are talking about scrappable software
+
+For now, I have put together some projects:
 
 {{< cards >}}
   {{< card link="https://github.com/JAlcocerT/PoC/" title="PoC ↗" icon="github" >}}
 {{< /cards >}}
 
-```sh
+Its not about the code
 
-```
+Its about the mind switch away from the how
 
-For anything else from now on: https://www.jalcocertech.com
+Its about realizing that courses and [BLUEPRINTS](https://github.com/JAlcocerT/slubne-chwile-y26/tree/master/BLUEPRINT) are obsolote, just that you might havent realized yet
+
+At this point, what's valuable is real experience shipping, getting things done
+
+If we were ever paying for what someone *said* it knew, without outcomes nor track records - thats gone
+
+For anything else, from now on: services or productized services:)
+
+HERE: https://www.jalcocertech.com
 
 {{< cards >}}
   {{< card link="https://ebooks.jalcocertech.com" title="Free Knowledge ↗" icon="book-open" >}}
   {{< card link="https://consulting.jalcocertech.com" title="Paid Consulting ↗" icon="user" >}}
 {{< /cards >}}
-
 
 ### Case Studies
 
@@ -622,7 +635,7 @@ For tinkering, reclaim some independencem [blackout prep work](https://jalcocert
 Whatever, this is just interesting to understand our lifestyle footprint in the planet :)
 
 ```sh
-cd ./poc/go-solar-water
+cd ./poc/go-solar-water #energy for stuff, for heating/cooling, water to consume
 ```
 
 {{% details title="Integrations for sizing... 🚀" closed="true" %}}

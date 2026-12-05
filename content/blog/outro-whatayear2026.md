@@ -582,7 +582,6 @@ A truly universal native desktop binary—one file running unchanged on Windows,
 Getting rust to work with CNN made me do [this AI architectural recap](https://github.com/JAlcocerT/poc/tree/main/physics-ai)
 {{< /callout >}}
 
-
 12. Which made me go [deeper into maps](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/): **GPX, OSM and GIS**
 
 13. So was coming back to maps, but with animations this time:
@@ -737,6 +736,10 @@ From that point I started making quick videos: from [intro to tech talks](https:
 20. I ended up learning quite a lot about electronics, sent to manufacture my first pcb and wrap it all around the automatic watering setup, with a dashboard ofc
 
 #### Tech Talks
+
+First things first.
+
+You cant have an AI business without a data first business.
 
 1. About langchain connected to a database...v2. [Post](https://jalcocert.github.io/JAlcocerT/plug-and-play-data-analytics/). [Video](https://youtu.be/XS0vLK9x9nc).
 
@@ -983,6 +986,10 @@ or the only thing is there can be is active *and deferred active*?
 
 13. SaaS ~~Software~~ which some understand as Silence as a Service
 
+14. PIO: *or just be an agent, know your current state, your desire one and which environment can you act on*
+
+15. Consensus != truth, power != authority
+
 #### Interesting Posts
 
 * https://nav.al/feedback
@@ -1016,6 +1023,7 @@ Robotics/Fpv:
 3. nils_vo
 4. Chris rosser
 5. [@Jushua Bardwell](https://www.youtube.com/watch?v=vQKXGVMLVYU&list=PLwoDb7WF6c8l24IM83wIS94XzhuMVC2gx&index=2) - teaches how to make drones :)
+6. https://www.youtube.com/@rctestflight
 
 Aero:
 
@@ -1040,9 +1048,10 @@ The fwk: keep / stop / start.
 Ill be...
 
 * getting the [ULM-PPL](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#faq) somewhere in the world: [Aerolite 103](https://en.wikipedia.org/wiki/Aero-Works_Aerolite_103), cesnas, wait for me!
-* Tinkering with physical AI: cfd+fem [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU) included
-* Doing energy solutions!
+* Tinkering with physical AI: cfd+fem [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), Git-native mechanism engineering and what not
+* Doing energy solutions like [go-solar](https://github.com/JAlcocerT/poc/tree/main/go-solar)!
 
+> Agents need a current and desire state, physics provides the environment and git the trazability we need
 
 {{< cards cols="2" >}}
   {{< card link="https://github.com/JAlcocerT/jalcocertech-core" title="Core ↗" icon="github" >}}

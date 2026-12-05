@@ -17,7 +17,7 @@ Ive connected a Shelly and a TRVZB to home and my iot dashboard.
 **Intro**
 
 * Why Im writting this post: *Bc you can do cool stuff with batteries, a tappo and some sensor bring data, you might want to bring sense to a bluetti or custom 18650 packs with BMS...*
-* What Ive learnt with it: *d*
+* What Ive learnt with it: *Ive consolidated my [energy data points](#energy-data-points), got inspired with a [HVAC CFD simulation](#hvac-cfd) and documented my [energetic KPI](#w-per-m3-per-k)*
 
 
 https://www.youtube.com/@QuantumMakers
@@ -60,6 +60,8 @@ pie title Monthly Electricity (Kwh)
 ```
 
 ### Shelly 
+
+But what if you want real time [electrical energy data](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy) for your house?
 
 To get more granular data: *you can measure your home consumption*.
 
@@ -556,6 +558,8 @@ Dismounting the one was simple, just setting it to warm=5, then turn CCW the M30
 
 ### Energy Data Points
 
+[Recap of Jules](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy-consumption-data-points), no bs, thanks to the Forta and Tappo smart plugs and the Shelly
+
 Household and appliances
 
 - Fridge: ~500 Wh/day ≈ 0.5 kWh/day ≈ 15 kWh/month
@@ -625,7 +629,18 @@ EV and fuel comparisons
 
 The clearest real-world measurements are probably the fridge (~0.5 kWh/day), homelab (~20 kWh/month), Bluetti (288 Wh), laptop (~150 Wh/day) and Cupra (211 kWh over 1,630 km).
 
+#### W per m3 per K
 
+A really nice KPI to abstract the energetic efficiency of a home is this one:
+
+That replies to: how much power do you need to spend over a certain volume to keep a delta of temperature with the exterior
+
+Nice and simple, isnt it?
+
+
+### HVAC CFD
+
+https://www.youtube.com/watch?v=2gq0v0pNupA
 
 ---
 

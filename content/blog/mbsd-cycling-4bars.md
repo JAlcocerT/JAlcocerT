@@ -23,21 +23,27 @@ And some [personal journey](#about-mbsd) for starters before going all in with M
 
 Some economist say that time does not matter.
 
-In this post, [times does matter for the model](#from-concepts-to-equations).
+(And get away with the terror story consequences)
+
+In this post though, [**times does matter** for the model](#from-concepts-to-equations).
 
 {{< callout type="info" >}}
-It also assumes that solids are infinitely rigid!
+Hypothesis alert: It also assumes that solids are infinitely rigid!
 {{< /callout >}}
 
 Otherwise...how could we describe reality?
 
-In fact, this can be simulated in real-time without problems: https://link.springer.com/book/10.1007/978-1-4612-2600-0
+Trying to be blind to its feedback?
+
+Or taking them into consideration?
+
+Anyways...
+
+In fact, this can be simulated in real-time without problems: `https://link.springer.com/book/10.1007/978-1-4612-2600-0`
 
 4 bars: leg-leg-biela bicicleta
 
 Its all about 4 bars and... being a 100% Rigid Solid.
-
-
 
 {{< cards >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/get-started-with-flask/" title="Flask Intro" image="/blog_img/apps/flask-nginx-duckdns.png" subtitle="Deployed a Flask WebApp with https and NGINX to Hertzner" >}}
@@ -141,10 +147,9 @@ The passion of your live is to create such systems?
 
 <!-- https://www.youtube.com/shorts/bJBk09S7HQM -->
 
-{{< youtube "bJBk09S7HQM" >}}
+<!-- {{< youtube "bJBk09S7HQM" >}} -->
 
-
-Stay with me for the series about MBSD.
+Stay with me for **the series about MBSD**.
 
 Because this is no longer about wondering.
 
@@ -166,7 +171,7 @@ python examples/four_bar.py
 python examples/four_bar_bicycle.py
 ```
 
-e. The new four_bar_bicycle.py models a cyclist's right leg as a four-bar linkage with realistic dimensions:
+The new `four_bar_bicycle.py` models a cyclist's right leg as a four-bar linkage with realistic dimensions:
 
 Link	Part	Length
 Crank	Pedal arm	170 mm
@@ -323,7 +328,7 @@ could you make an equivalent of that in python on the other folder of the reposi
 
 Quote again: AI does not apply to me / my industry
 
-Yea...sure :)
+Yea...sure, a [python verion](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator) :)
 
 ```sh
 cd ~/Desktop/Bike_dynamic_simulator/Python_version #migrated from matlab in 2 prompts
