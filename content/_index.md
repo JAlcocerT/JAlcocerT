@@ -44,5 +44,4 @@ These connections can lead to collaborations, mentorship, and friendships that e
 {{< linkrows
   "https://www.jalcocertech.com/" "JAlcocerTech ↗"
   "https://consulting.jalcocertech.com" "Collaborations ↗"
-  "https://jalcocert.github.io/RPi/" "Raspberry Pi Guide ↗"
 >}}

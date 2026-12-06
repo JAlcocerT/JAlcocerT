@@ -21,17 +21,15 @@ As I played with PaaS, wanted to proove how easy and quick is to set them into a
 
 > > But as is paid, consider
 
-* https://fleet.linuxserver.io/
+* `https://fleet.linuxserver.io/`
 
-
-* https://one.one.one.one/
+* `https://one.one.one.one/`
 
 There was another attack to npm affecting Posthog!
 
 And...one for REACT.
 
 Which is why i added this security faq for a refresh.
-
 
 ## Excalidraw x Notes x SSGs
 
@@ -53,7 +51,7 @@ For those times when you dont want to use MermaidKS, but just to make a quick dr
 {{< youtube "P_Q6avJGoWI" >}}
 
 
-https://blog.excalidraw.com/
+* `https://blog.excalidraw.com/`
 
 We all need to tell data stories sometimes: https://blog.excalidraw.com/tell-your-story-with-charts/ 
 
@@ -213,17 +211,13 @@ If you have a NAT and use Cloudflare tunnels, maybe is time to try Pangolin as a
   {{< card link="https://github.com/JAlcocerT/Home-Lab/blob/main/pangolin/" title="Pangolin | Docker Config 🐋 ↗" >}}
 {{< /cards >}}
 
-
-
 [ngrok](https://www.reddit.com/r/selfhosted/comments/10n1h0p/cloudflare_tunnel_alternative/), [Pangolin](https://www.youtube.com/watch?v=a-a-Xk1hXBQ),...
 
 3. [NetGoat](https://github.com/netgoat-xyz/netgoat)
 
-
 See also zoraxy or Pangolin
 
-https://github.com/tobychui/zoraxy
-https://github.com/tobychui/zoraxy?tab=AGPL-3.0-1-ov-file#readme
+* `https://github.com/tobychui/zoraxy`
 
 General purpose (reverse) proxy and forwarding tool for networking noobs. Now written in Go!
 
@@ -240,16 +234,13 @@ The **Sony- WF-1000XM3** and linux.
 
 > GPL 3.0 |  AirPods liberated from Apple's ecosystem. 
 
-https://frantzroulet.com/blog/jekyll/update/2021/02/26/how_to_use_sony_wf-1000xm3_on_ubuntu_20.04_with_i3wm.html
-
-https://askubuntu.com/questions/1269083/ubuntu-20-04-bluetooth-true-wireless-headphones-not-working-work-in-previous-v
-
-https://askubuntu.com/questions/1139404/sony-noise-cancelling-headphones-wh-1000xm2-3-and-bluetooth-initial-autoconnec
+* `https://frantzroulet.com/blog/jekyll/update/2021/02/26/how_to_use_sony_wf-1000xm3_on_ubuntu_20.04_with_i3wm.html`
+* `https://askubuntu.com/questions/1269083/ubuntu-20-04-bluetooth-true-wireless-headphones-not-working-work-in-previous-v`
+* `https://askubuntu.com/questions/1139404/sony-noise-cancelling-headphones-wh-1000xm2-3-and-bluetooth-initial-autoconnec`
 
 The **airpods pro** worked out of the box though...
 
 ![Airpods connected to bluetooth to Linux](/blog_img/hardware/airpods-linux.png)
-
 
 If you just made your HomeLab, consider any of these media tools: pairdrop or nextcloud
 

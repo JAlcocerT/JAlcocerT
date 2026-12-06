@@ -1021,6 +1021,12 @@ or the only thing is there can be is active *and deferred active*?
 
 15. Consensus != truth, power != authority
 
+16. Disposable/ephimeral software ~ Lean JIT
+
+17. Semantics vs Ontology vs taxology 
+
+
+
 #### Interesting Posts
 
 * https://nav.al/feedback
@@ -1039,12 +1045,12 @@ And podcasts:
 
 For DIY
 
-1. FarmCraft101
-2. HRom
+1. @FarmCraft101
+2. @HRom
 
 Cars:
 
-1. SuperfastMatt
+1. [SuperfastMatt](https://www.youtube.com/@SuperfastMatt)
 2. [M539Restorations](https://www.youtube.com/@M539Restorations)
 
 Robotics/Fpv:
@@ -1079,7 +1085,7 @@ The fwk: keep / stop / start.
 Ill be...
 
 * getting the [ULM-PPL](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#faq) somewhere in the world: [Aerolite 103](https://en.wikipedia.org/wiki/Aero-Works_Aerolite_103), cesnas, wait for me!
-* Tinkering with physical AI: cfd+fem [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), Git-native mechanism engineering and what not
+* Tinkering with physical AI: cfd+fem [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), [Git-native mechanism engineering](https://jalcocert.github.io/JAlcocerT/visualizing-suspension-nvh/#pyvista) and what not
 * Doing energy solutions like [go-solar](https://github.com/JAlcocerT/poc/tree/main/go-solar)!
 
 > Agents need a current and desire state, physics provides the environment and git the trazability we need

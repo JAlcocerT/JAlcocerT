@@ -32,6 +32,10 @@ You can do [such home utility summary](https://github.com/JAlcocerT/poc/blob/mai
 - Ciepło worst month: ~2.5 GJ (Feb 2025) ≈ 684 kWh thermal
 - Ciepło avg: ~0.8 GJ/m ≈ 220 kWh thermal/m
 
+{{< callout type="info" >}}
+That was 1kw of heating and 140w avg load of electricity in the worst month
+{{< /callout >}}
+
 But how can we now this in advance?
 
 Ive also seen invoices with less than **100kwh in regular months**

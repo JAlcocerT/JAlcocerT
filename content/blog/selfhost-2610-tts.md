@@ -20,13 +20,9 @@ Interesting use cases around voice (local AI)
 
 You can go an use an OpenAI key:
 
-```sh
-
-```
-
 Or as I got to know recently, `Kokoro TTS` surprised me locally with python to create such video with hyperframes autonomously.
 
-https://jalcocert.github.io/JAlcocerT/blog/selfhost-2605-ollama-cloud/#local-audio
+> https://jalcocert.github.io/JAlcocerT/blog/selfhost-2605-ollama-cloud/#local-audio
 
 ## S2T aka Transcription
 
@@ -42,11 +38,9 @@ Then you can use some skills to bring the sauce to your daily summary, or just s
 
 Earlier this year I was trying: [chatterbox](https://fossengineer.com/chatterbox-local-open-source-tts/), [qwen TTS](https://fossengineer.com/comfyui-qwen-tts/), [kitten TTS](https://fossengineer.com/kittentts-local-cpu-tts/) and [Voicebox](https://fossengineer.com/voicebox-local-ai-voice-studio/)
 
-From all those: voicebox was the clear winner to me.
+From all those: **voicebox** was the clear winner to me.
 
-
-
-https://jalcocert.github.io/JAlcocerT/cad-design-mbsd/#rendering-on-a-mac-m2
+> https://jalcocert.github.io/JAlcocerT/cad-design-mbsd/#rendering-on-a-mac-m2
 
 ### Selfhosted music server
 

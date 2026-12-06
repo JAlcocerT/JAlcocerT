@@ -1,6 +1,6 @@
 ---
 title: "Just SelfHosted"
-date: 2026-12-05
+date: 2026-12-10
 draft: false
 tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs"]
 description: 'Selfhosting in the AI era.'
@@ -67,6 +67,16 @@ Concepts that surprised me:
 
 1. [File formats](https://github.com/JAlcocerT/Home-Lab/blob/main/file-format.md) matter and differ between OSs
 
+{{< callout type="warning" >}}
+You better mind your privacy and [op-sec in the homelab](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills)
+{{< /callout >}}
+
+Some ideas: `https://proton.me/support/aliases-mail`
+
+```sh
+cd ./poc_webs_magnet/tree/master/.agents/skills
+```
+
 
 ### Networking
 
@@ -78,7 +88,6 @@ Concepts that surprised me:
 
 sqlite vs duck vs `https://github.com/facebook/rocksdb/` *which is the one that conduit uses*
 
-filebrowser to https://github.com/themartz90/folderhug
 
 https://www.pragmaticengineer.com/
 
@@ -90,8 +99,10 @@ https://www.bitdoze.com/self-hosted-apps-cloudflare-workers/#second-brain--723-
 https://www.bitdoze.com/deploy-emdash-cloudflare-workers/
 https://www.bitdoze.com/emdash-send-email/
 
+
 * https://selfhosted.show
-https://github.com/Pouzor/homelable?ref=selfh.st
+
+* `https://github.com/Pouzor/homelable`
 
 Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
 
@@ -108,6 +119,8 @@ For OLAP workloads , you can have a look to duckdb
 
 
 ### PaaS
+
+You have several options, like [Dokploy or Coolify](https://jalcocert.github.io/JAlcocerT/selfhosted-server-paas/#dokploy-vs-coolify) or [some alternatives](https://jalcocert.github.io/JAlcocerT/selfhosted-paas/#paas-alternatives)
 
 * https://github.com/gotempsh/temps
 
@@ -140,7 +153,7 @@ Glances has been a great discovery.
 
 And its written in python!
 
-https://github.com/lissy93/personal-security-checklist
+* `https://github.com/lissy93/personal-security-checklist`
 
 Security, OSTINT etc matters and these can help:
 
@@ -148,9 +161,14 @@ Security, OSTINT etc matters and these can help:
 
 2. For security monitoring, consider [these homelab hardening notes](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-bip/#homelab-hardening) and [skills](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills/security-audit/scripts)
 
+
 ### Networking
 
 `https://networkingtoolbox.net/`
+
+
+https://github.com/henrygd/beszel/releases/tag/v0.21.0
+https://beszel.dev/guide/wifi
 
 ### DNS
 
@@ -164,8 +182,6 @@ But technitium has been my go to recently, [some ppl](https://www.karthihegde.de
 
 Some DNS just in case `https://hayahora.futbol/`
 
-
-#### SSL x HTTPs
 
 
 #### Webs and Apps
@@ -190,9 +206,6 @@ You can also try maintenant `http://192.168.1.2:3810/endpoints`
 And [glances](https://github.com/nicolargo/glances)
 
 Or your services & wifi
-
-https://github.com/henrygd/beszel/releases/tag/v0.21.0
-https://beszel.dev/guide/wifi
 
 ### BackUps
 
@@ -224,11 +237,13 @@ Now I dont care much if OpenAI knows what am I vibe coding.
 
 Pragmatism some may call it.
 
+* https://arena.ai/leaderboard
+* https://artificialanalysis.ai/models
+
+Im not sure about the moat of the labs, beyond being first to general AI
+
 ### Local Dev Tools
 
-{{< cards cols="1" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/pocketbase" title="The setup uses PocketBase to capture emails and allow you to read the e-book as a webpage or download the pdf | Docker Config 🐋 ↗" >}}
-{{< /cards >}}
 
 
 {{< cards cols="2" >}}
@@ -238,19 +253,44 @@ Pragmatism some may call it.
 
 ### Auth
 
-https://jalcocert.github.io/JAlcocerT/front-end-and-auth/#whats-forward-auth
+Last year I wrote [about forward auth](https://jalcocert.github.io/JAlcocerT/front-end-and-auth/#whats-forward-auth) and [auth around cf workers](https://jalcocert.github.io/JAlcocerT/fastapi-x-pocketbase/#cloudflare-workers-auth)
 
-https://jalcocert.github.io/JAlcocerT/fastapi-x-pocketbase/#cloudflare-workers-auth
+You can use `https://github.com/FiloSottile/mkcert`
 
-https://github.com/FiloSottile/mkcert
+> A simple zero-config tool to make locally trusted development certificates with any names you'd like.
+
+But Traefik was a nice local setup for https
 
 {{< callout type="warning" >}}
 Create the **A DNS Record** pointing to the Pi home address, like `pi-portainer.jalcocertech.xyz` before spinning the Traefik container!
 {{< /callout >}}
 
+
+#### SSL x HTTPs
+
+The setup is simple:
+
+```sh
+cd ./home-lab/traefik
+#nano .env
+```
+
+{{< filetree/container >}}
+  {{< filetree/folder name="config" >}}
+    {{< filetree/file name="acme.json" >}}
+    {{< filetree/file name="config.yml - Automatically created" >}}
+    {{< filetree/file name="traefik.yml" >}}
+    {{< /filetree/folder >}}
+  {{< filetree/file name="docker-compose.x300.yaml" >}}
+  {{< filetree/file name=".env" >}}
+  {{< filetree/file name="cf-token" >}}
+{{< /filetree/container >}}
+
+
 {{< callout type="info" >}}
 http challenge will require portforwarding if you are behind a NAT, but **with DNS Challenge we are good to go!**
 {{< /callout >}}
+
 
 
 ### Connectivity
@@ -261,17 +301,29 @@ Not just speed-tests, and DNS, but...
 
 You can assess speed test [by the avg yt upload time](https://jalcocert.github.io/JAlcocerT/tplink-archer-mr200-router-review/#youtube-upload) or with proper [connectivity tests](https://jalcocert.github.io/JAlcocerT/selfhosted-connectivity/)
 
+Connectivity between people, aka, [communication](https://jalcocert.github.io/JAlcocerT/communication-management/#conclusions):
+
+{{< cards cols="1" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/matrix" title="Matrix Conduit  🐋 ↗" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/lemmy" title="Lemmy Forum 🐋 ↗" >}}
+{{< /cards >}}
 
 #### VPNs
 
-https://github.com/WGDashboard/WGDashboard
 
-https://jalcocert.github.io/JAlcocerT/travel-router-gl-mt3000-review/#vps-to-deploy-a-wireguard-server
+You can help [easily a wireguard server](https://jalcocert.github.io/JAlcocerT/travel-router-gl-mt3000-review/#vps-to-deploy-a-wireguard-server), specially around wg-easy
 
-https://account.proton.me/u/3/vpn/WireGuard
+{{< cards cols="2" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/wireguard" title="WG | Docker Config 🐋 ↗" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/wg-easy" title="wg-easy | Docker Config 🐋 ↗" >}}
+{{< /cards >}}
 
-https://proton.me/support/aliases-mail
+Or you can just use some vpn service that handles the server, like `https://account.proton.me/u/3/vpn/WireGuard`
 
+> On top of that, you have: `https://github.com/WGDashboard/WGDashboard`
+
+
+If
 For travel: *Dawarich, Trek, GeoPulse, Wanderer, Reitti...*
 
 {{< cards cols="2" >}}
@@ -284,19 +336,7 @@ The [wanderer mobile app](https://github.com/open-wanderer/wanderer/releases/tag
 ![Wanderer supports creating routes and GPX](/blog_img/selfh/umbrel-os/wanderer-gpx.png)
 
 
-#### COMMUNICATION
 
-{{< cards cols="1" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/lemmy" title="NodeBB  🐋 ↗" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/lemmy" title="Lemmy Forum 🐋 ↗" >}}
-{{< /cards >}}
-
-
-#### Start Services
-
-A typical one is the DNS service
-
-You can also create your own, for example: *so that your battery wont charge over 80% to preserve its lifespan*
 
 ---
 
@@ -307,9 +347,6 @@ BLDC pump
 vs stepper/servos (brushed) like the sg90
 
 
-https://arena.ai/leaderboard
-
-https://artificialanalysis.ai/models
 
 https://levels.io/
 
@@ -339,7 +376,6 @@ docker system df
 #docker stop $(docker ps -a -q) #stop all
 #docker system prune -a
 ```
-
 
 Mermaid...
 
@@ -376,6 +412,12 @@ xychart
   >}}
 {{< /hextra/feature-grid >}}
 
+### Start Services
+
+A typical one is the DNS service
+
+You can also create your own, for example: *so that your battery wont charge over 80% to preserve its lifespan*
+
 ---
 
 ## FAQ
@@ -391,6 +433,7 @@ PWAs can even make the gopro telemetry fully in the browser with ffmpeg: https:/
 [Ppl are doing cool things around threejs](https://www.youtube.com/watch?v=NH2pyPoNbG8), so ive leveled up the mbsd app.
 
 #### PWAs Ive ship
+
 
 {{< filetree/container >}}
   {{< filetree/folder name="config" >}}
@@ -434,10 +477,11 @@ But, you better mantain it properly: `https://akashrajpurohit.com/blog/initial-v
 
 ssh is your friend, see: `https://blog.bartzz.com/ssh-tunnel-cmd-generator/` and `https://blog.bartzz.com/local-remote-and-dynamic-port-forwarding/`
 
-Some peopleput playbooks so you can spn a homelab easily:
+Some people put playbooks so you can spin a homelab easily:
 
 * https://github.com/MrModest/homeserver
 * https://github.com/JamesTurland/JimsGarage
+* Even I did :)
 
 {{< callout type="info" >}}
 Among VPS's I tried: hetzner, DO, ...
@@ -525,7 +569,6 @@ docker system prune --all --volumes #release space from old containers
 
 {{% details title="Nextcloud, Pangolin... 🤯" closed="true" %}}
 
-
 Nextcloud — `nextcloud/server` (AGPL-3.0-or-later)
 
 **Key insight:** The flagship full-platform Google Workspace replacement. PHP 8.2+ backend, Vue 3 frontend, 28 bundled apps + 300+ in the App Store. v34, MariaDB recommended, Redis required for HA.
@@ -583,7 +626,7 @@ For media: `https://selfh.st/apps/?tag=Photos`
 * https://github.com/paulomarques742/imago
 * https://imago.742studio.eu/
 
-* https://foldergram.github.io/
+* `https://foldergram.github.io/`
 
 ```sh
 git clone /JalcocerT/foldergram
@@ -653,8 +696,10 @@ It just keeps working with the power of CSR under the hood.
 7. Last but not least, its crazy that we can have a real time **bike simulator** that can run in your browser, with the full physics and with nice graphs **thanks to [ThreeJS](https://threejs.org/)**
 
 * https://app.multibodysystemsdynamics.com/drive?ramp=2.0&rack=30&bias=60&frame=baseline
-* bike
+* bike improved from [here](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator/ride-studio) to be part of the mbsd pwa
 * go-solar with aerothermia, [ICE simulations](https://github.com/JAlcocerT/mbsd/blob/master/z-fluid-mechanics/dinamica-gases-py.md) with vibrations and combustion embeded...
+
+> Airshaper is inspiring with web CFD: `https://app.airshaper.com/simulations/cessna-public-3d-m-9f758c` https://airshaper.com/sample-simulations includes a [cesna](https://www.youtube.com/watch?v=bA7DjB_eq8Q) plane!
 
 #### Server HomeLab Selfhosting
 
@@ -664,14 +709,18 @@ Just that the **focus** this year has been **stability**.
 
 Specially around nextcloud for the family and friends
 
-The crucial P3 Plus nvme with up to 5000mb/s is doing good. 
+The crucial P3 Plus nvme with up to 5000mb/s is doing good :)
 
-I got a 1tb samsung 870 qvo as SO drive with up to 560mb/s
+I got a 1TB samsung 870 qvo as SO drive with up to 560mb/s
 
-I kept enjoying termix and since recently, also tmux, *ghostty and [herdr](https://fossengineer.com/herdr-terminal-agent-multiplexer/)*:
+I kept enjoying termix and since recently, also tmux, *ghostty and...[**herdr**](https://fossengineer.com/herdr-terminal-agent-multiplexer/)*:
 
 ```sh
 sudo apt update && sudo apt install tmux -y
 ```
 
-Trying for the first time the mac ecosystem was also interesting with a M2 CPU.
+Trying for the first time the mac ecosystem was also interesting with a M2 CPU: from blender renders, to [CFD](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/drone/48-transient-blade-resolved-cfd) and some [rust desktop with the bike](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/bike/16-rust-desktop-app)
+
+{{< callout type="warning" >}}
+OpenFOAM needs an Ubuntu VM for macs, and tap for brew to start liking Calculix, but is not an out of the box experience like in linux
+{{< /callout >}}

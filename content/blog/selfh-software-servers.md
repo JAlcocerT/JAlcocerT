@@ -55,7 +55,7 @@ And...last level: **The builder:**
 
 UmbrelOS, Cosmos Server or tools like Coolify, [Dokploy](https://jalcocert.github.io/JAlcocerT/selfhosted-paas/)....and [many others](https://jalcocert.github.io/JAlcocerT/deploying-software-with-paas-to-servers/#paas-what) are great.
 
-![Dokploy PaaS deploying Streamlit Multichat Repository](/blog_img/selfh/PaaS/dokploy-monitoring-multichat.png)
+<!-- ![Dokploy PaaS deploying Streamlit Multichat Repository](/blog_img/selfh/PaaS/dokploy-monitoring-multichat.png) -->
 
 {{< cards >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/media-server-with-open-source/" title="Media Server with Jellyfin" image="/blog_img/selfh/PaaS/dokploy-monitoring-multichat.png" subtitle="Media Tools for your HomeLab" >}}

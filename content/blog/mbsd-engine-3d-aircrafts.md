@@ -419,6 +419,13 @@ Be smart, use a fidelity ladder, rather than the most expensive model from the b
 
 For visualizations, i got to know ParaView: https://www.paraview.org/
 
+#### FPV KPIs x CFD
+
+You can blend such [fpv-KPIs](https://github.com/JAlcocerT/poc/tree/main/fpv-kpis) that I put together few weeks back
+
+With the CFD based:
+
+
 ---
 
 ## Related Posts

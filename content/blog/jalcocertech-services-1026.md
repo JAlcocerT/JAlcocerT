@@ -1348,17 +1348,22 @@ make tmux-start
 
 More conservative, keep only 1 day and at least 2GB free:
 
+```sh
 make tmux-start MAX_CAPTURES=288 MIN_FREE_MB=2048
+```
 
 Check space anytime:
 
+```sh
 make disk
+```
 
 If a capture loop is already running, restart it to pick up the new safeguards:
 
+```sh
 make tmux-stop
 make tmux-start
-
+```
 
 > While [experimenting](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) wanted to also understand sun and earth positioning: `https://solar-trajectory.pages.dev/`
 

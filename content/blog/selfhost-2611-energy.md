@@ -241,11 +241,20 @@ Just consider that it will have enough voltage for your pump/motor and that it w
 
 If you just got potential, its time for you to **make power**:
 
-Some ppl have already wondered [if solar was worth it](https://blog.ktz.me/was-solar-worth-it/): tldr it was a ~6% ROI with a massive installation for 2000kwh/month, compared with a 4kwh battery + 2kw solar *+ thermal battery for water + aerothermia*
+Some ppl have already wondered [if solar was worth it](https://blog.ktz.me/was-solar-worth-it/): tl;dr it was a ~6% ROI with a massive installation for 2000kwh/month, compared with a 4kwh battery + 2kw solar *+ thermal battery for water + aerothermia*
 
 > I say massive, bc [the cupra EV](#energy-data-points) I rented sometime back, was doing 1630km with 211kwh of energy - 12.9kwh per 100km - or ~24 days of a 500wh/day fridge :)
 
-> > As im doing less than 150kwh/month, I can really imagine how big the aerothermia for the heating/cooling would have to be, nor the places I could go for 1750kwh=13600km A MONTH 🤯
+> > As im doing less than ~150kwh/month and <[700kwh heating/worst month](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment), I can really imagine how big the aerothermia for the heating/cooling would have to be, nor the places I could go for 1750kwh=13600km A MONTH 🤯
+
+{{< callout type="info" >}}
+@FarmCraft have a good series around solar https://www.youtube.com/watch?v=m5wv4HcRNKw&list=PLHACLo2Ax7LHJ8dvM0ALbXOcbQlwfuEn6 and [people in forums](https://forocoches.com/foro/showthread.php?t=9977311) and [here](https://www.solarweb.net/forosolar/fotovoltaica-sistemas-conectados-red/52273-mi-experiencia-cero.html).
+{{< /callout >}}
+
+Others explained their [SAHP numbers](https://forocoches.com/foro/showthread.php?t=9806597) which kind of [started all for me](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#checklist)
+
+https://github.com/JAlcocerT/poc/tree/main/aerothermics
+![alt text](/blog_img/data-experiments/aerotermia-snapshot.png)
 
 While tinkering during summer with solar, there were few interesting concepts:
 
@@ -370,7 +379,6 @@ Most heating episodes are ~26-30 min and the cool down ~80min, so the going down
 
 4. Collecting rain water and being aware on how to process it for consumption is another topic and a nice *Capex vs Opex* talk :)
 
-
 ### HomeLab Updates 1126
 
 Coming from [the last post](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/#homelab-updates-1026), ive done some clean up and [upgraded the security](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/#homelab-hardening)!
@@ -410,7 +418,6 @@ But honestly, i just dont care about learning how to use a tool that ,,I'' ve no
 Just give me mqtt [with emqx](https://fossengineer.com/selfhosting-emqx/) and ill get a custom dashboard done around all functionality I need.
 
 For travel, i got to know `https://hotelist.com/` which is some kind of...numbeo for hotel ratings?
-
 
 {{< cards cols="1" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/docs/selfhosting/#homelab-commands" title="HomeLab CLIs | Docs ↗" icon="book-open" >}}
@@ -524,7 +531,7 @@ EmDash publishes agent skills that teach coding assistants its APIs, a CLI that 
 
 Runs anywhere. 
 
-EmDash uses portable abstractions at every layer -- Kysely for SQL, S3 API for storage -- that work with SQLite, D1, Turso, PostgreSQL, R2, AWS S3, or local files. 
+EmDash uses portable abstractions at every layer `-- Kysely` for SQL, S3 API for storage -- that work with SQLite, D1, Turso, PostgreSQL, R2, AWS S3, or local files. 
 
 {{% /details %}}
 
@@ -533,14 +540,13 @@ It runs best on Cloudflare, but it's not locked to it.
 > multi-platform import (WordPress/Ghost/Hexo/Hugo/Jekyll/Halo)
 
 {{< callout type="warning" >}}
-[Emdash](https://fossengineer.com/selfhosting-emdash-astro-cms/) uses `SSR/server` output, monolith uses another SSR/api so that when you edit in CMS its saved to the DB then next refresh loads the new content from the db (inside monolith the db stores .md though) - None of them are SSG with a git based workflow were you edit .md - commit - ci/cd - astro built - static html deploy
+[Emdash](https://fossengineer.com/selfhosting-emdash-astro-cms/) uses `SSR/server` output, monolith uses another SSR/api so that when you edit in CMS its saved to the DB then next refresh loads the new content from the db (inside monolith the db stores `.md` though) - None of them are SSG with a git based workflow were you edit `.md` - commit - ci/cd - astro built - static html deploy
 {{< /callout >}}
 
 > You can also have a look to: `https://github.com/sveltia/sveltia-cms` or to foldergram
 
-
 {{< callout type="info" >}}
-When portability, static output, rollback and githistory matter just go for a gitbased cms
+When portability, static output, rollback and git history matter...just go for a gitbased cms
 {{< /callout >}}
 
 ### SONOFF TRVZB
@@ -555,10 +561,15 @@ A modulating thermostatic valve!
 Dismounting the one was simple, just setting it to warm=5, then turn CCW the M30
 {{< /callout >}}
 
+One of these can be a starting point for a full OSS setup like **this inspiring**: Open-Source Smart Thermostat
+
+<!-- https://www.youtube.com/watch?v=jybWkeViPYw -->
+
+{{< youtube "jybWkeViPYw" >}}
 
 ### Energy Data Points
 
-[Recap of Jules](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy-consumption-data-points), no bs, thanks to the Forta and Tappo smart plugs and the Shelly
+[Recap of Jules](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy-consumption-data-points), no bs, thanks to the Forta and Tappo smart plugs and the Shelly. [Oh](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment), and some [invoices](https://github.com/JAlcocerT/poc/blob/main/aerothermics/z-facturas/feb2025.md).
 
 Household and appliances
 
@@ -629,18 +640,308 @@ EV and fuel comparisons
 
 The clearest real-world measurements are probably the fridge (~0.5 kWh/day), homelab (~20 kWh/month), Bluetti (288 Wh), laptop (~150 Wh/day) and Cupra (211 kWh over 1,630 km).
 
+Its lovely to find ppl that also share their data: https://www.youtube.com/@r0b3r
+
+{{< youtube "dd8lXZEvdXM" >}}
+<!-- 
+https://www.youtube.com/watch?v=dd8lXZEvdXM -->
+
+> And also have very nice DIY electric bike videos
+
 #### W per m3 per K
 
-A really nice KPI to abstract the energetic efficiency of a home is this one:
+A really **nice KPI** to abstract the energetic efficiency of a home is this one:
 
 That replies to: how much power do you need to spend over a certain volume to keep a delta of temperature with the exterior
 
 Nice and simple, isnt it?
 
+{{< callout type="warning" >}}
+The EU A...D...G grades of your flat are not talking just about pure physics, but about climate zones and assumptions that you will use fosil fuels as source
+{{< /callout >}}
+
+This is why im measuring this myself :)
+
+With [some invoices with kwh](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) you can put together sth
+
+**Yes—that 300–400 kWh/month is the exact bridge between your metered heat ($H_{V,\text{eff}}$) and your physical envelope loss ($H_{V,\text{env}}$).**
+
+In steady-state building physics, your heating system only has to supply whatever heat escapes through the walls, windows, and ventilation *minus* the "free" heat already generated or entering inside:
+
+$$Q_{\text{metered}} = Q_{\text{envelope}} - Q_{\text{free gains}}$$
+
+Dividing both sides by $V \times \Delta T \times \Delta t$ gives the relationship between your two $H_V$ numbers:
+
+$$H_{V,\text{env}} = H_{V,\text{eff}} + \frac{Q_{\text{free gains}}}{V \times \Delta T \times \Delta t}$$
+
+1. Where the 300–400 kWh/Month Estimate Comes From
+
+In a **61 m²** occupied apartment during January or February (~700 hours/month), standard EN ISO 13790 / EN 12831 residential benchmarks break down free heat into three buckets:
+
+* **People (metabolic heat):** 1–2 occupants at home ~12–16 hours/day emit roughly **$80\text{–}100\text{ W}$** per person when awake/resting $\rightarrow$ **~60–110 kWh/month**.
+* **Electricity & cooking (appliances):** Your invoice shows **66 kWh** (Jan) and **91 kWh** (Feb) on your electricity meter (*Licznik en. elektr.*). Almost 100% of indoor electricity (fridge, lights, TV/laptop, kettle, stove) ends up as heat inside the flat, plus a small fraction from hot-water pipe/shower warmth $\rightarrow$ **~70–100 kWh/month**.
+* **Passive solar gain through windows:** Even in overcast Warsaw winter, diffuse daylight plus occasional sunny days through two exterior walls (typically 6–10 m² of glass) delivers roughly **$150\text{–}220\text{ kWh/month}$** (higher on south/west windows, lower on north/east).
+
+Adding those three together lands right around **280–430 kWh/month** (an average of **~420–570 W** of continuous free heating).
+
+2. How That Shifts Your $H_V$ in February 2025
+
+Taking your February numbers (**683.6 kWh** metered, **$V = 167.75\text{ m}^3$**, **$672\text{ h}$**, **$\Delta T \approx 21.6\text{ K}$**):
+
+* **Metered heat only ($683.6\text{ kWh}$):**
+
+$$H_{V,\text{eff}} = \frac{683{,}600}{167.75 \times 672 \times 21.6} = \mathbf{0.28\text{ W}/(\text{m}^3\cdot\text{K})}$$
+
+
+* **Envelope heat ($683.6\text{ kWh metered} + 350\text{ kWh free gains} = 1{,}033.6\text{ kWh}$):**
+
+$$H_{V,\text{env}} = \frac{1{,}033{,}600}{167.75 \times 672 \times 21.6} = \mathbf{0.42\text{ W}/(\text{m}^3\cdot\text{K})}$$
+
+*(Or if you also had higher solar/neighbor gains of ~450–500 kWh, $H_{V,\text{env}}$ sits around **$0.47\text{–}0.50\text{ W}/(\text{m}^3\cdot\text{K})$**).*
+
+3. Why Knowing Both Numbers Is Useful
+
+* **Use $H_{V,\text{eff}}$ (~0.28 W/(m³·K))** to predict **your actual utility bills** when you live in the flat normally.
+* **Use $H_{V,\text{env}}$ (~0.45–0.50 W/(m³·K))** to **size a heat pump or radiators**, because engineers size equipment for a cold, cloudy night when solar gain is zero and you want margin to warm the flat up if it was left unheated.
+
+#### Correction factors
+
+Yes—that graphic matches the exact math we just walked through, showing how **radiator heat output** is compared against **whole-home heat loss** at a specific operating point (*"Un día normal de invierno · 0 °C fuera"* = "A normal winter day · 0 °C outside").
+
+### Left Side: Radiator Heat Emission (`EMISIÓN RADIADORES`)
+
+* **Base formula:** $Q = n \cdot Q_{50} \cdot (\Delta T / 50)^{1.3}$ (where $n = 120$ radiator elements/ribs and $Q_{50} = 140\text{ W}$ per element at $\Delta T = 50\text{ K}$)
+
+
+* **Mean water temperature (`T MEDIA`):** $(40 + 35)/2 = 37.5^\circ\text{C}$ (assuming a $40^\circ\text{C}$ supply and $35^\circ\text{C}$ return)
+
+
+* **Radiator-to-room temperature difference ($\Delta T$):** $37.5^\circ\text{C} - 20^\circ\text{C} = 17.5\text{ K}$
+
+
+* **Correction factor (`FACTOR`):** $(17.5 / 50)^{1.3} \approx 0.255$
+
+
+* **Total radiator output (`POTENCIA`):** $120 \times 140\text{ W} \times 0.255 \approx 4.29\text{ kW}$
+
+
+
+### Right Side: House Heat Loss (`PÉRDIDAS DE LA CASA`)
+
+* **Base formula:** $Q = G \cdot V \cdot \Delta T$
+
+
+* **Volume (`VOLUMEN`):** $140\text{ m}^2 \times 2.5\text{ m} = 350\text{ m}^3$
+
+
+* **Heat loss coefficient (`G`):** $0.60\text{ W}/(\text{m}^3\cdot\text{K})$ (referenced from a 2003 building standard, NBE-CT-79)
+
+
+* **Indoor–outdoor difference ($\Delta T$):** $20^\circ\text{C} - 0^\circ\text{C} = 20\text{ K}$
+
+
+* **Required heating power (`POTENCIA`):** $0.60 \times 350 \times 20 = 4.20\text{ kW}$
+
+
+
+### Bottom Line (`4,29 kW ≥ 4,20 kW · Cuadra`)
+
+At $40^\circ\text{C}$ flow water and $0^\circ\text{C}$ outside, the radiators can deliver **4.29 kW**, which slightly exceeds the **4.20 kW** needed to hold $20^\circ\text{C}$ indoors (*"Cuadra"* = it matches/balances out).
+
+### How to Apply This to Your Own Setup
+
+* **Swap the two sides for your goal:** In the graphic, $G$ is assumed ($0.60$) to check if the radiators are big enough. For your flat, if you measure average radiator output $P_{\text{rad}}$ (in Watts) and average indoor/outdoor temperatures, you solve for $G$ instead:
+
+$$G = \frac{P_{\text{rad}}}{V \times (T_{\text{in}} - T_{\text{out}})}$$
+
+* **Watch out for two differences:**
+1. The graphic uses **mean water temperature** $(T_{\text{supply}} + T_{\text{return}})/2$, not surface temperature—surface metal is usually a bit cooler, and multi-panel/finned radiators aren't always counted by simple "elements" like cast-iron column radiators.
+2. A multi-unit apartment shares walls, floors, and ceilings with neighboring flats, so its effective $G$ (and actual heat demand) can differ noticeably from a detached house with four exposed walls and a roof.
+
+
+In that graphic, the **correction factor** (`FACTOR`) is the multiplier that scales a radiator's rated heat output at standard test conditions ($\Delta T = 50\text{ K}$) down—or up—to match its actual operating temperature difference:
+
+$$\text{Factor} = \left(\frac{\Delta T}{50}\right)^{1.3}$$
+
+where $\Delta T = T_{\text{mean radiator}} - T_{\text{room}}$.
+
+### How It Works in the Graphic
+
+In the example shown, the radiators are tested/rated at a **50 K** difference between radiator and room air, while on that day they run much cooler:
+
+* **Mean water temperature:** $(40^\circ\text{C} + 35^\circ\text{C}) / 2 = 37.5^\circ\text{C}$
+
+
+* **Room temperature:** $20^\circ\text{C}$
+
+
+* **Actual $\Delta T$:** $37.5 - 20 = 17.5\text{ K}$
+
+
+* **Factor:** $(17.5 / 50)^{1.3} \approx 0.255$
+
+
+
+Because `0.255` is less than `1`, the radiator only puts out **25.5%** of its rated $\Delta T_{50}$ capacity at those temperatures.
+
+### Quick Reference for Different $\Delta T$ Values
+
+Assuming room air is $20^\circ\text{C}$:
+
+| Radiator Mean Temp | $\Delta T$ ($T_{\text{rad}} - 20^\circ\text{C}$) | Factor $(\Delta T / 50)^{1.3}$ | Share of Rated $\Delta T_{50}$ Output |
+| --- | --- | --- | --- |
+| **$30^\circ\text{C}$** | $10\text{ K}$ | **0.123** | ~12.3% |
+| **$37.5^\circ\text{C}$** *(graphic)* | $17.5\text{ K}$ | **0.255** | ~25.5%
+
+ |
+| **$45^\circ\text{C}$** | $25\text{ K}$ | **0.406** | ~40.6% |
+| **$55^\circ\text{C}$** | $35\text{ K}$ | **0.629** | ~62.9% |
+| **$70^\circ\text{C}$** | $50\text{ K}$ | **1.000** | 100% (standard test reference) |
+
+### What to Keep in Mind
+
+* **Below $1.0$ when running cool:** Modern low-temperature heating (like $35\text{–}45^\circ\text{C}$ water) usually gives a factor around **$0.15\text{–}0.45$**, which is why big radiators or many elements are needed when water isn't piping hot.
+* **Above $1.0$ if running hotter:** If a radiator runs above $\Delta T = 50\text{ K}$ (for example, $75^\circ\text{C}$ mean in a $20^\circ\text{C}$ room $\rightarrow \Delta T = 55\text{ K}$), the factor is slightly greater than `1` ($\approx 1.13$).
+
+Not a "stupid" formula—more of a **practical engineering shortcut** built on top of real physics.
+
+### Why It Looks Like a Shortcut
+
+Instead of solving fluid dynamics (air velocities, boundary layers, turbulence) for **convection** and integrating view factors + fourth-power temperatures ($T^4$) for **radiation** separately for every radiator shape, heating engineers take a shortcut:
+
+1. **Test once at a standard benchmark ($\Delta T = 50\text{ K}$):** Labs (like EN 442 testing) measure the total real heat output—both convection and radiation combined—for a given radiator model at a standard temperature difference.
+2. **Wrap the real physics into a power law:** Across normal room and radiator temperatures, the combined curve of convection + radiation happens to follow $(\Delta T / 50)^n$ very closely, with $n$ usually around **$1.25$ to $1.35$** (commonly **$1.3$**).
+
+### When It Works Well vs. When It Falls Short
+
+* **Why it's actually useful:** For sizing radiators or estimating output without running a CFD simulation, $(\Delta T / 50)^{1.3}$ is surprisingly accurate—typically within a few percent—as long as you use the right rated output at $\Delta T = 50\text{ K}$ and the right mean temperature.
+* **Where it's rough:** It hides *how* the heat leaves the radiator (convection vs. radiation split), assumes normal airflow around the radiator (enclosing it in a tight cover or heavy curtains changes things), and uses a single exponent rather than modeling every physical detail from scratch.
+
+So it's less about ignoring physics and more about **bundling real tested behavior into a simple scaling factor** so you don't need lab equipment or simulation software to estimate output.
+
+Do you already have a thermometer or radiator specs you're planning to test this on?
+
+A radiator rejects heat via **natural convection** ($Q_{\text{conv}}$) and **thermal radiation** ($Q_{\text{rad}}$) to its surroundings:
+
+$$Q_{\text{tot}}(\Delta T) = Q_{\text{conv}}(\Delta T) + Q_{\text{rad}}(\Delta T)$$
+
+where $\Delta T = T_s - T_\infty$ (or $T_m - T_\infty$ in standard radiator rating notation, using Kelvin for temperature differences; let $T_s$ be effective surface/mean temperature in $\text{K}$ and $T_\infty$ be ambient air/room temperature in $\text{K}$).
+
+---
+
+### 1. Natural Convection Scaling ($Q_{\text{conv}}$)
+
+For a vertical surface or horizontal cylinder/finned array in natural convection, the average Nusselt number has the standard correlation form:
+
+$$\overline{\text{Nu}}_L = C \, \text{Ra}_L^m$$
+
+where the Rayleigh number is:
+
+$$\text{Ra}_L = \text{Gr}_L \, \text{Pr} = \frac{g \beta (T_s - T_\infty) L^3}{\nu^2} \, \text{Pr}$$
+
+* In the **laminar** regime ($\text{Ra}_L \lesssim 10^9$), $m = 1/4$, so $\overline{h}_c \propto (\Delta T)^{1/4}$.
+* In the **turbulent** regime ($\text{Ra}_L \gtrsim 10^9$), $m = 1/3$, so $\overline{h}_c \propto (\Delta T)^{1/3}$.
+
+Because $Q_{\text{conv}} = \overline{h}_c A_c \Delta T$, substituting $\overline{h}_c \propto (\Delta T)^m$ gives:
+
+$$Q_{\text{conv}}(\Delta T) = C_{\text{conv}} \, (\Delta T)^{1 + m}$$
+
+For a radiator operating across laminar/transitional/turbulent local zones (plates, fins, channels), $m$ sits around $0.25\text{–}0.33$, yielding:
+
+$$Q_{\text{conv}}(\Delta T) \propto (\Delta T)^{1.25 \text{ to } 1.33}$$
+
+---
+
+### 2. Thermal Radiation Scaling ($Q_{\text{rad}}$)
+
+Assuming a gray surface with emissivity $\varepsilon$ inside a large isothermal enclosure at $T_\infty$ (view factor $F_{s\to\infty} \approx 1$):
+
+$$Q_{\text{rad}} = \varepsilon \sigma A_r \left(T_s^4 - T_\infty^4\right)$$
+
+Factoring $T_s^4 - T_\infty^4 = (T_s^2 + T_\infty^2)(T_s + T_\infty)(T_s - T_\infty)$ and setting $T_s = T_\infty + \Delta T$:
+
+$$Q_{\text{rad}}(\Delta T) = \varepsilon \sigma A_r \, \Delta T \left[ (T_\infty + \Delta T)^3 + T_\infty (T_\infty + \Delta T)^2 + T_\infty^2 (T_\infty + \Delta T) + T_\infty^3 \right]$$
+
+For small-to-moderate $\Delta T / T_\infty$ (e.g., $T_\infty \approx 293\text{ K}$, $\Delta T \sim 10\text{–}60\text{ K}$), linearizing around $T_\infty$ gives the radiative heat transfer coefficient $h_r \approx 4\varepsilon\sigma T_\infty^3$, so:
+
+$$Q_{\text{rad}}(\Delta T) \approx 4\varepsilon \sigma A_r T_\infty^3 \, \Delta T \left(1 + \frac{3}{2}\frac{\Delta T}{T_\infty} + \dots\right)$$
+
+Notice that pure radiation is **nearly linear in $\Delta T$** (effective exponent $\approx 1.0\text{–}1.15$ over hydronic radiator ranges), whereas natural convection has a steeper slope ($\approx 1.25\text{–}1.33$).
+
+---
+
+### 3. Combining Both Terms into a Single Power Law
+
+The exact total heat transfer is a **sum of two non-linear terms**, not a pure monomial:
+
+$$Q_{\text{tot}}(\Delta T) = a \, (\Delta T)^{1 + m} + \varepsilon \sigma A_r \left(T_s^4 - T_\infty^4\right)$$
+
+In hydronic heating (e.g., EN 442), manufacturers publish output $Q_{50}$ at a reference difference $\Delta T_{50} = 50\text{ K}$. Dividing $Q_{\text{tot}}(\Delta T)$ by $Q_{\text{tot}}(50)$:
+
+$$\frac{Q_{\text{tot}}(\Delta T)}{Q_{50}} = \frac{a \, (\Delta T)^{1+m} + \varepsilon\sigma A_r (T_s^4 - T_\infty^4)}{a \, (50)^{1+m} + \varepsilon\sigma A_r (T_{s,50}^4 - T_\infty^4)}$$
+
+When you fit a single power law of the form:
+
+$$\frac{Q_{\text{tot}}(\Delta T)}{Q_{50}} \approx \left(\frac{\Delta T}{50}\right)^n$$
+
+across typical radiator operating regimes ($\Delta T \sim 15\text{–}60\text{ K}$), the super-linear convection term ($1 + m \approx 1.25\text{–}1.33$) and the weakly super-linear radiation term ($T_s^4 - T_\infty^4$) average out to an empirical exponent right around:
+
+$$n \approx 1.25 \text{ to } 1.35 \quad (\text{commonly } 1.3 \text{ or } 4/3)$$
+
+### Where the Approximation Breaks Down
+
+1. **High radiation fraction + low $\Delta T$:** A smooth, un-finned panel or radiant surface with high $\varepsilon$ and low convection has a lower effective exponent (closer to $1.1\text{–}1.2$) than a tightly finned convector.
+2. **Large $\Delta T / T_\infty$:** At high temperatures, the $T_s^4$ term curves upward faster than $\Delta T^{1.3}$ predicts.
+3. **EN 442 / catalogue definition:** Catalogue $Q_{50}$ is defined against **mean water-to-air temperature difference** $\Delta T_m = \frac{T_{\text{flow}} - T_{\text{return}}}{\ln\left(\frac{T_{\text{flow}} - T_{\text{room}}}{T_{\text{return}} - T_{\text{room}}}\right)}$ (often approximated by arithmetic mean $\frac{T_{\text{flow}} + T_{\text{return}}}{2} - T_{\text{room}}$), not external skin temperature—so plugging surface temperature into a water-based $Q_{50}$ curve introduces a systematic offset unless recalibrated.
+
+#### Qgains - net vs envelope
+
+1. The Core Control-Volume Distinction: Net ($H_{V,\text{eff}}$) vs. Envelope ($H_{V,\text{env}}$)
+
+Treat your apartment as a thermodynamic control volume:
+
+$$\dot{Q}_{\text{meter}}(t) = H_{V,\text{env}} \cdot V \cdot \Delta T(t) - \dot{Q}_{\text{internal}}(t) - \dot{Q}_{\text{solar}}(t) - \dot{Q}_{\text{neighbors}}(t)$$
+
+* **$H_{V,\text{eff}}$ (Net Metered) is an empirical OPEX metric.** It lumps building physics together with occupancy, solar orientation, and neighbor boundary conditions. Great for forecasting bills in an occupied flat; invalid for equipment sizing because the disturbance terms ($\dot{Q}_{\text{solar}}, \dot{Q}_{\text{internal}}$) drop toward zero on a cold, overcast night.
+* **$H_{V,\text{env}}$ (Envelope) is the physical system parameter (CAPEX/sizing metric).** It is the true conductance + infiltration slope ($UA + \dot{m}c_p$) normalized by volume. You size heat pumps, emitters, and hydronic flow rates against $H_{V,\text{env}}$ at design $\Delta T$, not $H_{V,\text{eff}}$.
+
+2. Why Single-Point Guesstimates Fail (and How Linear Regression Fixes It)
+
+Dividing a single month's kWh by $\Delta T$ forces a line through the origin $(0,0)$, which biases your slope downward because the intercept isn't zero—it's $-\dot{Q}_{\text{free}}$:
+
+$$\frac{Q}{\Delta t} = \underbrace{(H_{V,\text{env}} \cdot V)}_{\text{Slope}} \cdot \Delta T - \underbrace{\bar{Q}_{\text{free}}}_{\text{Intercept}}$$
+
+* **The metalearning:** If you plot daily or weekly average heating power ($\bar{P} = \Delta Q / \Delta t$) against $\Delta T$ across multiple days with varying outdoor temperatures, **the slope gives you true $H_{V,\text{env}} \cdot V$ directly**, and **the y-intercept (or x-intercept = balance-point temperature $T_{\text{bal}}$) isolates $\bar{Q}_{\text{free}}$** without guessing 300–400 kWh.
+* **Noise sources in your guesstimates:**
+1. **Thermal capacitance ($C\frac{dT}{dt}$):** Masonry/concrete walls introduce a 12–48 h phase lag. Windows under 24 h fail because you're measuring transient storage, not steady-state loss.
+2. **Boundary condition drift:** In Poland, district heating keeps adjacent flats near $21\,^\circ\text{C}$ ($\Delta T_{\text{neighbor}} \approx 0$). In Spain, intermittent heating turns interior partitions into heat sinks ($\Delta T_{\text{neighbor}} > 0$), inflating effective $H_V$ even for identical wall U-values.
+3. **Infiltration nonlinearity:** Wind speed drives pressure-induced air changes ($\dot{V}_{\text{inf}} \propto v_{\text{wind}}^{1.3\text{–}1.6}$), adding scatter around the $\Delta T$ regression line.
+
+3. Practical Engineering Takeaway
+
+* **Ignore EPC letter grades** for engineering decisions—they are primary-energy-weighted policy scores distorted by fuel multipliers ($w_i / f_p$). Look only at **EU** (PL) or **Demanda de calefacción** (ES) for a rough fabric baseline.
+* **Use $H_{V,\text{eff}}$ (~0.28 W/m³K)** to benchmark operating cost.
+* **Extract $H_{V,\text{env}}$ (~0.45–0.50 W/m³K)** via multi-day $\bar{P}$ vs. $\Delta T$ regression (filtering out sunny days or adding a pyranometer/cloud proxy) whenever you need to size a compressor, check minimum modulation limits (preventing short-cycling in mild weather), or design emitter $\Delta T$.
 
 ### HVAC CFD
 
-https://www.youtube.com/watch?v=2gq0v0pNupA
+<!-- https://www.youtube.com/watch?v=2gq0v0pNupA -->
+
+{{< youtube "2gq0v0pNupA" >}}
+
+
+### HVAC vs SAHP
+
+https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability
+![alt text](/blog_img/mechanics/heat_pump.gif)
+
+![alt text](/blog_img/data-experiments/gosolar-eu-ui.png)
+
+### DWHR
+
+Drain water heat recovery, aka a heat exchanger
+
+### Split vs Heat Pump
 
 ---
 

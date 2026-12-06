@@ -445,12 +445,22 @@ When beam theory is not enough, you can **jump towards FEM analysis** of your su
 
 <!-- https://youtube.com/shorts/s-dV6CwVYxc -->
 
-In this amazing video, you have inspirating for design decisions around making an UPRIGHT, for which you'll need FEM, not beam theory:
+In this amazing video, you have inspirating for design decisions around making an UPRIGHT:
+
+<!-- https://www.youtube.com/watch?v=dtH9C0yxo2I -->
+
+{{< youtube "dtH9C0yxo2I" >}}
+
+
+{{< callout type="warning" >}}
+For such complex geometry, you'll need FEM (CPU and RAM), not beam theory and its assumptions!
+{{< /callout >}}
 
 {{< youtube "-G53PEPOBKo" >}}
 
 <!-- 
-https://www.youtube.com/watch?v=-G53PEPOBKo -->
+https://www.youtube.com/watch?v=-G53PEPOBKo
+ -->
 
 Thanks to that video I discovered that some people post their **car design as OSS**: https://grabcad.com/library/andre-cars-inverter-sportscar-1
 
@@ -523,7 +533,6 @@ https://www.youtube.com/watch?v=feu6-6unarM
 
 https://www.youtube.com/watch?v=9l5kblTXpKY
 https://www.youtube.com/watch?v=IQe59w0VPp0
-https://www.youtube.com/watch?v=dtH9C0yxo2I
 
 {{< youtube "_h6CYD1dssU" >}}
 
@@ -591,9 +600,7 @@ Design should have the reproducibility practices of software and science, not th
 
 Or, more practically...
 
-> Git-native mechanism engineering: executable models, reproducible experiments, automated verification, and CAD/FEM interoperability.
-
-
+> **Git-native mechanism engineering**: executable models, reproducible experiments, automated verification, and CAD/FEM interoperability.
 
 ---
 
