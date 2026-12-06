@@ -14,7 +14,7 @@ The moment 2D mechanics is not enough.
 **Intro**
 
 * WHY Im writting this post: *Bc I want to fully understand all 3d effects and [CFD](#cfd) that will affect me during my ULM/PPL prep and as a way to test my mbsd oss fwk*
-* What [Ive learnt](#conclusions) with it: *Ive ended up simulating [how an RC plane works from its STLs](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/plane), with Aerosandbox, Paraview, PyDMD and Xarray*
+* What [Ive learnt](#conclusions) with it: *Ive ended up simulating [how an RC plane works from its STLs](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/plane), with Aerosandbox, Paraview,...*
 
 The dimension reduction worked great for cars.
 
@@ -313,9 +313,6 @@ After releasing the next bit *towards the v1.0*:
 
 ## Conclusions
 
-
-
-
 Who could have guessed: *for bicycles and for airplanes we have to level up the modelling to 3D*
 
 {{< cards >}}
@@ -419,6 +416,8 @@ Be smart, use a fidelity ladder, rather than the most expensive model from the b
 → transient CFD
 → resolved geometry and turbulence
 → coupled multiphysics or FSI
+
+For visualizations, i got to know ParaView: https://www.paraview.org/
 
 ---
 

@@ -205,7 +205,7 @@ make run-four-bar #make run-all
 
 Just at 60rpm or 1 rev per second, the slider goes as fast as ~23km/h for some instants of time. 
 
-This one uses Lagrange, particularly: Constrained Lagrangian Mechanics
+This one uses Lagrange, particularly: **Constrained Lagrangian Mechanics**
 
 The Equation We Solve: M(q) @ a + ∇V(q) = Q_ext + C_q^T @ λ
 

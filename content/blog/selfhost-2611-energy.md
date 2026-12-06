@@ -206,7 +206,7 @@ What changes at night:
 - No heartbeat and no fast blink while the pump runs.
 - The connect blinks are skipped entirely, so the board also doesn't sit through their delays.
 
-Exception: right after a power-on, before the board has the time from the internet, the LED blinks normally.
+Exception: *right after a power-on, before the board has the time from the internet, the LED blinks normally*.
 
 That way you can still see Wi-Fi problems when you plug it in or flash it.
 

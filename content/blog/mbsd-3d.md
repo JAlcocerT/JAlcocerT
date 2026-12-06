@@ -230,7 +230,6 @@ There is a "why" behind the mathematical complexity, specifically the move from 
 For my **reference**, its all distilled [here](https://github.com/JAlcocerT/mbsd/tree/master/z-destilled-ebook)
 {{< /callout >}}
 
-
 For any MBSD engineer around:
 
 1. The Lagrange Multipliers as "Physical Wires"

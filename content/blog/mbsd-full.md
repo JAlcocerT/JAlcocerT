@@ -84,13 +84,11 @@ Repo = 2D MBSD simulator (Python) + e-book chaining engine NVH source→driver a
 Simulator core (2D-Dynamics/)
 
 - Saddle-point system: M·a + Cqᵀ·λ = Q, Cq·a = γ. Bodies, joints, constraints, contact, cam, terrain.   - Outputs motions + Lagrange reactions.
-                                                                                                     
-E-book (z-destilled-ebook/) = 12 engine-NVH chapters + 4 suspension + 4 reference. Pipeline: cylinder
-→ block → mounts → chassis → cabin → driver.
+                                                                                      
+E-book (z-destilled-ebook/) = 12 engine-NVH chapters + 4 suspension + 4 reference. Pipeline: cylinder→ block → mounts → chassis → cabin → driver.
 
 Examples under 2D-Dynamics/examples/:
-- multi-cylinder-nograv/ — i4, boxer4, flat4, V, combustion, balance shafts, mounts, active damping,  
-chassis modal
+- multi-cylinder-nograv/ — i4, boxer4, flat4, V, combustion, balance shafts, mounts, active damping, chassis modal
 - suspension-terrain/ — quarter_car, road_profile_psd, design_space_sweep, active_suspension
 - Adjacent: cam-follower, four-bar, pendulums, scotch-yoke, terrain-wheel
 

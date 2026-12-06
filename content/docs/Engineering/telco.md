@@ -17,8 +17,6 @@ Or because you ever wanted to access your router at `192.168.` and that ended up
 Wifi is also used for *some* dron control!
 {{< /callout >}}
 
-### The Friis Law
-
 ## TCP vs UDP
 
 Think of **TCP** and **UDP** as the two primary "shipping methods" for data on the internet. 
@@ -33,7 +31,9 @@ MQTT is an IP-based protocol *it requires Wi-Fi, Ethernet, and a TCP/IP network 
 
 ### TCP (Transmission Control Protocol)
 
-**The "Certified Mail" approach.** TCP is obsessed with accuracy and reliability. Before it sends any data, it performs a "three-way handshake" to make sure the receiver is ready. 
+**The "Certified Mail" approach.** TCP is obsessed with accuracy and reliability. 
+
+Before it sends any data, it performs a "three-way handshake" to make sure the receiver is ready. 
 
 * **How it works:** It numbers every packet. If a packet goes missing or arrives out of order, TCP stops everything and asks the sender to re-transmit it. It only hands the data to the application once it is 100% perfect.
 * **Best for:** Web browsing (HTTP), Email, and File Transfers. You wouldn’t want a "mostly complete" bank statement.
@@ -251,4 +251,4 @@ You can always measures these with your homelab
 
 ### Snell Law
 
-### Friis
+### The Friis Law

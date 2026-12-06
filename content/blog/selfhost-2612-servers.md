@@ -652,6 +652,10 @@ It just keeps working with the power of CSR under the hood.
 
 7. Last but not least, its crazy that we can have a real time **bike simulator** that can run in your browser, with the full physics and with nice graphs **thanks to [ThreeJS](https://threejs.org/)**
 
+* https://app.multibodysystemsdynamics.com/drive?ramp=2.0&rack=30&bias=60&frame=baseline
+* bike
+* go-solar with aerothermia, [ICE simulations](https://github.com/JAlcocerT/mbsd/blob/master/z-fluid-mechanics/dinamica-gases-py.md) with vibrations and combustion embeded...
+
 #### Server HomeLab Selfhosting
 
 I have been still using my homelab
@@ -670,4 +674,4 @@ I kept enjoying termix and since recently, also tmux, *ghostty and [herdr](https
 sudo apt update && sudo apt install tmux -y
 ```
 
-Trying for the first time the mac ecosystem was also interesting with an M2 CPU.
+Trying for the first time the mac ecosystem was also interesting with a M2 CPU.

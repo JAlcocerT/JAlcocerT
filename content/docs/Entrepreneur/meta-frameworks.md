@@ -51,8 +51,3 @@ Although each framework serves a different purpose, they all answer the same fiv
 
 
 {{< /details >}}
-
-
-## Logic
-
-Unit Economics

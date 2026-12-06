@@ -5,9 +5,11 @@ tags: ["mbsd", "lagrangian-mechanics", "forces"]
 description: "Constraint reactions become computable outputs when MBSD equations include Lagrange multipliers."
 ---
 
-Lagrange multipliers make hidden joint forces visible.
+[Lagrange multipliers](https://multibodysystemsdynamics.com/glossary/lagrange-multiplier/) make hidden joint forces visible.
 
-In a constrained multibody system, the equations solve motion and constraint reactions together. The multipliers are not bookkeeping artifacts; they are the forces and torques required to enforce the joints.
+In a constrained multibody system, the equations solve motion and constraint reactions together. 
+
+The multipliers are not bookkeeping artifacts; they are the forces and torques required to enforce the joints.
 
 That matters because a simulation should not only answer "where does it move?" It should also answer "what loads does the mechanism create?"
 

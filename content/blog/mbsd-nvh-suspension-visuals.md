@@ -9,18 +9,18 @@ url: 'visualizing-suspension-nvh'
 
 **Tl;DR**
 
-Geometry, time & Newtonian / Lagrangian mechanics.
+Geometry, time & Newtonian / [Lagrangian](https://multibodysystemsdynamics.com/glossary/lagrange-multiplier/) mechanics.
 
 **Intro**
 
-* WHY Im writting this post: *bc its so obvious to me that we are going to doing [git native mechanical engineering](#pyvista) pretty soon*
-* What [Ive learnt](#conclusions) with it: *Ive ended up getting to know about [PyVista](#pyvista) and a nice though around [resonance](#about-resonance)*
+* WHY Im writting this post: *bc its so obvious to me that we are going to do [git native mechanical engineering](#pyvista) pretty soon*
+* What [Ive learnt](#conclusions) with it: *Ive ended up getting to know about [PyVista](#pyvista), a recap of [fatigue](#fatigue-and-s-n),  and a nice though around [resonance](#about-resonance)*
 
 Some months ago, `cc 4.6` was not there for [engine balance](https://github.com/JAlcocerT/engine-balance)
 
 But...things have changed.
 
-Still, I see that we are non un-stucked from Traditional engineering tools often make a project look like a document: a large proprietary file contains geometry, parameters, solver state, and the latest result.
+Still, I see that we are non un-stucked from Traditional engineering tools often make a project look like a document: *a large proprietary file contains geometry, parameters, solver state, and the latest result*.
 
 {{< callout type="warning" >}}
 That can be useful for interaction, but it makes the reasoning behind a design difficult to review, reproduce, diff, test, or reuse.
@@ -92,9 +92,21 @@ Earlier this year I experimented (in 2D) around this:
 
 ![alt text](/blog_img/mec/quarter_car_damper_tradeoff.png) 
 
+Yep, this is all around 1/4th of a full car
+
 ![alt text](/blog_img/mec/quarter_car_frfs.png)
 
+Whats stopping us to do something bigger?
+
+Actually nothing :)
+
 > Now you have this simulator withing the PWA:
+
+
+```sh
+#cd multi-body/app
+npm run release && make deploy
+```
 
 ### Half car
 
@@ -102,15 +114,19 @@ The obvious next step
 
 ## Suspension design space
 
-Because this is all abou topology.
+Because this is all **about topology**.
 
-https://www.youtube.com/watch?v=azcqyTw-3Rg
+{{< youtube "azcqyTw-3Rg" >}}
+<!-- https://www.youtube.com/watch?v=azcqyTw-3Rg -->
 
-https://www.youtube.com/watch?v=X4PEVU7psMo
+{{< youtube "X4PEVU7psMo" >}}
+<!-- https://www.youtube.com/watch?v=X4PEVU7psMo -->
 
-https://www.youtube.com/watch?v=aNxSigpIhxA
+{{< youtube "aNxSigpIhxA" >}}
+<!-- https://www.youtube.com/watch?v=aNxSigpIhxA -->
 
-https://www.youtube.com/watch?v=gaelXhngh5A
+{{< youtube "gaelXhngh5A" >}}
+<!-- https://www.youtube.com/watch?v=gaelXhngh5A -->
 
 ![alt text](/blog_img/mec/design_space_contours.png)
 
@@ -246,7 +262,6 @@ See the active pareto comparison:
 
 ### NVH
 
-
 Suspension NVH is an energy-transfer problem.
 
 Road inputs enter through tires, pass through springs and dampers, excite chassis modes, and reach the passenger as motion, sound, or harshness. 
@@ -256,7 +271,7 @@ The question is not only how parts move, but how vibration travels.
 
 ## Conclusions
 
-Some are having difficulties to find use cases when building is easier than ever.
+Apparently, some are having difficulties to find use cases when building is easier than ever.
 
 {{< cards >}}
   {{< card link="https://consulting.jalcocertech.com" title="Consulting Services" image="/blog_img/entrepre/consulting.png" subtitle="Consulting - Tier of Service" >}}
@@ -268,9 +283,13 @@ You can use these for:
 * https://github.com/philenius/formula-student-germany-score-calculator
 * https://dewesoft.com/blog/formula-student-vehicle-dynamics-model-validation
 
-Or to just...superseeding in 1h [like so](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator) what was a thesis around bike dynamics ~10y back
+Or to just...superseeding in 1h [like so](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator) what was a thesis around bike dynamics and the contact with the ground ~10y back
 
 > Yes, superseeding, not just migrating from [matlab](https://github.com/JAlcocerT/Bike_dynamic_simulator) to [python](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator), that was possible [earlier this year](https://jalcocert.github.io/JAlcocerT/cycling-and-the-4-bars-mechanism/#bike-dynamics-thesis) already!
+
+> > Now I got [a better tire model](https://multibodysystemsdynamics.com/case-studies/simulation-stiffness-tyre-delay/) that attemps to [predict Shimmy](https://multibodysystemsdynamics.com/case-studies/tyre-delay-shimmy/)
+
+https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/bike
 
 I couldnt avoid to email again to [Gabe Morris](https://github.com/gabemorris12/mechanism) :)
 
@@ -296,11 +315,20 @@ There are **other oss mbsd fwks** with interesting potential to have a look:
 - [MBDyn](https://www.mbdyn.org/Team.html)
 - preCICE
 
-https://www.youtube.com/watch?v=NxZ1tf8J1oY
+<!-- https://www.youtube.com/watch?v=NxZ1tf8J1oY -->
 
+{{< youtube "NxZ1tf8J1oY" >}}
+
+<!-- 
 https://www.youtube.com/watch?v=4_Z05iMmDNU
+ -->
 
-https://www.youtube.com/watch?v=eFGkopoCTYY
+{{< youtube "4_Z05iMmDNU" >}}
+
+<!-- https://www.youtube.com/watch?v=eFGkopoCTYY -->
+
+{{< youtube "eFGkopoCTYY" >}}
+
 
 ### The model x CARs
 
@@ -318,11 +346,16 @@ Whats good of a general model is that it can derive all kind of domain KPIs: *ca
 4. [kingping](https://www.youtube.com/shorts/26YqKi1mfxo)
 5. [steering rate](https://www.youtube.com/watch?v=dZtjCkTWWn8)
 
-https://www.youtube.com/watch?v=VbReLNi2JP4&t=95s
+<!-- https://www.youtube.com/watch?v=VbReLNi2JP4 -->
+
+{{< youtube "VbReLNi2JP4" >}}
 
 ### Push vs Pull
 
-https://www.youtube.com/watch?v=aIxheHwVNUM
+<!-- https://www.youtube.com/watch?v=aIxheHwVNUM -->
+
+{{< youtube "aIxheHwVNUM" >}}
+
 
 This guy even made [its own piston](https://www.youtube.com/watch?v=QePFM4mAcIs)
 
@@ -381,27 +414,32 @@ Lets ignore power, how does weight distriution helps the lap time?
 
 ### Modelling the transient wheel behaviour
 
-SHimmy
+Shimmy?
 
-https://www.youtube.com/watch?v=gxQNnTxKYZM
+Yes, one of those effects that appear when you stop considering whats not rigid as...sth deformable that lags
 
-https://www.youtube.com/watch?v=GdubvhGUhzs
+{{< youtube "gxQNnTxKYZM" >}}
+<!-- https://www.youtube.com/watch?v=gxQNnTxKYZM -->
 
-https://www.youtube.com/watch?v=hTUCwvvlATE
+{{< youtube "GdubvhGUhzs" >}}
+<!-- https://www.youtube.com/watch?v=GdubvhGUhzs -->
+
+{{< youtube "hTUCwvvlATE" >}}
+<!-- https://www.youtube.com/watch?v=hTUCwvvlATE -->
 
 
 ### Beam Theory x mbsd
 
 Got inspired with [this video](https://www.youtube.com/watch?v=cUwp7mj6dYo) to apply beam theory to the whishone bars: *all around bringing [better physics guardrails](https://jalcocert.github.io/JAlcocerT/notes/physics-guardrails-make-ai-design-useful/) specially where [the rigid body assumption](https://jalcocert.github.io/JAlcocerT/notes/fem-begins-where-rigid-body-assumption-breaks/) breaks*
 
-https://www.youtube.com/watch?v=cUwp7mj6dYo
+<!-- https://www.youtube.com/watch?v=cUwp7mj6dYo -->
+{{< youtube "cUwp7mj6dYohTUCwvvlATE" >}}
 
 > An awsome channel btw `https://www.youtube.com/@KevinHayward7/videos`
 
 ![alt text](/blog_img/data-experiments/fem-experiment.png)
 
-
-When beam theory is not enough, you can jump towards FEM analysis of your suspension components, even the full car exo-structure:
+When beam theory is not enough, you can **jump towards FEM analysis** of your suspension components, even the full car exo-structure:
 
 {{< youtube "s-dV6CwVYxc" >}}
 
@@ -508,11 +546,15 @@ https://www.youtube.com/watch?v=uJSgTbthTtE
 
 {{< youtube "uJSgTbthTtE" >}}
 
+### Fatigue and S-N
+
+
+
 ### About Resonance
 
-A 1D system can resonate when excited in one particular way
+A 1D system can resonate *when excited* in one particular way
 
-A 'real' one, discretized to N dimensions, in N ways.
+A 'real' one, aka discretized to N dimensions, in N ways.
 
 and we are...N dimensional, arent we?
 

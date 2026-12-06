@@ -1,6 +1,6 @@
 ---
 title: "What a Year...2026"
-date: 2026-12-04
+date: 2026-12-11
 draft: false
 tags: ["Year-Review","FY26","Looking back","Learnings"]
 description: 'Flee, my friend, into your solitude! I see you stung by poisonous flies'
@@ -735,6 +735,31 @@ From that point I started making quick videos: from [intro to tech talks](https:
 
 20. I ended up learning quite a lot about electronics, sent to manufacture my first pcb and wrap it all around the automatic watering setup, with a dashboard ofc
 
+Ive also put a new `/note` section with zettlekasten notes based on my posts
+
+{{% details title="Ideas begin as product questions, business goals, engineering problems, or personal observations 🚀" closed="true" %}}
+
+They become representations such as requirements, notes, models, telemetry, and documentation. They are then tested through software, agents, infrastructure, manufacturing, or physical experiments. 
+
+The result feeds back into the next decision.
+
+The recurring areas are:
+
+- Product, business, services, sales, and distribution
+- Agents, AI-assisted work, and operating systems
+- Knowledge management, documentation, and accountability
+- Self-hosting, infrastructure, security, and data systems
+- IoT, telemetry, AIoT, and control loops
+- Engineering, physics, MBSD, mechanisms, and NVH
+- CAD, 3D printing, manufacturing, and mechatronics
+- Travel, maps, and field automation
+
+The categories are connected rather than exclusive. 
+
+{{% /details %}}
+
+The useful question is usually: **what intent is being represented, how can it be tested, and what did the result teach?**
+
 #### Tech Talks
 
 First things first.
@@ -751,7 +776,7 @@ You cant have an AI business without a data first business.
 
 5. [Tomatoes IoT](https://jalcocert.github.io/JAlcocerT/home-lab-tools-for-iot/#the-tech-talk) end to end setup: *with arduino-cli, electronics simulations, components and their connections, mqtt and zigbee...*
 
-99. Duckdb x motherduck...
+99. ~~Duckdb x motherduck...~~
 
 ### Outro
 
@@ -767,16 +792,22 @@ La Hula Kula
 
 I was not expecting to:
 
-1. Learn about plants
+1. Learn about plants :)
 
 2. Make a decent come back to real *world* engineering: the mbsd framework with NVH analysis, the electronics simulations for EMR kickback that helped me relate with fpv/drone builds, watering plant systems, the power layer electronic design, the first 3d prints and the cool hydrofoils
 
 3. That going into the FPV world with the A1/A3 license made me [prepare the ULM/PPL](https://ulm-ppl-test.pages.dev/) for bigger flying things [here](https://github.com/JAlcocerT/poc/tree/main/ulm-ppl)
 
 4. To see the gap between whats possible vs whats expected grow instead of shrinking
-5. for the n-th time realize that we are not doing good questions at all neither improve our questioning process
+
+5. for the n-th time realize that we are not doing good questions at all *neither improve our questioning process*
+
 6. still find people at 30+ y.o with the startup mode of 0 earnings now, no reasonable process to get better, but trust me bro that ill reach 150k MRO soon *(and finding ppl who buy those stories)*
+
 7. Create my [first pcb](https://github.com/JAlcocerT/poc/tree/main/iot-esp-water/esp32-cpp-mqtt-pump/power-stage-104), with 3d prints around it to encapsulate it
+
+8. JSON is so powerful: can define stuff from electronics connections, to the structure of an exo-car.
+
 
 #### Quotes
 
