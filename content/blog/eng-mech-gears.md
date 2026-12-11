@@ -1,14 +1,14 @@
 ---
 title: "Gears are a thing"
-date: 2026-12-08
+date: 2026-12-18
 draft: false
-tags: ["W Engine","3d print","cam profiles","FEM x mbsd","Calculix"]
-description: 'Gears are a rabbit-hole'
+tags: ["W Engine","3d print","cam profiles","FEM x mbsd","Calculix","Contact Mechanics"]
+description: 'Gears are a rabbit-hole and modelling contact quite complex'
 url: 'understanding-gears'
 math: true
 ---
 
-
+**Tl;DR**
 
 **Intro**
 

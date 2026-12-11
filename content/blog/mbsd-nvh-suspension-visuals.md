@@ -282,6 +282,7 @@ You can use these for:
 
 * https://github.com/philenius/formula-student-germany-score-calculator
 * https://dewesoft.com/blog/formula-student-vehicle-dynamics-model-validation
+* https://github.com/TUMFTM/racetrack-database - Get popular circuit in case that you want to make such mass point lap time optimizations...or applying it with the mbsd core :)
 
 Or to just...superseeding in 1h [like so](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator) what was a thesis around bike dynamics and the contact with the ground ~10y back
 
@@ -403,7 +404,7 @@ Beyond [fpv kpis](https://github.com/JAlcocerT/poc/tree/main/fpv-kpis/hyperframe
 Some people are building with:
 
 1. Sticks
-2. Threebbb
+2. ThreeBBB
 3. Raymarching signed distance fields (SDFs) in WebGL2
 
 ### How Different Types of Engine affect drivability
@@ -445,7 +446,7 @@ When beam theory is not enough, you can **jump towards FEM analysis** of your su
 
 <!-- https://youtube.com/shorts/s-dV6CwVYxc -->
 
-In this amazing video, you have inspirating for design decisions around making an UPRIGHT:
+In this amazing video, you have inspirating for design decisions around making an UPRIGHT/knuckle:
 
 <!-- https://www.youtube.com/watch?v=dtH9C0yxo2I -->
 
@@ -601,6 +602,19 @@ Design should have the reproducibility practices of software and science, not th
 Or, more practically...
 
 > **Git-native mechanism engineering**: executable models, reproducible experiments, automated verification, and CAD/FEM interoperability.
+
+
+{{< callout type="info" >}}
+You can do cool .blend files bringing the FEM simulation results
+{{< /callout >}}
+
+### ThreeJS x Rapier
+
+There is nothing stopping you from using godot, unreal engine or unity
+
+rapier would be for collisions
+
+But im keeping threejs as the base of the pwa: `https://app.multibodysystemsdynamics.com/drive?ramp=2.0&rack=30&bias=60&frame=baseline&road=flat&mode=free&circuit=loop`
 
 ---
 

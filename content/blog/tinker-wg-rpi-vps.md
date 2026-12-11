@@ -233,7 +233,9 @@ ping 8.8.8.8
 ping -4 google.com
 ```
 
-> Oh, we are in **somewhere else now!** And the speed test is the +- the same
+> Oh, we are in **somewhere else now!** 
+
+And the speed test is the +- the same
 
 ```json
 {

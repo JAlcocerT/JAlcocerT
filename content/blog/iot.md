@@ -833,6 +833,20 @@ ESP32 Tutorial 49 -[ Control DC Motor Over The internet](https://www.youtube.com
 
  2. ResinChem Tech - https://www.youtube.com/watch?v=xFfxWB_TQwE
 
+## IoT vs EMbeded
+
+---
+
+## Related Posts
+
+Foundational engineering and hardware resources:
+
+- [(IoT) Sensors x PCB x Gerber](https://jalcocert.github.io/JAlcocerT/iot-sensors-101/)
+- [Embedded x The ESP32 comeback](https://jalcocert.github.io/JAlcocerT/esp32-x-solar-x-plants/)
+- [Mechanical Engineering - I still love you](https://jalcocert.github.io/JAlcocerT/mechanical-engineering-cool-stuff/)
+- [Whats the right Messaging Protocol for me?](https://jalcocert.github.io/JAlcocerT/messaging-protocols/)
+
+
 ---
 
 ## Related Posts

@@ -1,6 +1,6 @@
 ---
 title: "Automated content needs curation to avoid noise"
-date: 2026-12-12
+date: 2026-11-18
 tags: ["content", "social-media", "automation"]
 description: "Automated content is valuable only when curation preserves quality, point of view, and audience fit."
 ---

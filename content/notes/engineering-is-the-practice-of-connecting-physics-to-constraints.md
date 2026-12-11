@@ -1,6 +1,6 @@
 ---
 title: "Engineering is the practice of connecting physics to constraints"
-date: 2026-12-31
+date: 2027-01-20
 tags: ["engineering", "physics", "systems"]
 description: "Engineering turns scientific principles into workable designs under cost, material, time, and safety constraints."
 ---

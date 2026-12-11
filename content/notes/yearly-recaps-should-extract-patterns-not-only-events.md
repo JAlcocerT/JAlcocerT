@@ -1,6 +1,6 @@
 ---
 title: "Yearly recaps should extract patterns, not only events"
-date: 2026-12-27
+date: 2026-12-31
 tags: ["reflection", "knowledge-work", "recap"]
 description: "A useful yearly recap turns many events into patterns, decisions, and future constraints."
 ---

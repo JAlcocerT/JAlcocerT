@@ -2,7 +2,7 @@
 title: "Energy around a SelfHosted environment"
 date: 2026-11-12
 draft: false
-tags: ["PV vs SAHP vs HVAC","Shelly x INA226","Tech Talk","SCADA","SONOFF TRVZB"]
+tags: ["PV vs SAHP vs HVAC","Shelly x INA226","SCADA","SONOFF TRV"]
 description: 'Its happening'
 url: 'selfhosting-energy-monitoring'
 math: true
@@ -10,26 +10,16 @@ math: true
 
 **TL;DR**
 
-Ive connected a Shelly and a TRVZB to home and my iot dashboard.
-
----
+Ive connected a Shelly and a TRV (ZB & [ZBT](https://www.zigbee2mqtt.io/devices/TRV-ZBT.html) gen2) to home and my iot dashboard.
 
 **Intro**
 
 * Why Im writting this post: *Bc you can do cool stuff with batteries, a tappo and some sensor bring data, you might want to bring sense to a bluetti or custom 18650 packs with BMS...*
 * What Ive learnt with it: *Ive consolidated my [energy data points](#energy-data-points), got inspired with a [HVAC CFD simulation](#hvac-cfd) and documented my [energetic KPI](#w-per-m3-per-k)*
 
-
-https://www.youtube.com/@QuantumMakers
-
-
-{{< youtube "UjD94SGqIdM" >}}
-
 <!-- 
 https://www.youtube.com/shorts/UjD94SGqIdM 
 -->
-
-
 
 ## Home Energy
 
@@ -160,10 +150,10 @@ Chemical bonds pack an immense amount of energy into tiny masses.
 Even after wasting 75% to 80% of its energy as heat and exhaust, a single bottle of gasoline still easily matches 52 metric tons of elevated water.
 
 {{< callout type="info" >}}
-I got to know an interesting option to to overdimension the setup and make ROI absurd
+I got to know an interesting option to not over-dimension the setup and make ROI absurd
 {{< /callout >}}
 
-{{% details title="How about 3kwh and 2kwh for 2k? 🚀" closed="true" %}}
+{{% details title="How about 3kwh and 2kw for 2k$? 🚀" closed="true" %}}
 
 Lately I got to know that there are [plug n play batteries](https://www.youtube.com/watch?v=H-wlO5_l9K4) of ~ for ~
 
@@ -243,7 +233,7 @@ If you just got potential, its time for you to **make power**:
 
 Some ppl have already wondered [if solar was worth it](https://blog.ktz.me/was-solar-worth-it/): tl;dr it was a ~6% ROI with a massive installation for 2000kwh/month, compared with a 4kwh battery + 2kw solar *+ thermal battery for water + aerothermia*
 
-> I say massive, bc [the cupra EV](#energy-data-points) I rented sometime back, was doing 1630km with 211kwh of energy - 12.9kwh per 100km - or ~24 days of a 500wh/day fridge :)
+> I say massive, bc [the cupra EV](#energy-data-points) I rented sometime back, was doing 1630km with 211kwh of energy - 12.9kwh per 100km (8-9kw for avg avg speed of 60/70km/h, a diesel of 5l/100km would be ~49kw at 100km/h) - or ~24 days of a 500wh/day fridge :)
 
 > > As im doing less than ~150kwh/month and <[700kwh heating/worst month](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment), I can really imagine how big the aerothermia for the heating/cooling would have to be, nor the places I could go for 1750kwh=13600km A MONTH 🤯
 
@@ -345,10 +335,6 @@ Ive upgraded recently the carto as it required an API:
 
 Anyways, im consolidating now all learnings around solar of the year: *including iot, batteries and what not*
 
-### Tech Talk
-
-Using [these brand assets](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
-
 ### Blackout Prep work
 
 Or interesting stuff you can tinker with for the price of the latest iphone
@@ -359,7 +345,7 @@ Not just the totals and avg per day
 
 But the actual consumption pattern (TIME matters!)
 
-> For this, Ive used the Shelly Pro EM-50A
+> For this, Ive used the **Shelly Pro EM-50A**
 
 2. Think about plan B's: batteries are a thing and having the CM and homelab with [the bluetti as USP](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) is a nice first step to avoid micro-cuts and keep with your WFH setup without interruptions
 

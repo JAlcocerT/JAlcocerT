@@ -343,13 +343,13 @@ DuckDB and MotherDuck
 
 DuckDB as been very interesting.
 
-Ive eben managed to plug it to langchain with a dummy db for a [tech talk here](https://jalcocert.github.io/JAlcocerT/learnt-while-building-web-apps/#conclusions).
+Ive managed to plug it to langchain with a dummy db for a [tech talk here](https://jalcocert.github.io/JAlcocerT/learnt-while-building-web-apps/#conclusions).
 
 And gen bi tools like Rill rely on it.
 
 https://ducklake.select/manifesto/
 
-which relates to rill gen bi andduckdb
+which relates to rill gen bi and duckdb
 
 https://www.youtube.com/watch?v=dJMqeKEtW6w
 
@@ -358,8 +358,6 @@ https://www.youtube.com/watch?v=dJMqeKEtW6w
 https://www.youtube.com/watch?v=hrTjvvwhHEQ
 
 https://www.youtube.com/watch?v=-PYLFx3FRfQ
-
-
 
 https://motherduck.com/docs/getting-started/
 
@@ -371,7 +369,6 @@ I focused on [articulating better](https://github.com/JAlcocerT/selfhosted-landi
 
 Its all about nurturing the [psyc aspect](https://jalcocert.github.io/JAlcocerT/how-is-for-agents-what-and-why-for-you/#psyco).
 
-
 ---
 
 ## Conclusions
@@ -381,6 +378,10 @@ I said bye recently to the *vasagle desk* that has seen me grown in the D&A spac
 Also said bye to any[stupid meetings](https://jalcocert.github.io/JAlcocerT/effective-meetings-data-analytics/#as-a-meeting-owner) thanks to [my daily framework](https://github.com/JAlcocerT/my-logseq-notes/tree/main/daily-frameworks) coming my way thanks [to agents](https://github.com/JAlcocerT/my-logseq-notes/tree/main/daily-frameworks) that you can feed with [these productivity ideas](https://fossengineer.com/docs/#productivity)
 
 TL;DR: after every meeting, MoM with: WHO is going to do WHAT by WHEN
+
+And no matter which tool you use, power bi, looker, jhub, BQ, MSFT DWH...
+
+...semmantic matters and tools like Malloy are designed around that specifically
 
 ### BLUF
 

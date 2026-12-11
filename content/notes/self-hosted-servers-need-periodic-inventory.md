@@ -1,6 +1,6 @@
 ---
 title: "Self-hosted servers need periodic inventory"
-date: 2026-12-12
+date: 2027-01-12
 tags: ["self-hosting", "servers", "maintenance"]
 description: "Server reviews prevent forgotten services, weak backups, stale configs, and unclear ownership."
 ---

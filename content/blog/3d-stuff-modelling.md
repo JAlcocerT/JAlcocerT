@@ -1,6 +1,6 @@
 ---
 title: "3D (Vibe) Modelling"
-date: 2026-12-07
+date: 2026-12-17
 draft: false
 tags: ["Blender","OpenSCad vs CadQuery","ThreeJS & BabbylonJS","ArchViz","CADcraft"]
 description: 'From Digital Modelling to 3D Printing 101 with SketchForge'

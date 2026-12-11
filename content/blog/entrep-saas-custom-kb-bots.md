@@ -1,6 +1,6 @@
 ---
 title: "KB and Local Bots to end Silos for good"
-date: 2026-12-11
+date: 2027-01-21
 draft: false
 tags: ["Custom Chatbots x Local AI and KB","Data Catalogue","RoadMap26","Docs Bot","Scribbly","Forgejo"]
 description: 'Building a custom BOT platform to end with silos for good.'

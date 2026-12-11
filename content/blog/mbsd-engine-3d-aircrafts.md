@@ -2,7 +2,7 @@
 title: "3D Dynamics - Vibrations and aircrafts"
 date: 2026-10-26T10:20:21+01:00
 draft: false
-tags: ["Mechanical Engineering","MBSD v0-9-0 x Airplanes Engine Mount","ULM/PPL"]
+tags: ["Mechanical Engineering","MBSD v0-9-0 x Airplanes Engine Mount","ULM/PPL","OpenCFD"]
 description: 'Simulating before jumping to a plane. (AeroSandbox vs OpenFOAM) x STL'
 url: 'aircraft-engine-analysis'
 ---
@@ -424,6 +424,38 @@ For visualizations, i got to know ParaView: https://www.paraview.org/
 You can blend such [fpv-KPIs](https://github.com/JAlcocerT/poc/tree/main/fpv-kpis) that I put together few weeks back
 
 With the CFD based:
+
+
+#### M2
+
+
+Trying for the first time the mac ecosystem was also interesting with a M2 CPU: from blender renders, to [CFD](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/drone/48-transient-blade-resolved-cfd) and some [rust desktop with the bike](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/bike/16-rust-desktop-app)
+
+{{< callout type="warning" >}}
+OpenFOAM needs an Ubuntu VM for macs (compile OpenCFD), and tap for brew to start liking Calculix/gmsh, its not an out of the box experience like in linux
+{{< /callout >}}
+
+The `maxCo` settings matter for ![the experiments](https://github.com/JAlcocerT/multi-body/blob/master/external/pyvista-use-cases/drone/48-transient-blade-resolved-cfd/work/m2-co1-visuals/wake-development.gif), in case that you are trying to compare the performance of the platforms
+
+{{< callout type="info" >}}
+M2 + Multipass was x2 faster than 5600G + Ubuntu thanks to its unified RAM bandwith 
+{{< /callout >}}
+
+{{< callout type="info" >}}
+my x300 allow thought for 48c and 48d FEM experiments for upright, which required up to 37gb ram
+{{< /callout >}}
+
+{{< youtube "o_ZJoXKoIIs" >}}
+
+<!-- 
+https://youtu.be/o_ZJoXKoIIs 
+-->
+
+{{< youtube "ibawvCZHJ2g" >}}
+
+<!-- 
+https://youtu.be/ibawvCZHJ2g
+ -->
 
 
 ---

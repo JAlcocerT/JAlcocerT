@@ -1,6 +1,6 @@
 ---
 title: "Just SelfHosted"
-date: 2026-12-10
+date: 2026-12-20
 draft: false
 tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs"]
 description: 'Selfhosting in the AI era.'
@@ -16,6 +16,9 @@ Five (+) years with selfhosting...
 * Why Im writting this post:
 * What Ive learnt with it:
 
+https://www.youtube.com/@QuantumMakers
+
+{{< youtube "UjD94SGqIdM" >}}
 
 https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md
 
@@ -71,7 +74,7 @@ Concepts that surprised me:
 You better mind your privacy and [op-sec in the homelab](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills)
 {{< /callout >}}
 
-Some ideas: `https://proton.me/support/aliases-mail`
+Some ideas: `https://proton.me/support/aliases-mail` to use alternatives to `https://passwords.google.com/`
 
 ```sh
 cd ./poc_webs_magnet/tree/master/.agents/skills
@@ -310,8 +313,10 @@ Connectivity between people, aka, [communication](https://jalcocert.github.io/JA
 
 #### VPNs
 
-
 You can help [easily a wireguard server](https://jalcocert.github.io/JAlcocerT/travel-router-gl-mt3000-review/#vps-to-deploy-a-wireguard-server), specially around wg-easy
+
+* https://cloud.digitalocean.com/droplets/
+![Digital Ocean Droplet VPS](/blog_img/selfh/DO-Amsterdam.png)
 
 {{< cards cols="2" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/wireguard" title="WG | Docker Config 🐋 ↗" >}}
@@ -469,6 +474,10 @@ npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
 
 3. Speech Sparring
 
+4. Motor/bike simulator with 9-DOF in a regular web page, for which Pyodide and threeJs helped a ton :)
+
+> https://app.multibodysystemsdynamics.com/drive
+
 ### Learnings with HomeLab
 
 A homelab can be useful for your trips: `https://viajes.jalcocertech.com`
@@ -486,6 +495,8 @@ Some people put playbooks so you can spin a homelab easily:
 {{< callout type="info" >}}
 Among VPS's I tried: hetzner, DO, ...
 {{< /callout >}}
+
+Ive come up with some [interesting Ci/CD worfklows](https://www.jalcocertech.com/blog/github-actions-one-person-business/), beyond the classic build images for your homelab 
 
 Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/)
 
@@ -540,6 +551,12 @@ Take [seriously your homelab security](https://jalcocert.github.io/JAlcocerT/hom
 {{< /callout >}}
 
 > If you dont, you might get strange ads within Umami web analytics UI :)
+
+
+### Tech Talk
+
+Using [these brand assets](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
+
 
 ## Configuring an OS
 
@@ -640,6 +657,23 @@ git clone /JalcocerT/foldergram
 
 High performance self-hosted photo and video management solution.
 
+
+### Too much energy Points
+
+Ive added a [TRV gen 2](https://www.zigbee2mqtt.io/devices/TRV-ZBT.html) (thermostatic radiator valve) to the selfhosted energy monitoring setup from last month.
+
+Since the trv gen1 and the shelly were installed, the data has grown exponentially and im wondering if sqlite is the go forward and how much history i want to keep.
+
+{{< callout type="info" >}}
+Im impressed that the zigbee T/H sensor i put during summer with a clock battery is still ~100%
+{{< /callout >}}
+
+will monitor how the x3AA for gen1 and x2 AA go, in theory, specs say they last 1year, i guess depending on how much you cycle the internal motor
+
+{{< callout type="info" >}}
+If you are wondering why this is so much efficient than wifi, despite being in the same 2.4ghz freq, is probably due to modulation and that we dont need tha tmuch to send few bytes of info
+{{< /callout >}}
+
 #### Serverless
 
 Im not forgetting the [CSR learnings](https://jalcocert.github.io/JAlcocerT/csr-and-js/) from last year.
@@ -718,9 +752,3 @@ I kept enjoying termix and since recently, also tmux, *ghostty and...[**herdr**]
 ```sh
 sudo apt update && sudo apt install tmux -y
 ```
-
-Trying for the first time the mac ecosystem was also interesting with a M2 CPU: from blender renders, to [CFD](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/drone/48-transient-blade-resolved-cfd) and some [rust desktop with the bike](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/bike/16-rust-desktop-app)
-
-{{< callout type="warning" >}}
-OpenFOAM needs an Ubuntu VM for macs, and tap for brew to start liking Calculix, but is not an out of the box experience like in linux
-{{< /callout >}}

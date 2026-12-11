@@ -1,9 +1,9 @@
 ---
-title: "Controlling: cars, bikes and humidity"
-date: 2026-12-15
+title: "Controlling: cars, bikes and heat pumps or whatever"
+date: 2026-12-13
 draft: false
-tags: ["MBSD x 3D Simulation","PID","Control Theory","PySymverse"]
-description: 'System Theory, SISO, MIMO...'
+tags: ["MBSD x 3D Simulation","PID","Optimization","PySymverse","Nyquist vs Bode"]
+description: 'From Control/System Theory, SISO, MIMO...to Hydronic design?'
 url: 'pid-for-bicycle-mbsd-model'
 math: true
 ---
@@ -18,7 +18,6 @@ How different control theory from my automatic watering setup for crop intellige
 * What [Ive learnt](#conclusions) with it: *Ive ended*
 
 Be a system theory pro with PIDs?
-
 
 PID
 

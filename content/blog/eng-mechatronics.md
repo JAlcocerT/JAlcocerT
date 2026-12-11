@@ -1,6 +1,6 @@
 ---
 title: "Mecatro que?"
-date: 2026-12-31
+date: 2027-12-31
 draft: false
 tags: ["MBSD","Electronics","RC","Drons vs FPV","IoT"]
 description: ''

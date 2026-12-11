@@ -1,6 +1,6 @@
 ---
 title: "Waiting lists are demand tests when they qualify intent"
-date: 2026-12-12
+date: 2026-11-20
 tags: ["waiting-list", "leads", "product"]
 description: "A waiting list is useful when it captures who wants the product, why, and how urgently."
 ---
