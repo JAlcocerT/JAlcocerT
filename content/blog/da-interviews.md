@@ -13,10 +13,7 @@ url: 'excel-data-analytics-interviews'
 Last year I started to write about [jobs/cvs and scrapping](https://jalcocert.github.io/JAlcocerT/scrap-and-chat-with-the-web/#old-school-scrapping)
 
 
-{{< cards cols="2" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Career | Docs ↗" >}}
-{{< /cards >}}
-
+**Intro**
 
 As inflation exists not only in the text books - Getting an [updated CV](#cv-tools) as a code, with frameworks [like YAMLresume](https://jalcocert.github.io/JAlcocerT/about-inflation/#a-cv-via-yamlresume-vs-overleaf) is one of the things that you can do.
 
@@ -25,6 +22,10 @@ As inflation exists not only in the text books - Getting an [updated CV](#cv-too
 {{< /cards >}}
 
 Other thing, is to upskill.
+
+{{< cards cols="2" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Career | Docs ↗" >}}
+{{< /cards >}}
 
 For a D&A career you have many roadmap alternatives: https://roadmap.sh/
 
@@ -700,7 +701,7 @@ This is perhaps the most important technical concept to nail in an interview for
     * Calculate ratios and percentages (Profit Margin %).
     * Implement Row-Level Security (RLS).
 
-#### The Senior "Rule of Thumb" for Performance
+The Senior "Rule of Thumb" for Performance
 
 A Senior BI lead always tries to push transformations as far "upstream" as possible.
 
@@ -717,7 +718,7 @@ It is actually more common to have **several dimension tables** surrounding a **
 
 Let's clarify this, as it's a key architectural concept.
 
-#### 1. The Classic Star Schema: One Fact, Many Dimensions
+1. The Classic Star Schema: One Fact, Many Dimensions
 
 Think of a single business process you want to analyze, like **"Sales Transactions."**
 
@@ -733,7 +734,7 @@ So, for one specific analysis, it's a 1-to-Many relationship of Fact-to-Dimensio
 
 ---
 
-#### 2. The Enterprise Reality: The "Galaxy Schema"
+2. The Enterprise Reality: The "Galaxy Schema"
 
 This is where your question is absolutely correct in a broader context.
 
@@ -763,12 +764,11 @@ So, in a full Enterprise Semantic Model, you will have **many dimension tables**
 
 {{% /details %}}
 
-
 ---
 
 ## Conclusions
 
-This kind of posts will probably become the start of a D&A ebook next year.
+This kind of posts will probably become the **start of a D&A ebook** next year.
 
 In the meantime...
 
@@ -783,7 +783,7 @@ Dont choose between [Mermaid](https://mermaid.live/) or [Excalidraw](https://exc
   {{< card link="https://jalcocert.github.io/JAlcocerT/docs/coolresources/diagrams_ppts/" title="Diagrams and PPTs" image="/blog_img/DA/excalidraw-x-mermaidjs.png" subtitle="Diagrams and PPTs Tools | Docs ↗" >}}
 {{< /cards >}}
 
-```
+```mermaid
 flowchart TD
     A[Christmas] -->|Get money|
     B(Go shopping)
@@ -792,7 +792,6 @@ flowchart TD
     C -->|Two| E[iPhone]
     C -->|Three| F[fa:fa-car Car]
 ```
-
 
 Create the [diagram's Mermaid code assisted by AI](https://jalcocert.github.io/JAlcocerT/ai-driven-diagrams/), then ...
 
@@ -908,7 +907,7 @@ Here are the critical reasons why a Senior Architect insists on using Surrogate 
 If you dont want to Vibe code your own PoC with Streamlit...
 
 {{< cards >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/ai-bi-tools/" title="Job Trends Repo" image="/blog_img/apps/streamlit/st_pygwalker_map.png" subtitle="Streamlit PoC PyGWalker Rendered Map with locations" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/ai-bi-tools/" title="PyGWalker x JHuB" image="/blog_img/apps/streamlit/st_pygwalker_map.png" subtitle="Streamlit PoC PyGWalker Rendered Map with locations" >}}
 {{< /cards >}}
 
 You have some AI.BI Tools, like:
@@ -917,7 +916,7 @@ You have some AI.BI Tools, like:
 
 > MIT | 🪄 Create rich visualizations with AI
 
-2. You can also vibe code a Python scripts to write for you tedious and repetitive Grafana dashboards (like the ~ x400 pannel creation)
+2. You can also vibe code a Python script to write for you tedious and repetitive Grafana dashboards (like the ~ x400 pannel creation)
 
 
 ### Organizational Tools

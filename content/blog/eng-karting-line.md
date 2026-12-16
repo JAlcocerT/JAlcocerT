@@ -3,7 +3,7 @@ title: "Optimal Karting Line"
 date: 2026-08-12
 draft: false
 tags: ["Racing x PWA GPS Overlay","Nürburgring x SPA","Proton CLI","OSS Photo stack"]
-description: 'Go-Pro Telemetry gone wild wia a PWA.'
+description: 'Go-Pro Telemetry overlay gone wild wia a PWA.'
 url: 'optimal-karting-line'
 ---
 
@@ -14,7 +14,7 @@ GoPros telemetry is not always so reliable and a PWA can prove it
 **Intro**
 
 * WHY Im writting this post: *Want to share with my friends my refreshed gopro telemetry setup*
-* What [Ive learnt](#conclusions) with it: *Ive ended up making my first [PWA around ffmpeg](#pwa---gopro-telemetry-extractor)*
+* What [Ive learnt](#conclusions) with it: *Ive ended up making my first [PWA around ffmpeg](#pwa---gopro-telemetry-extractor) and testing [proton-drive cli](#files-sync) for linux*
 
 Coming from [here](https://jalcocert.github.io/JAlcocerT/gopro-telemetry-desktop-with-go/) and [here](https://jalcocert.github.io/JAlcocerT/reinforce-learning-racing-simulator/#conclusions)
 
@@ -129,9 +129,7 @@ https://www.youtube.com/watch?v=v1I5b4-JE00&t=9s
 
 <!-- {{< youtube "v1I5b4-JE00" >}} -->
 
-
 > Where are these videos from? An [European roadtrip](#tools-and-tech-for-trips)!
-
 
 {{< details title="What I learnt prior to this about real vs simulated results 📌" closed="true" >}}
 
@@ -152,10 +150,15 @@ That doesn't mean the driver is magically beating physics — it means the model
 - straights: −2.26 s (driver gains 2.3 s)
 - total: −3.35 s
 
-2. The sensitivity sweep says the model's max_lateral_g = 0.95 is the most sensitive parameter at −27.5 s/g. Bumping it to 1.07 g (+12%) would bring the sim down to ~78 s and match your fast lap. That's a believable  correction: the calibrated 0.95 g came from yaw-rate-κ-based lap-time matching, which slightly under-counts true peaks. The sustained-vs-transient-peak distinction is exactly what Phase 4's load-transfer model would
-capture.
+2. The sensitivity sweep says the model's max_lateral_g = 0.95 is the most sensitive parameter at −27.5 s/g. Bumping it to 1.07 g (+12%) would bring the sim down to ~78 s and match your fast lap. 
 
-3. The pro's 75 s sits another ~3 s below your 78.20, which the sensitivity sweep says needs another +0.12 g of lateral — total 1.19 g. That's high-but-plausible for harder/fresher tires (the pro likely had different  equipment too).
+That's a believable  correction: the calibrated 0.95 g came from yaw-rate-κ-based lap-time matching, which slightly under-counts true peaks.
+
+The sustained-vs-transient-peak distinction is exactly what Phase 4's load-transfer model would capture.
+
+3. The pro's 75 s sits another ~3 s below your 78.20, which the sensitivity sweep says needs another +0.12 g of lateral — total 1.19 g.
+
+That's high-but-plausible for harder/fresher tires (the pro likely had different  equipment too).
 
 So the honest, today-as-of-now reading is:
 
@@ -164,7 +167,6 @@ he calibrated point-mass model is slightly conservative — about 1.07 g of "tru
 Once Phase 4's bicycle model captures the transient grip from load transfer, the gap to your real laps should close (and possibly close further toward the pro). 
 
 The driver isn't superhuman; the model is leaving 3 s on the table because it can't represent trail-braking and load transfer.
-
 
 {{< /details >}}
 
@@ -199,9 +201,6 @@ I had a lot of fun in this circuit :)
 {{< youtube "orzYl6u35ec" >}}
 
 <!-- https://youtu.be/orzYl6u35ec -->
-
-
-
 
 ### PWA - GoPro telemetry extractor
 
@@ -256,7 +255,7 @@ proton-drive filesystem list /
 proton-drive filesystem list /my-files
 ```
 
- To upload one local file with the **Proton Drive CLI**:
+To upload one local file with the **Proton Drive CLI**:
 
 ```sh
 proton-drive auth login
@@ -323,7 +322,6 @@ Just be careful with online ones as some anticheats dont work outofthebox.
 
 I also [tested SteamOS](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-december-2025/#gaming-and-linux) via a VM with [gnome boxes](https://jalcocert.github.io/JAlcocerT/testing-nix-os/#getting-started-with-nixos):
 
-
 Download the ~3gb and: `https://store.steampowered.com/steamos/download?ver=steamdeck`
 
 ```sh
@@ -333,18 +331,15 @@ gnome-boxes --open-uuid 0d42c90e-9c8c-4507-a166-2c82c41bccf2
 #flatpak install flathub org.gnome.Boxes
 ```
 
-
 <!-- https://www.youtube.com/watch?v=7EIk0crvc0k -->
 
 {{< youtube "7EIk0crvc0k" >}}
-
-
 
 ### Tools and Tech for Trips
 
 [Tech for a trip](https://jalcocert.github.io/JAlcocerT/tech-for-a-trip/), like a [travel router with VPN](https://jalcocert.github.io/JAlcocerT/travel-router-gl-mt3000-review/) and some interesting 
 
-1. https://github.com/spliit-app/spliit
+1. `https://github.com/spliit-app/spliit`
 
 2. A trip planner like [this](https://github.com/JAlcocerT/Py_Trip_Planner/tree/main/poc-trip-planner-v4) https://trip-planner-9lt.pages.dev/?sid=07621&lat=43.1833&lon=0&name=Tarbes+Ossun+Lourdes&country=FR
 
@@ -352,6 +347,8 @@ gnome-boxes --open-uuid 0d42c90e-9c8c-4507-a166-2c82c41bccf2
 cd ./poc/z-poc-trip-planner-adk # cd ../z-poc-trip-planner-v4
 make compose #http://192.168.1.2:3021
 ```
+
+Then, spinning it:
 
 ```sh
 cd ./poc/z-poc-trip-planner-mama
@@ -361,14 +358,14 @@ docker compose -f docker-compose.prod.yml up --build -d # http://trip-planner-we
 
 ![trip planner with weather time zone and costs](/blog_img/data-experiments/trip-planner-tz.png)
 
-3. https://github.com/itskovacs/trip/releases/tag/1.47.0
+3. `https://github.com/itskovacs/trip/releases/tag/1.47.0`
 
 ### My fav PWAs
 
 [Spliit](https://spliit.app/), and a [quick pwa poc](https://github.com/JAlcocerT/poc/tree/main/pwa-spliit-analyzer) i created around it
 
 ```sh
-cd ./poc/pwa-spliit-analyzer
+#cd ./poc/pwa-spliit-analyzer
 C:\Python312\python.exe -m http.server 5173 --bind 127.0.0.1
 ```
 

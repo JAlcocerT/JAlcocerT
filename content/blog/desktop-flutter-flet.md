@@ -564,15 +564,17 @@ It's designed as a portable compilation target for high-level languages like C, 
 
 #### What it is Pyodide?
 
-Pyodide is a Python distribution for the browser and Node.js based on WebAssembly.
+**Pyodide** is a Python distribution for the browser and Node.js based on [WebAssembly](https://jalcocert.github.io/JAlcocerT/wasm/).
 
 Pyodide is a port of CPython to WebAssembly/Emscripten.
 
 Pyodide makes it possible to install and run Python packages in the browser with micropip.
 
-Any pure Python package with a wheel available on PyPI is supported. Many packages with C extensions have also been ported for use with Pyodide. 
+Any pure Python package with a wheel available on PyPI is supported. 
 
-https://pyodide.org/en/stable/index.html
+Many packages with C extensions have also been ported for use with Pyodide. 
+
+* https://pyodide.org/en/stable/index.html
 
 ---
 
@@ -580,7 +582,7 @@ APP BUILDING
 
 Dart & flutter (google)
 
-https://blog.back4app.com/flutter-vs-dart/
+* https://blog.back4app.com/flutter-vs-dart/
 
 ### Sample Flutter Apps
 
@@ -609,7 +611,6 @@ Or just go all in for flutter?
 
 
 <!-- 
-
 ### How to Create Desktop AI Apps with Python
 
 * Pyodide -> Streamlit -> .exe

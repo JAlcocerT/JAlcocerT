@@ -2,7 +2,7 @@
 title: "Controlling: cars, bikes and heat pumps or whatever"
 date: 2026-12-13
 draft: false
-tags: ["MBSD x 3D Simulation","PID","Optimization","PySymverse","Nyquist vs Bode"]
+tags: ["MBSD x 3D Simulation","PID","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy"]
 description: 'From Control/System Theory, SISO, MIMO...to Hydronic design?'
 url: 'pid-for-bicycle-mbsd-model'
 math: true

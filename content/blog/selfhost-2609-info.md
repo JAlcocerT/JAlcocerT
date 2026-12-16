@@ -85,7 +85,8 @@ Earlier this year I [explored some note tools: Affine, Joplin and logseq](https:
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/logseq" title="LogSeq | Docker Config 🐋 ↗" >}}
 {{< /cards >}}
 
-Last year, [as knowledge management tools](https://jalcocert.github.io/JAlcocerT/knowledge-management/#knowledge-management-tools) I covered: Raneto, Silverbullet
+Last year, [as knowledge management tools](https://jalcocert.github.io/JAlcocerT/knowledge-management/#knowledge-management-tools) I covered: Raneto, Silverbullet...
+
 {{< cards cols="1" >}}
   {{< card link="https://github.com/JAlcocerT/Docker/tree/main/Business/Notes" title="Note Tools | Docker Configs 🐋 ↗" >}}
     {{< card link="https://fossengineer.com/selfhostable-note-taking-tools/" title="OSS Note taking tools ↗" >}}
@@ -94,7 +95,7 @@ Last year, [as knowledge management tools](https://jalcocert.github.io/JAlcocerT
 Its [not the first time](https://jalcocert.github.io/JAlcocerT/nextjs-toast-ui-editor/) and yet Im putting together sth [between a note tool and git CMS here](https://github.com/JAlcocerT/poc/tree/main/pwa-margincms):
 
 ```sh
-cd ./poc/pwa-
+cd ./poc/pwa-margincms
 #make serve
 make cf-login
 make cf-project PROJECT=margin-cms  # first deployment only

@@ -132,8 +132,9 @@ Solver: True
   OK — passes static check.
   Max displacement:    0.0067 mm
 ─────────────────────────────────────────────────
-
 ```
+
+The results:
 
 ![alt text](/blog_img/data-experiments/freecad-fem.png)
 

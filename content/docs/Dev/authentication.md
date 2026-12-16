@@ -70,13 +70,13 @@ So you dont care about the server, it just works.
 
 ### Authentication via Pocketbase
 
-See: https://pocketbase.io/docs/authentication/#api-keys
+See: `https://pocketbase.io/docs/authentication/#api-keys`
 
 {{< cards cols="2" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/pocketbase" title="PocketBase | Docker Config 🐋 ↗" >}}
 {{< /cards >}}
 
-See this is one with **http cookie**: https://github.com/JAlcocerT/payroll-workers-pb
+See this is one with **http cookie**: `https://github.com/JAlcocerT/payroll-workers-pb`
 
 {{< cards >}}
   {{< card link="https://github.com/JAlcocerT/payroll-workers-pb/" title="Astro x Cloudflare Workers x PB" image="/blog_img/apps/gh-jalcocert.svg" subtitle="SSG + CF Workers + Pocketbase users collections via http cookie to get authenticated" >}}
@@ -90,7 +90,9 @@ The Tinyauth (Authentication Proxy) project uses **cookie-based session manageme
 
 Tinyauth uses the **cookie** as the transport mechanism to carry the **JWT**, which is the actual proof of the user's authenticated session.
 
-inyAuth is primarily a Forward Authentication Proxy. Its job is very narrow:
+TinyAuth is primarily a **Forward Authentication** Proxy.
+
+Its job is very narrow:
 
 Handle the login (using local users or an external OAuth/LDAP provider).
 
@@ -133,8 +135,6 @@ Yes, a **JSON Web Token (JWT)** is a type of **Bearer Token**.
 * **JWT:** The term "JWT" describes the **format** of the token. It's a structured, self-contained token that includes user information and claims within a JSON object, which is then cryptographically signed to prevent tampering. 
 
 Therefore, a JWT is a **specific, self-contained, and signed format** that is commonly used *as* a bearer token.
-
----
 
 2. JWT vs. Server-Side Session Storage
 

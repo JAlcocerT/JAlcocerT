@@ -2,7 +2,7 @@
 title: "Reviewing a Laptop: ThinkPad x13-G2"
 date: 2024-10-04T23:20:21+01:00
 draft: false
-tags: ["Dev","Hardware"]
+tags: ["Dev","Hardware","Battery Life"]
 description: Checking my new Laptop - The Lenovo ThinkPad x13
 url: laptop-lenovo-thinkpad-x13-benchmark
 ---
@@ -282,6 +282,15 @@ powerprofilesctl list
 
 {{< /details >}}
 
+* Use Hardware acceleration
+    * Check it in firefox with: `about:support`
+        * Look for Compositing - if it says WebRender is fine (software would mean CPU does it which is not desirable)
+        * Also look HARDWARE_VIDEO_DECODING --> Default means GPU is used -> OK
+        * `about:config`
+            * media.hardware-video-decoding.enabled
+    * In chromium based: `brave://gpu`
+        *   WebGL: Hardware accelerated
+        *   WebGL2: Hardware accelerated
 
 {{% details title="Testing **Internet Connectivity** of a new Laptop 📌" closed="true" %}}
 
@@ -334,25 +343,26 @@ If you got any, you can return the laptop or ask for a 5-10% discount.
 
 ### Battery Life
 
-Your laptop currently starts charging at 95% and stops at 100%. If it spends
-  much time plugged in, change that to:
+Your laptop currently starts charging at 95% and stops at 100%. 
 
-  - Start charging: 75%
-  - Stop charging: 80%
+If it spends much time plugged in, change that to:
 
-  Then leave it plugged in when convenient—the laptop will stop charging at 80%,
-  avoiding needless cycles and prolonged time at 100%. For travel days,
-  temporarily charge to 100%.
+- Start charging: 75%
+- Stop charging: 80%
 
-  Also:
+Then leave it plugged in when convenient—the laptop will stop charging at 80%,
+avoiding needless cycles and prolonged time at 100%. 
 
-  - Avoid regularly draining below 15–20%.
-  - Avoid heat, especially charging under heavy workload on a bed or soft
-    surface.
+For travel days, temporarily charge to 100%.
 
-  - Don’t deliberately discharge it to “exercise” the battery.
-  - Occasional 100% charging is fine.
+Also:
 
+- Avoid regularly draining below 15–20%.
+- Avoid heat, especially charging under heavy workload on a bed or soft
+  surface.
+
+- Don’t deliberately discharge it to “exercise” the battery.
+- Occasional 100% charging is fine.
 
 Check anytime with:
 
@@ -394,21 +404,14 @@ sudo systemctl enable --now battery-thresholds.service
 cat /sys/class/power_supply/BAT0/charge_control_*_threshold
 ```
 
+Check with:
 
 ```sh
 upower -e
 upower -i /org/freedesktop/UPower/devices/battery_BAT0 #could be _BAT1...
 ```
 
-* Use Hardware acceleration
-    * Check it in firefox with: `about:support`
-        * Look for Compositing - if it says WebRender is fine (software would mean CPU does it which is not desirable)
-        * Also look HARDWARE_VIDEO_DECODING --> Default means GPU is used -> OK
-        * `about:config`
-            * media.hardware-video-decoding.enabled
-    * In chromium based: `brave://gpu`
-        *   WebGL: Hardware accelerated
-        *   WebGL2: Hardware accelerated
+And:
 
 ```sh
 sudo apt install tlp
@@ -421,6 +424,6 @@ flatpak install flathub com.github.d4nj1.tlpui #https://flathub.org/apps/com.git
 
 Thunderbolt 3/4 physically looks like USB‑C, but not every USB‑C port supports Thunderbolt.
 
-- Your X13 Gen 2 AMD has USB‑C 3.2 Gen 2—no Thunderbolt.
+- A X13 Gen 2 AMD has USB‑C 3.2 Gen 2—no Thunderbolt.
 - The X13 Gen 6 AMD has two Thunderbolt 4 / USB4 ports supporting up to 40 Gbps.
 - A lightning-bolt symbol near a USB‑C port often indicates Thunderbolt.

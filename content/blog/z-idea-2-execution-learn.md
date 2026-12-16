@@ -12,13 +12,15 @@ math: true
 
 What is learning? 
 
+**Intro**
+
 [How do we learn](#back-propagation-vs-human-brain)?
 
 Hows going with your [value prop](#the-right-value-prop)?
 
-**Intro**
-
 Context windows and context rotting is a thing.
+
+People are building tools to address that:
 
 * https://github.com/thedotmack/claude-mem
 * https://github.com/simon125
@@ -31,7 +33,7 @@ PRDs?
 
 Where have I heard about those?
 
-* https://www.atlassian.com/agile/product-management/requirements
+* `https://www.atlassian.com/agile/product-management/requirements`
 * PRD/BRD/FRD
 
 Innovate, imitate or... stay incompetent?

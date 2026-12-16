@@ -7,6 +7,19 @@ description: 'Flee, my friend, into your solitude! I see you stung by poisonous 
 url: 'tech-recap-2026'
 ---
 
+
+do we really need `betterpic` and similar tools?
+
+Or have they been superseeded by image 2 from openai?
+
+https://skills.sh/
+
+
+
+https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf
+
+aristotel onassis
+
 **TL;DR**
 
 The taste of goodbye
@@ -332,7 +345,7 @@ SLA matters and [some people need that status pages](https://jalcocert.github.io
 
 They wont probably want to pay for it.
 
-But you can do some quick scripts around uptime kuma to get started quicker.
+But you can do some quick scripts around [uptime kuma](https://github.com/JAlcocerT/Home-Lab/tree/main/uptime-kuma) to get started quicker.
 
 ```sh
 git clone https://github.com/JAlcocerT/Home-Lab
@@ -368,7 +381,7 @@ And use APIFY x FireCrawl to find B2B clients at scale:
 
 7. Boiler plate / **blueprint for vibe coders**: WebApps with proper auth flows with NextJS, like this the Slidev+LogTo setup
 
-I also **launched my boilerplate**: https://consulting.jalcocertech.com
+I also **launched my boilerplate**, you can get it at: https://consulting.jalcocertech.com
 
 > It has the look and feel of my latest [diy landing boilerplate](https://github.com/JAlcocerT/diy-landing-boilerplate) for a reason :)
 
@@ -493,6 +506,10 @@ Migrated with Claude Code btw.
 
 For racers, see how to estimate the [**optimum circuit path** based with a simple model](https://jalcocert.github.io/JAlcocerT/kart-optimum-path/) based on a go pro data and [gradient descent](https://jalcocert.github.io/JAlcocerT/kart-optimum-path/#the-mass-point-model--gradient-based-optimization).
 
+> Later in the year I got to know about [CasADI](https://github.com/casadi/casadi) to optimize behaviour over a lap
+
+> > [Sympy](https://github.com/sympy/sympy) can differenciate, but its not an optimizer :)
+
 {{< youtube "3A6fIKeBTRo" >}}
 
 {{< cards >}}
@@ -574,11 +591,16 @@ Later a [PySide6 (Qt) for the tello](https://gitlab.com/fossengineer1/dron/-/tre
 
 > [TKinter post](https://jalcocert.github.io/JAlcocerT/gopro-telemetry-desktop-python/), [Go post](https://jalcocert.github.io/JAlcocerT/gopro-telemetry-desktop-with-go/#why-go-and-wails), [Rust post](https://jalcocert.github.io/JAlcocerT/desktop-apps-with-rust)
 
+> > [The kotlin](https://jalcocert.github.io/JAlcocerT/from-python-to-flutter/#kotlin) android [app](https://www.jalcocertech.com/support/articles/native-android-dji-tello-controller-kotlin/) to [control the tello](https://github.com/JAlcocerT/tello-kotlin) is just 4mb and you can use it [via obtanium](https://jalcocert.github.io/JAlcocerT/from-python-to-flutter/#using-obtanium)
+
+
+{{< callout type="warning" >}}
 A truly universal native desktop binary—one file running unchanged on Windows, Linux, and macOS—does not practically exist
+{{< /callout >}}
 
 {{< youtube "M03HU4DWhyE" >}}
 
-{{< callout type="warning" >}}
+{{< callout type="info" >}}
 Getting rust to work with CNN made me do [this AI architectural recap](https://github.com/JAlcocerT/poc/tree/main/physics-ai)
 {{< /callout >}}
 
@@ -587,18 +609,17 @@ Getting rust to work with CNN made me do [this AI architectural recap](https://g
 13. So was coming back to maps, but with animations this time:
 
 {{< cards >}}
-  {{< card link="https://github.com/JAlcocerT/eda-geospatial" title="Py Route Tracker ↗" icon="github" >}}
+  {{< card link="https://github.com/JAlcocerT/eda-geospatial" title="GeoSpatial EDA ↗" icon="github" >}}
   {{< card link="https://github.com/JAlcocerT/optimum-path" title="Optimum Path | Repo Section" icon="github" >}}
 {{< /cards >}}
 
 ```sh
 git clone https://github.com/JAlcocerT/eda-geospatial
-uv run animate_spain_pop.py
-uv run animate_french_market.py
+#uv run animate_spain_pop.py
+#uv run animate_french_market.py
 ```
 
 {{< youtube "lRIWm1oQI54" >}}
-
 
 14. Racing *best lap* optimizer / simulator.
 
@@ -630,6 +651,8 @@ Taking the learnings of optimum path and the route tracker, I just put this toge
 {{< /cards >}}
 
 The most interesting was the[ lap optimizer with gradient descent](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#karting-and-theoretical-optimum-path)
+
+> That ive managed to ship as PWA
 
 16. Talking about racing...whats going on with F1 this year?
 
@@ -800,7 +823,7 @@ I was not expecting to:
 
 4. To see the gap between whats possible vs whats expected grow instead of shrinking
 
-5. for the n-th time realize that we are not doing good questions at all *neither improve our questioning process*
+5. for the n-th time realize that we are not doing good [questions](https://jalcocert.github.io/JAlcocerT/career/#questions) at all *neither improve our questioning process*
 
 6. still find people at 30+ y.o with the startup mode of 0 earnings now, no reasonable process to get better, but trust me bro that ill reach 150k MRO soon *(and finding ppl who buy those stories)*
 
@@ -825,7 +848,7 @@ No premature pivot. Continue in one direction.
 
 The missing piece is usually applying the [previous book harder](https://jalcocert.github.io/JAlcocerT/poc-107/#destilling-read-books).
 
-0. As the cost of replies goes down, the quality of our questions will matter most.
+0. As the cost of replies goes down, the quality of [our questions](https://jalcocert.github.io/JAlcocerT/career/#questions) will matter most.
 
 Every business is a kind of game and you can see how many of them play: `https://wyszukiwarka-krs.ms.gov.pl/`
 
@@ -844,6 +867,8 @@ See these as your time vs your money Your time vs your money
 A certain Negative cash flow year one then...uncertainty
 
 ![alt text](/blog_img/data-experiments/life-flows-blured.png)
+![meme self savotage](/blog_img/memes/bike.png)
+
 
 6. You dont judge a system by its process but by its result
 
@@ -886,29 +911,19 @@ A certain Negative cash flow year one then...uncertainty
 26. who, what, by when
 
 
-
-
-do we really need `betterpic` and similar tool?
-
-Or have they been superseeded by image 2 from openai?
-
-https://skills.sh/
-
-
-
-https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf
-
-aristotel onassis
-
-* https://app.fireflies.ai/perks
-* Perplexity and commet (from W11 only on the desktop) 
-
-
 #### Open Questions
 
-Most likely, you can get away and have an answer for your BA questions or for the BI dashboarding ones.
+Most likely, you can get away and have an answer for your [BA](https://jalcocert.github.io/JAlcocerT/a-diy-boilerplate-to-ship/#why-creating-like-a-ba) -[questions](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-oct/#clarity-of-execution) or for the BI dashboarding ones. 
 
-There are questions that dont have a single reply: *coming from [last year section](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/#interesting-concepts)* and having [Ikigai in mind](https://jalcocert.github.io/JAlcocerT/ideas-to-execution-with-dao/#about-ikigai)
+[questions](https://jalcocert.github.io/JAlcocerT/ideas-to-execution-after-learning/#questions), also for you, the one with a non-technical shield, can you...define [BRD](https://jalcocert.github.io/JAlcocerT/brd-vs-frd-for-data-analytics/#questions-a-brd-has-to-reply-to)/PRD/[FRDs](https://jalcocert.github.io/JAlcocerT/brd-vs-frd-for-data-analytics/#the-frd) or...RACIs / [project charters](https://jalcocert.github.io/JAlcocerT/brd-vs-frd-for-data-analytics/#what-is-a-project-charter)? 
+
+[can you](https://jalcocert.github.io/JAlcocerT/poc-103/#helping-pms-and-pdms)...articulate/define whats the intent/purpose at least?
+
+If you dont bring execution nor [clarity for execution](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-oct/#clarity-of-execution), what do you bring?
+
+> Provide any: Vision & funding - Ambiguity reduction - execution *else, better be saving now*
+
+There are [questions](https://jalcocert.github.io/JAlcocerT/career/#questions) that dont have a single reply: *coming from [last year section](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/#interesting-concepts)* and having [Ikigai in mind](https://jalcocert.github.io/JAlcocerT/ideas-to-execution-with-dao/#about-ikigai)
 
 1. **What you love:** Your passions, hobbies, and things that bring you pure joy.
 2. **What you are good at:** Your skills, talents, and natural strengths.
@@ -1023,9 +1038,11 @@ or the only thing is there can be is active *and deferred active*?
 
 16. Disposable/ephimeral software ~ Lean JIT
 
+> This means that blueprints, courses and wikis are obsolte btw
+
 17. Semantics vs Ontology vs taxology 
 
-
+18. Allucinations vs Creativity
 
 #### Interesting Posts
 
@@ -1084,8 +1101,8 @@ The fwk: keep / stop / start.
 
 Ill be...
 
-* getting the [ULM-PPL](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#faq) somewhere in the world: [Aerolite 103](https://en.wikipedia.org/wiki/Aero-Works_Aerolite_103), cesnas, wait for me!
-* Tinkering with physical AI: cfd+fem [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), [Git-native mechanism engineering](https://jalcocert.github.io/JAlcocerT/visualizing-suspension-nvh/#pyvista) and what not
+* Getting the [ULM-PPL](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#faq) somewhere in the world: [Aerolite 103](https://en.wikipedia.org/wiki/Aero-Works_Aerolite_103), cesnas, wait for me!
+* Tinkering with physical AI: CFD+FEM [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), [Git-native mechanism engineering](https://jalcocert.github.io/JAlcocerT/visualizing-suspension-nvh/#pyvista) and what not
 * Doing energy solutions like [go-solar](https://github.com/JAlcocerT/poc/tree/main/go-solar)!
 
 > Agents need a current and desire state, physics provides the environment and git the trazability we need
@@ -1407,14 +1424,3 @@ graph LR
     style D fill:#f8d7da,stroke:#dc3545,stroke-width:1px
     style E fill:#fff3cd,stroke:#ffc107,stroke-width:1px
 ```
-
----
-
-## Related Posts
-
-Learn from related SaaS building and business posts:
-
-- [How are you selling? Webify (v0.1) Edition](https://jalcocert.github.io/JAlcocerT/using-stripe-with-flask/)
-- [We/Books so that you DIY](https://jalcocert.github.io/JAlcocerT/interesting-books-and-diy-offer/)
-- [CRM and No Code Tools for Business](https://jalcocert.github.io/JAlcocerT/no-code-tools-for-business/)
-- [Firebase Auth SDK. Social Login and email verification.](https://jalcocert.github.io/JAlcocerT/firebase-auth-101/)

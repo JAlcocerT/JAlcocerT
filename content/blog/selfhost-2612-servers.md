@@ -2,7 +2,7 @@
 title: "Just SelfHosted"
 date: 2026-12-20
 draft: false
-tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs"]
+tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs","Proton CLI 2 Desktop"]
 description: 'Selfhosting in the AI era.'
 url: 'selfhosting-and-servers-review'
 ---
@@ -13,8 +13,8 @@ Five (+) years with selfhosting...
 
 **Intro**
 
-* Why Im writting this post:
-* What Ive learnt with it:
+* Why Im writting this post: bc i wanted to put together technitium DNS into my cable modem, bring security to the homelab and hhtps/ssl/authentication to the energy points im capturing in my home automation DIY app
+* What Ive learnt with it: ive ended up creating a desktop rust app for battery and another for proton drive cli, consolidated 2026 PoCs into pwas
 
 https://www.youtube.com/@QuantumMakers
 
@@ -51,12 +51,14 @@ With chaos and things breaking all the time.
 
 The truth is that I have had such situations, but after the transition phase you arrive to stability.
 
-I coudldnt be happier with these daily drivers:
+I coudldnt be happier with **these daily drivers**:
 
 ```sh
 #wget -P ~/Applications https://github.com/imputnet/helium-linux/releases/download/0.5.7.1/Helium-0.5.7.1-x86_64.AppImage
 flatpak install flathub app.zen_browser.zen -y
 ```
+
+> Perplexity and commet (from W11 only on the desktop) had been interesting o try
 
 Cloudflare tunnels keep been great, but I was surprised by tailscale funnels for those very quick PoC that might require exposing some we/app or webhooks.
 
@@ -68,85 +70,17 @@ https://x.com/tom_doerr/status/1979894065400263086
 
 Concepts that surprised me:
 
-1. [File formats](https://github.com/JAlcocerT/Home-Lab/blob/main/file-format.md) matter and differ between OSs
+1. [File formats](https://github.com/JAlcocerT/Home-Lab/blob/main/file-format.md) matter and differ between OS's
 
 {{< callout type="warning" >}}
 You better mind your privacy and [op-sec in the homelab](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills)
 {{< /callout >}}
 
-Some ideas: `https://proton.me/support/aliases-mail` to use alternatives to `https://passwords.google.com/`
+Some ideas to consider: `https://proton.me/support/aliases-mail` or even sync gmail to proton, use alternatives to `https://passwords.google.com/`
 
 ```sh
 cd ./poc_webs_magnet/tree/master/.agents/skills
 ```
-
-
-### Networking
-
-* http://192.168.1.2:3034/hermesagent/pi-connectivity
-#http://192.168.1.2:3034/hermesagent/tr471-checks
-#http://192.168.1.2:3034/hermesagent/selfhosted-connectivity
-#http://192.168.1.2:3034/hermesagent/pi-connectivity
-#https://github.com/JAlcocerT/hermesagent/tree/tinker/hermesagent/pi-connectivity
-
-sqlite vs duck vs `https://github.com/facebook/rocksdb/` *which is the one that conduit uses*
-
-
-https://www.pragmaticengineer.com/
-
-https://github.com/rahilp/second-brain-cloudflare
-
-https://privacytools.io/trending/30d
-https://gitgem.org/
-https://www.bitdoze.com/self-hosted-apps-cloudflare-workers/#second-brain--723-
-https://www.bitdoze.com/deploy-emdash-cloudflare-workers/
-https://www.bitdoze.com/emdash-send-email/
-
-
-* https://selfhosted.show
-
-* `https://github.com/Pouzor/homelable`
-
-Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
-
-
-
-## DBs
-
-I really like services that operate without a db.
-
-If the architecture needs one, i like the portability of [sqlite](https://github.com/sqlite/sqlite), which is used inside many projects, like pocketbase or url shorteners.
-
-For OLAP workloads , you can have a look to duckdb
-
-
-
-### PaaS
-
-You have several options, like [Dokploy or Coolify](https://jalcocert.github.io/JAlcocerT/selfhosted-server-paas/#dokploy-vs-coolify) or [some alternatives](https://jalcocert.github.io/JAlcocerT/selfhosted-paas/#paas-alternatives)
-
-* https://github.com/gotempsh/temps
-
-> Self host your own Vercel
-
-What you get	Instead of paying for
-Git deployments + preview URLs	Vercel / Netlify / Railway ($20+/mo)
-Web analytics + funnels	PostHog / Plausible ($0-450/mo)
-Session replay	PostHog / FullStory ($0-2000/mo)
-Error tracking	Sentry ($26+/mo)
-Uptime monitoring	Better Uptime / Pingdom ($20+/mo)
-Managed Postgres/Redis/S3	AWS RDS / ElastiCache ($50+/mo)
-Transactional email + DKIM	Resend / SendGrid ($20-100/mo)
-Request logs + proxy	Cloudflare ($0-200/mo)
-Total with Temps	$0 (self-hosted)
-
-#### Package Management
-
-If you want to be the owner of the infra, you better know these.
-
-For debian based `apt` should be familiar.
-
-Now, you can also get away with **nala**.
 
 #### Monitoring
 
@@ -164,30 +98,6 @@ Security, OSTINT etc matters and these can help:
 
 2. For security monitoring, consider [these homelab hardening notes](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-bip/#homelab-hardening) and [skills](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills/security-audit/scripts)
 
-
-### Networking
-
-`https://networkingtoolbox.net/`
-
-
-https://github.com/henrygd/beszel/releases/tag/v0.21.0
-https://beszel.dev/guide/wifi
-
-### DNS
-
-I got some [public scripts to modify DNS programmatically](https://github.com/JAlcocerT/Home-Lab/tree/main/z-dns-scripts)
-
-I tried pihole, have a look to adguard and `https://github.com/0xERR0R/blocky`
-
-But technitium has been my go to recently, [some ppl](https://www.karthihegde.dev/posts/dns_tampering) have experienced their ISP messing up with their DNS
-
-* `https://selfh.st/survey/2026-results/`
-
-Some DNS just in case `https://hayahora.futbol/`
-
-
-
-#### Webs and Apps
 
 You can try these: [wp](https://github.com/JAlcocerT/Home-Lab/tree/main/wordpress), [ghost](https://github.com/JAlcocerT/Home-Lab/tree/main/ghost)...
 
@@ -210,7 +120,66 @@ And [glances](https://github.com/nicolargo/glances)
 
 Or your services & wifi
 
-### BackUps
+## Networking
+
+
+* http://192.168.1.2:3034/hermesagent/pi-connectivity
+#http://192.168.1.2:3034/hermesagent/tr471-checks
+#http://192.168.1.2:3034/hermesagent/selfhosted-connectivity
+#http://192.168.1.2:3034/hermesagent/pi-connectivity
+#https://github.com/JAlcocerT/hermesagent/tree/tinker/hermesagent/pi-connectivity
+
+sqlite vs duck vs `https://github.com/facebook/rocksdb/` *which is the one that conduit uses*
+
+
+`https://www.pragmaticengineer.com/`
+
+https://github.com/rahilp/second-brain-cloudflare
+
+https://privacytools.io/trending/30d
+https://gitgem.org/
+https://www.bitdoze.com/self-hosted-apps-cloudflare-workers/#second-brain--723-
+https://www.bitdoze.com/deploy-emdash-cloudflare-workers/
+https://www.bitdoze.com/emdash-send-email/
+
+
+* `https://selfhosted.show`
+
+* `https://github.com/Pouzor/homelable`
+
+Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
+
+
+`https://networkingtoolbox.net/`
+
+
+`https://github.com/henrygd/beszel/releases/tag/v0.21.0`
+`https://beszel.dev/guide/wifi`
+
+### DNS
+
+I got some [public scripts to modify DNS programmatically](https://github.com/JAlcocerT/Home-Lab/tree/main/z-dns-scripts)
+
+I tried pihole, have a look to adguard and `https://github.com/0xERR0R/blocky`
+
+But [technitium](https://fossengineer.com/selfhosting-technitium-dns/) has been my go to recently, [some ppl](https://www.karthihegde.dev/posts/dns_tampering) have experienced their ISP messing up with their DNS
+
+* `https://selfh.st/survey/2026-results/`
+
+Some DNS just in case that there is `https://hayahora.futbol/`, you can try [XDP](https://xdp.es/about) via DoT
+
+```sh
+nano /etc/systemd/resolved.conf
+# [Resolve]
+# DNS=85.208.114.51#dns.xdp.es 2a0e:97c0:c40::51#dns.xdp.es
+# DNSOverTLS=yes
+# DNSSEC=allow-downgrade
+```
+
+### Back-Ups
+
+Ive built on [top of proton cli a RUST desktop app](#protoncli-x-rust) to finally have one solution that is good enough to sync and see all online files.
+
 
 #### Your Videos and Media
 
@@ -225,34 +194,31 @@ You will probably enjoy these for watching and sharing with your friends:
 
 In the end P2P is a pretty amazing distributed backup tool!
 
+For media: `https://selfh.st/apps/?tag=Photos`
+
+* https://github.com/paulomarques742/imago
+* https://imago.742studio.eu/
+
+* `https://foldergram.github.io/`
+
+```sh
+git clone /JalcocerT/foldergram
+```
+
+> Point it at your folders, browse everything through a fast feed-style interface. No cloud, no accounts — just your files and SQLite.
+
+* https://github.com/open-noodle/gallery a fork of immich :)
+
+> Some time back i [tried immich](https://fossengineer.com/selfhosting-immich/) but i didnt like that my folder order is not respected and also neither need the [heavy face recognition](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-oct-2025/#files-files-files) feature that i dont care about
+
+High performance self-hosted photo and video management solution.
+
 ### Home Automation / IoT
 
+After storing Shelly and TRV valve for few weeks, the sqlite has grown its records quite a lot.
 
-### Local AI
+Its now passing the 10M records and 3GB
 
-I was too strict in the beginning with just use local LLMs:
-
-{{< cards cols="2" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/ollama" title="Ollama 🐋 ↗" >}}
-{{< /cards >}}
-
-Now I dont care much if OpenAI knows what am I vibe coding.
-
-Pragmatism some may call it.
-
-* https://arena.ai/leaderboard
-* https://artificialanalysis.ai/models
-
-Im not sure about the moat of the labs, beyond being first to general AI
-
-### Local Dev Tools
-
-
-
-{{< cards cols="2" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/it-tools" title="IT-Tools | Docker Config 🐋 ↗" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/omni-tools" title="Omni-Tools Docker Config 🐋 ↗" >}}
-{{< /cards >}}
 
 ### Auth
 
@@ -294,28 +260,12 @@ cd ./home-lab/traefik
 http challenge will require portforwarding if you are behind a NAT, but **with DNS Challenge we are good to go!**
 {{< /callout >}}
 
-
-
-### Connectivity
-
-Not just speed-tests, and DNS, but...
-
-* https://github.com/JAlcocerT/hermesagent/tree/tinker/hermesagent/pi-connectivity
-
-You can assess speed test [by the avg yt upload time](https://jalcocert.github.io/JAlcocerT/tplink-archer-mr200-router-review/#youtube-upload) or with proper [connectivity tests](https://jalcocert.github.io/JAlcocerT/selfhosted-connectivity/)
-
-Connectivity between people, aka, [communication](https://jalcocert.github.io/JAlcocerT/communication-management/#conclusions):
-
-{{< cards cols="1" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/matrix" title="Matrix Conduit  🐋 ↗" >}}
-  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/lemmy" title="Lemmy Forum 🐋 ↗" >}}
-{{< /cards >}}
-
 #### VPNs
 
 You can help [easily a wireguard server](https://jalcocert.github.io/JAlcocerT/travel-router-gl-mt3000-review/#vps-to-deploy-a-wireguard-server), specially around wg-easy
 
-* https://cloud.digitalocean.com/droplets/
+* `https://cloud.digitalocean.com/droplets/`
+
 ![Digital Ocean Droplet VPS](/blog_img/selfh/DO-Amsterdam.png)
 
 {{< cards cols="2" >}}
@@ -327,9 +277,7 @@ Or you can just use some vpn service that handles the server, like `https://acco
 
 > On top of that, you have: `https://github.com/WGDashboard/WGDashboard`
 
-
-If
-For travel: *Dawarich, Trek, GeoPulse, Wanderer, Reitti...*
+If For travel: *Dawarich, Trek, GeoPulse, Wanderer, Reitti...*
 
 {{< cards cols="2" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/uptime-kuma" title="AdventureLog | Docker Config 🐋 ↗" >}}
@@ -341,6 +289,79 @@ The [wanderer mobile app](https://github.com/open-wanderer/wanderer/releases/tag
 ![Wanderer supports creating routes and GPX](/blog_img/selfh/umbrel-os/wanderer-gpx.png)
 
 
+### PWAs
+
+These have been the **tech surprise** of the year.
+
+Examples of my favourite: *Spliit, betaflight, files.md, [snapdrop](https://github.com/SnapDrop/snapdrop)/[pairdrop](https://github.com/schlagmichdoch/PairDrop), [vert](https://fossengineer.com/selfhosting-vert-local-file-converter/#what-is-vert), compress.lol which [i forked](https://github.com/JAlcocerT/compress.lol) when talking about [WASM](https://jalcocert.github.io/JAlcocerT/wasm/)...*
+
+I really like services that operate without a db.
+
+If the architecture needs one, i like the portability of [sqlite](https://github.com/sqlite/sqlite), which is used inside many projects, like pocketbase or url shorteners.
+
+For OLAP workloads , you can have a look to duckdb
+
+
+PWAs can even make the gopro telemetry process work not only at desktop, but fully in the browser with ffmpeg as [seen here](https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/)
+
+[Ppl are doing cool things around threejs](https://www.youtube.com/watch?v=NH2pyPoNbG8), so ive leveled up the mbsd app.
+
+#### PWAs Ive ship
+
+The structure is simple and you can use them offline in the desktop: [WASM](https://jalcocert.github.io/JAlcocerT/wasm/) & [pyodide](https://jalcocert.github.io/JAlcocerT/from-python-to-flutter/#what-it-is-pyodide) helped a ton
+
+{{< filetree/container >}}
+  {{< filetree/folder name="config" >}}
+    {{< filetree/file name="acme.json" >}}
+    {{< filetree/file name="config.yml - Automatically created" >}}
+    {{< filetree/file name="traefik.yml" >}}
+    {{< /filetree/folder >}}
+  {{< filetree/file name="docker-compose.x300.yaml" >}}
+  {{< filetree/file name=".env" >}}
+  {{< filetree/file name="cf-token" >}}
+{{< /filetree/container >}}
+
+1. Since a few years, ive been messing around [racing and data overlay](https://jalcocert.github.io/JAlcocerT/blog/tinker-racing/), put together some single point mass GD in an attemp to [get the optimal racing line](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#pwa---gopro-telemetry-extractor), the last time [here](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#go-pro-telemetry-overlay)
+
+> here is sth more: `https://gopro-telemetry-overlay.pages.dev`
+
+```sh
+cd ./optimum-path/overlay-pwa
+make dev #make deploy
+# npm cache clean --force
+
+#npx wrangler pages deployment list 
+#npx wrangler pages deploy dist
+
+npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
+```
+
+<!-- https://youtu.be/1l7Q3Ul4Yh0 -->
+
+{{< youtube "1l7Q3Ul4Yh0" >}}
+
+> This one superseeds apexsim: 
+
+GoPro Telemetry extractor``
+
+GoPro Lap Optimization `https://www.jalcocertech.com/tools/optimum-lap-calculator/`
+
+2. Around Write / blog [tools](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#tools): *margin CMS / field notes CMS*
+
+3. Speech Sparring,*which superseeded my workflow using `https://app.fireflies.ai/perks`* around [TTS/STT](https://jalcocert.github.io/JAlcocerT/py-vacations/#poc-trip-x-adk)
+
+4. Motor/bike simulator with 9-DOF in a regular web page, for which Pyodide and threeJs helped a ton :)
+
+> and one for an exo-car: https://app.multibodysystemsdynamics.com/drive
+
+6. Around SAHP, HVAC...Heat pump calculator / Energy / Go Solar at `https://www.jalcocertech.com/tools/heat-pump-calculator/`
+
+6. sun rays, osm mountains, buildings and house layouts
+7. Around [Trip Planner](https://jalcocert.github.io/JAlcocerT/py-vacations/#poc-trip-x-adk)
+
+8. Around [FPV KPIs](https://jalcocert.github.io/JAlcocerT/engineering-102/#fpv-kpis) 
+
+9. Prep [ppl/ulm theory](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#preparing-the-practical)
 
 
 ---
@@ -350,8 +371,6 @@ The [wanderer mobile app](https://github.com/open-wanderer/wanderer/releases/tag
 BLDC pump
 
 vs stepper/servos (brushed) like the sg90
-
-
 
 https://levels.io/
 
@@ -394,21 +413,18 @@ xychart
 ```
 
 {{< hextra/feature-grid >}}
- 
   {{< hextra/feature-card
     title="Pi's are cool"
     subtitle="Single Board Computers and IoT Stuff"
     style="background: radial-gradient(ellipse at 50% 80%,rgba(221,210,59,0.15),hsla(0,0%,100%,0));"
     link="https://jalcocert.github.io/RPi/"
   >}}
-
   {{< hextra/feature-card
     title="How could I miss AI?"
     subtitle="If this is what I do for free. Imagine..."
     style="background: radial-gradient(ellipse at 50% 80%,rgba(142,53,74,0.15),hsla(0,0%,50%,0));"
     link="https://www.jalcocertech.com"
   >}}
-
     {{< hextra/feature-card
     title="Who said Web-3?"
     subtitle="Code is Law."
@@ -417,66 +433,50 @@ xychart
   >}}
 {{< /hextra/feature-grid >}}
 
-### Start Services
+### Tech Talks
 
-A typical one is the DNS service
+Using [these **brand assets**](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
 
-You can also create your own, for example: *so that your battery wont charge over 80% to preserve its lifespan*
 
 ---
 
 ## FAQ
 
-### PWAs
+Not just speed-tests, and DNS, but...
 
-These has been the tech surprise of the year.
+{{% details title="Connectivity... 🤯" closed="true" %}}
 
-Examples: *Spliit, betaflight, files.md, [snapdrop](https://github.com/SnapDrop/snapdrop)/[pairdrop](https://github.com/schlagmichdoch/PairDrop), [vert](https://fossengineer.com/selfhosting-vert-local-file-converter/#what-is-vert), compress.lol which [i forked](https://github.com/JAlcocerT/compress.lol) when talking about [WASM](https://jalcocert.github.io/JAlcocerT/wasm/)...*
+* https://github.com/JAlcocerT/hermesagent/tree/tinker/hermesagent/pi-connectivity
 
-PWAs can even make the gopro telemetry fully in the browser with ffmpeg: https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/
+You can assess speed test [by the avg yt upload time](https://jalcocert.github.io/JAlcocerT/tplink-archer-mr200-router-review/#youtube-upload) or with proper [connectivity tests](https://jalcocert.github.io/JAlcocerT/selfhosted-connectivity/)
 
-[Ppl are doing cool things around threejs](https://www.youtube.com/watch?v=NH2pyPoNbG8), so ive leveled up the mbsd app.
+Connectivity between people, aka, [communication](https://jalcocert.github.io/JAlcocerT/communication-management/#conclusions):
 
-#### PWAs Ive ship
+{{% /details %}}
 
+**Local AI?**
 
-{{< filetree/container >}}
-  {{< filetree/folder name="config" >}}
-    {{< filetree/file name="acme.json" >}}
-    {{< filetree/file name="config.yml - Automatically created" >}}
-    {{< filetree/file name="traefik.yml" >}}
-    {{< /filetree/folder >}}
-  {{< filetree/file name="docker-compose.x300.yaml" >}}
-  {{< filetree/file name=".env" >}}
-  {{< filetree/file name="cf-token" >}}
-{{< /filetree/container >}}
+I was too strict in the beginning with just use local LLMs:
 
-1. https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#pwa---gopro-telemetry-extractor
+{{< cards cols="2" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/ollama" title="Ollama 🐋 ↗" >}}
+{{< /cards >}}
 
-here is sth more: `https://gopro-telemetry-overlay.pages.dev`
+Now I dont care much if OpenAI knows what am I vibe coding.
 
-```sh
-cd ./optimum-path/overlay-pwa
-make dev #make deploy
-# npm cache clean --force
+Pragmatism some may call it.
 
-#npx wrangler pages deployment list 
-#npx wrangler pages deploy dist
+* https://arena.ai/leaderboard
+* https://artificialanalysis.ai/models
 
-npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
-```
+Im not sure about the moat of the labs, beyond being first to general AI
 
-<!-- https://youtu.be/1l7Q3Ul4Yh0 -->
+**Local Dev Tools?**
 
-{{< youtube "1l7Q3Ul4Yh0" >}}
-
-2. Write / blog: *margin CMS, field notes CMS*
-
-3. Speech Sparring
-
-4. Motor/bike simulator with 9-DOF in a regular web page, for which Pyodide and threeJs helped a ton :)
-
-> https://app.multibodysystemsdynamics.com/drive
+{{< cards cols="2" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/it-tools" title="IT-Tools | Docker Config 🐋 ↗" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/omni-tools" title="Omni-Tools Docker Config 🐋 ↗" >}}
+{{< /cards >}}
 
 ### Learnings with HomeLab
 
@@ -504,8 +504,11 @@ Wondering which [OS to get started](https://jalcocert.github.io/JAlcocerT/selfho
 
 Id leave ZorinOS/[Omarchy](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#omarchy) for daily driver, as some people are concerned that ubuntu is bringing too many Ai features, you can also consider [linux mint](https://www.linuxmint.com/)
 
-To buckup your code, I was wondering with: some custom scripts, [git-sync](https://github.com/AkashRajpurohit/git-sync)...but you can do it with a local Forgejo
+To backup your code, I was wondering with: some custom scripts, [git-sync](https://github.com/AkashRajpurohit/git-sync)...but you can do it with a local Forgejo and some script
 
+* [2611]
+
+* [2610]
 
 * [2609]
 
@@ -515,11 +518,19 @@ To buckup your code, I was wondering with: some custom scripts, [git-sync](https
 MQTT vs Zigbee vs WIFi
 {{< /callout >}}
 
+* [2607]
+
 * [2606]
 
 {{< callout type="info" >}}
 TCP is while UDP...
 {{< /callout >}}
+
+* [2605]
+
+* [2604]
+
+* [2603]
 
 * [2602](https://jalcocert.github.io/JAlcocerT/image-backup-tools/): setting [CF Zero Trust country access](https://jalcocert.github.io/JAlcocerT/image-backup-tools/#cf-waf-vs-zero-trust-access) and comparing it with CF WAF
 
@@ -552,13 +563,22 @@ Take [seriously your homelab security](https://jalcocert.github.io/JAlcocerT/hom
 
 > If you dont, you might get strange ads within Umami web analytics UI :)
 
+### Configuring an OS
 
-### Tech Talk
+Will next year the **year of linux**?
 
-Using [these brand assets](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
+I dont know, but for homelabs seems like a good choice
 
+Recently I was doubting if upgrading my [x13](https://jalcocert.github.io/JAlcocerT/laptop-lenovo-thinkpad-x13-benchmark/#battery-life) and i avoided macbooks and went with a very nice Dell just to play around with Omarchy
 
-## Configuring an OS
+> As this is going fast, ppl seem to have managed to get omarchy to work in M1/2/3 sillicon :) 
+
+In the meantime, ive added [battery optimization](https://github.com/JAlcocerT/battery-rust) goodies
+
+```sh
+cd ~/Desktop/battery-rust && ./target/release/battery-rust
+#sudo apt install ~/Desktop/battery-rust/target/debian/battery-rust_0.1.0-1_amd64.deb
+```
 
 Get a nice browser like: [zen](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/#new-software), helium,...
 
@@ -581,7 +601,51 @@ docker system prune --all --volumes #release space from old containers
 #docker system prune --all --volumes #just clean all...
 ```
 
-## Self-Hosting Infrastructure
+#### Start Services
+
+A typical one is the DNS service
+
+You can also create your own, for example: *so that [your battery](#configuring-an-os) wont charge over 80% to preserve its lifespan*
+
+#### Package Management
+
+If you want to be the owner of the infra, you better know these.
+
+For debian based `apt` should be familiar.
+
+Now, you can also get away with **nala**.
+
+### Self-Hosting Infrastructure
+
+{{% details title="PaaS... 🤯" closed="true" %}}
+
+You have several options, like [Dokploy or Coolify](https://jalcocert.github.io/JAlcocerT/selfhosted-server-paas/#dokploy-vs-coolify) or [some alternatives](https://jalcocert.github.io/JAlcocerT/selfhosted-paas/#paas-alternatives)
+
+* https://github.com/gotempsh/temps
+
+> Self host your own Vercel
+
+What you get	Instead of paying for
+Git deployments + preview URLs	Vercel / Netlify / Railway ($20+/mo)
+Web analytics + funnels	PostHog / Plausible ($0-450/mo)
+Session replay	PostHog / FullStory ($0-2000/mo)
+Error tracking	Sentry ($26+/mo)
+Uptime monitoring	Better Uptime / Pingdom ($20+/mo)
+Managed Postgres/Redis/S3	AWS RDS / ElastiCache ($50+/mo)
+Transactional email + DKIM	Resend / SendGrid ($20-100/mo)
+Request logs + proxy	Cloudflare ($0-200/mo)
+Total with Temps	$0 (self-hosted)
+
+{{% /details %}}
+
+
+<!-- 
+https://www.youtube.com/watch?v=5JfPzvcm0E8 
+-->
+
+<!-- {{< youtube "5JfPzvcm0E8" >}} -->
+
+[Eigenvalues](https://www.youtube.com/watch?v=05QDX1xBpTE)
 
 
 {{% details title="Nextcloud, Pangolin... 🤯" closed="true" %}}
@@ -602,10 +666,9 @@ Pangolin — `fosrl/pangolin` (AGPL-3 + Fossorial Commercial)
 
 **Workaround:** Rootless Podman / locked-down Kubernetes can't grant `SYS_MODULE`. Load WireGuard kernel module on the host first (`modprobe wireguard`), then `SYS_MODULE` can be dropped from the compose.
 
-
 {{% /details %}}
 
-
+## Outro
 
 ### How many users can a Pi4 2GB handle
 
@@ -626,37 +689,26 @@ I compared [clouds](https://jalcocert.github.io/Linux/docs/linux__cloud/cloud/#o
 
 ### ProtonCLI x Rust
 
-The OSS file syncs clients are far from perfect.
+The OSS [file syncs](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#files-sync) clients are far from perfect.
 
-How about [taking this](https://proton.me/blog/proton-drive-cli) and making a desktop that doesnt is cool?
+I tested in summer the [proton-drive](https://proton.me/support/drive-cli) CLI here, but i wanted something more.
 
-* https://github.com/ProtonDriveApps/sdk
+How about [taking this proton drive cli](https://proton.me/blog/proton-drive-cli) and making a desktop that doesnt s***?
+
+* `https://github.com/ProtonDriveApps/sdk`
 
 You have:
 
 > How about doing the same for Nextcloud?
 
-### Some Photos
+> > Yep, better than nc native linux `nati.ve`
 
-For media: `https://selfh.st/apps/?tag=Photos`
-
-* https://github.com/paulomarques742/imago
-* https://imago.742studio.eu/
-
-* `https://foldergram.github.io/`
+I put together [this](https://github.com/JAlcocerT/proton-drive-desktop)
 
 ```sh
-git clone /JalcocerT/foldergram
+#cd ~/Desktop/proton-cli-to-desktop
+make install-deb
 ```
-
-> Point it at your folders, browse everything through a fast feed-style interface. No cloud, no accounts — just your files and SQLite.
-
-* https://github.com/open-noodle/gallery a fork of immich :)
-
-> Some time back i [tried immich](https://fossengineer.com/selfhosting-immich/) but i didnt like that my folder order is not respected and also neither need the [heavy face recognition](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-oct-2025/#files-files-files) feature that i dont care about
-
-High performance self-hosted photo and video management solution.
-
 
 ### Too much energy Points
 
@@ -668,11 +720,17 @@ Since the trv gen1 and the shelly were installed, the data has grown exponential
 Im impressed that the zigbee T/H sensor i put during summer with a clock battery is still ~100%
 {{< /callout >}}
 
-will monitor how the x3AA for gen1 and x2 AA go, in theory, specs say they last 1year, i guess depending on how much you cycle the internal motor
+will monitor how the x3 AA for gen1 and x2 AA go, in theory, specs say they last 1year, i guess depending on how much you cycle the internal motor
 
 {{< callout type="info" >}}
 If you are wondering why this is so much efficient than wifi, despite being in the same 2.4ghz freq, is probably due to modulation and that we dont need tha tmuch to send few bytes of info
 {{< /callout >}}
+
+1. A Spanish estufa took ~360w *which is few fridge days, considering mine does 0.58kwh or 0.47kwh of a fridge, aka ~20w avg* or...with 3 estufas is the ~ heating 1kw avg I was using in PL
+
+> With a heat pump, with a COP x4 would be giving such return 
+
+2. 
 
 #### Serverless
 
@@ -715,6 +773,10 @@ Who would have thought that you can use GHA to send automatical emails for peopl
 
 With a cool template and API based.
 
+{{< callout type="info" >}}
+If you understand serverless as no back n forth required to get things done...
+{{< /callout >}}
+
 4. Creating invoices with `.json` via [the serverless SPA](https://github.com/JAlcocerT/serverless-invoices).
 
 Which I deployed last year to `https://serverless-invoices.pages.dev/invoices?lang=en` 
@@ -723,15 +785,17 @@ At this [post](https://jalcocert.github.io/JAlcocerT/csr-and-js/#csr-examples).
 
 It just keeps working with the power of CSR under the hood.
 
-5. Betaflight pwa is just amazing and it works offline too
+5. Betaflight pwa is just amazing *and discovering that PWAs can work offline has been inspiring*
 
-6. Getting GoPro Telemetry embedded in a video via PWA is also amazing
+6. Getting GoPro Telemetry embedded in a video via PWA & processed in your browser is also amazing
+
+> Getting the optimum lap also calculated from your go pro's GPS, even more: `https://www.jalcocertech.com/tools/optimum-lap-calculator/`
 
 7. Last but not least, its crazy that we can have a real time **bike simulator** that can run in your browser, with the full physics and with nice graphs **thanks to [ThreeJS](https://threejs.org/)**
 
 * https://app.multibodysystemsdynamics.com/drive?ramp=2.0&rack=30&bias=60&frame=baseline
 * bike improved from [here](https://github.com/JAlcocerT/mbsd/tree/master/bike-real-time-simulator/ride-studio) to be part of the mbsd pwa
-* go-solar with aerothermia, [ICE simulations](https://github.com/JAlcocerT/mbsd/blob/master/z-fluid-mechanics/dinamica-gases-py.md) with vibrations and combustion embeded...
+* Go-solar with aerothermia, [ICE simulations](https://github.com/JAlcocerT/mbsd/blob/master/z-fluid-mechanics/dinamica-gases-py.md) with vibrations and combustion embeded...
 
 > Airshaper is inspiring with web CFD: `https://app.airshaper.com/simulations/cessna-public-3d-m-9f758c` https://airshaper.com/sample-simulations includes a [cesna](https://www.youtube.com/watch?v=bA7DjB_eq8Q) plane!
 
@@ -751,4 +815,5 @@ I kept enjoying termix and since recently, also tmux, *ghostty and...[**herdr**]
 
 ```sh
 sudo apt update && sudo apt install tmux -y
+#git clone git@gitlab.com:fossengineer1/fossengineerpapermod.git ~/Desktop/fossengineerpapermod
 ```

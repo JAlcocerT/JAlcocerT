@@ -15,9 +15,11 @@ Shipping is [the foundation](https://www.seangoedecke.com/shipping-is-the-founda
 **Intro**
 
 * WHY Im writting this post: *Bc ive taken the PHF fwk, PIOs concepts to [go from inbound reactive fwk to an outbound generative one](#a-change-of-mindset)*
-* What [Ive learnt](#conclusions) with it: **
+* What [Ive learnt](#conclusions) with it: *To stop thinking in hows, moving to whys to avoid leaving intelligence on the table*
 
-It turns out that Ive been doing **these errors**: DFY with extremely slow price for wrong prospects that ended up in -100% NRR + automatic problem solving via SaaS for B2C that are never aware that the solution exists, or B2B equivalent when they dont have the problem.
+It turns out that Ive been doing **these errors**:
+
+*DFY with extremely slow price for wrong prospects that ended up in -100% NRR + automatic problem solving via SaaS for B2C that are never aware that the solution exists, or B2B equivalent when they dont have the problem.*
 
 Bc as I understand it **now**:
 
@@ -218,7 +220,6 @@ McKinsey’s framework Three Horizons of Growth, and it focuses on managing inno
 BCG Growth-Share Matrix (Cash Cows, Stars, Dogs, Question Marks) is ~ PLC.
 
 ![Porsche design](/blog_img/outro/porsche.png)
-
 
 ---
 
@@ -497,19 +498,25 @@ Practical Electronics for Inventors, Fourth Edition is a nice book
 
 #### mbsd
 
+OSS multibody framework to power git native mechanism design!
+
+yea!!
+
 * https://multibodysystemsdynamics.com/tools/camber-gain-roll-centre-calculator/
 
 You should know whats coming...
 
-Just in case if you missed it, i was making single point mass lap optimization earlier this year
+Just in case if you missed it, i was making [single point mass lap optimization](https://jalcocert.github.io/JAlcocerT/kart-optimum-path/#the-mass-point-model--gradient-based-optimization) earlier [this year](https://jalcocert.github.io/JAlcocerT/kart-optimum-path/#the-results)
 
-now i got an oss mbsd framework to play around
+now i got an oss mbsd framework to play around:
 
 > `https://github.com/JAlcocerT/multi-body` which is also at `https://hub.xerj.org/corpus/jalcocert--mbsd-core`
 
-Oh...and i havent forgot about beam theory nor FEM
+Oh...and i havent forgot about beam theory nor [FEM](https://jalcocert.github.io/JAlcocerT/fem/) as part of the ,virtual' environment that allow for infinite trial and error to [sth similar to reality](https://jalcocert.github.io/JAlcocerT/fem/#the-rigid-body-assumption-and-when-it-breaks) and far from [toy models](https://jalcocert.github.io/JAlcocerT/calculus-101/#helping-others)
 
 See where this is going?
+
+[Self-optimizing design loop](https://jalcocert.github.io/JAlcocerT/fem/#conclusions)? :)
 <!-- 
 https://youtube.com/shorts/s-dV6CwVYxc -->
 
@@ -517,7 +524,7 @@ https://youtube.com/shorts/s-dV6CwVYxc -->
 
 
 {{< callout type="info" >}}
-PyVision have been a great discovery
+PyVision and casAdi have been great discoveries
 {{< /callout >}}
 
 #### tts and stt
@@ -592,12 +599,8 @@ For example for [**email outbound** and enrichment](https://github.com/JAlcocerT
 
 But why not: smartlead, cf web analytics, or any of these web analytics tools, posthog...and [what now for any saas](https://github.com/JAlcocerT/slubne-chwile-y26/blob/master/z-integrations.md), [inbound lead capture](https://github.com/JAlcocerT/poc_webs_magnet/blob/master/z-lead-capture.md)...
 
-```env
-
-```
-
 {{< callout type="info" >}}
-YOu guesses it, I use these for PIO's
+You guessed it, I use these for PIO's
 {{< /callout >}}
 
 #### Lovely CI/CD
@@ -724,8 +727,6 @@ Who said Features to superseed Wordpress?
 
 > `https://github.com/manuelernestog/astropod`
 
-
-
 ### Slubne PoC
 
 Expiry reminders versus marketing DRIP
@@ -761,6 +762,8 @@ site:jalcocert.github.io
   {{< card link="https://github.com/JAlcocerT/Home-Lab" title="Web-checks 🐋↗" >}}
 {{< /cards >}}
 
+You can try with:
+
 {{< hextra/feature-grid >}}
 
 {{< hextra/feature-card
@@ -784,10 +787,14 @@ site:jalcocert.github.io
 
 {{< /hextra/feature-grid >}}
 
+Or with:
+
 {{< cards cols="3" >}}
   {{< card link="https://search.google.com/search-console/" title="Google Search Console" >}}
   {{< card link="https://trends.google.es/trends/" title="Bing Console" >}}  
 {{< /cards >}}
+
+To see whats trendy:
 
 {{< cards cols="3" >}}
   {{< card link="https://trends.google.es/trends/" title="Google Trends" >}}  
@@ -806,13 +813,6 @@ You can have it for free: `https://github.com/domainaware/checkdmarc` and `https
 ```sh
 dig +short TXT google._domainkey.getleadarchitect.com
 ```
-
-
-{{< details title="Made the DNS setup also for getslubnechwile 📌" closed="true" >}}
-
-
-
-{{< /details >}}
 
 ---
 

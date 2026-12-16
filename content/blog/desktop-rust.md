@@ -136,11 +136,15 @@ make build-rust
 
 Captures go to `~/Pictures/Tello-Rust/`.
 
-The optimized Linux binary is 8.7 MB. Builds, tests, strict linting, and launch smoke-test pass.
+The optimized Linux binary is 8.7 MB. 
+
+Builds, tests, strict linting, and launch smoke-test pass.
 
 It has not yet been flight-tested.
 
-Control and video use separate paths: commands use UDP 8889, while video uses UDP 11111 plus FFmpeg. So flying can work while decoding fails.
+Control and video use separate paths: commands use UDP 8889, while video uses UDP 11111 plus FFmpeg. 
+
+So flying can work while decoding fails.
 
 I rebuilt the app with:
 
@@ -229,7 +233,9 @@ Difficulty estimate:
 
 So yes: the disabled FACE DETECTION button could absolutely become functional while keeping the entire application native and local.
 
-We established that Rust face detection is feasible: sample decoded video at 3–5 FPS, detect in a background worker, emit rectangles through Tauri, and overlay them in Vue. No implementation was requested; the task is complete.
+We established that Rust face detection is feasible: sample decoded video at 3–5 FPS, detect in a background worker, emit rectangles through Tauri, and overlay them in Vue. 
+
+No implementation was requested; the task is complete.
 
 For lightweight Rust face detection, I would not use the note’s OpenCV → YuNet route.
 

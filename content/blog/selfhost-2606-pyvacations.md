@@ -104,8 +104,7 @@ The same one that can plan your trip, can also plan your home battery energy log
   {{< card link="https://github.com/JAlcocerT/Docker/tree/main/Dev/Python_apps/Python_Streamlit" title="Python Streamlit App Docker Config 🐋 ↗" >}}
 {{< /cards >}}
 
-
-### Potential Additions
+Potential Additions?
 
 Home Data: Airbnb Listing with Smithery and MCP
 

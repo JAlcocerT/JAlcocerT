@@ -463,4 +463,4 @@ To pair it was as simple as: `Fn+1`
 
 Couldnt resist to add this to omarchy:
 
-* https://github.com/JAlcocerT/omarchy-pomodoro
+* `https://github.com/JAlcocerT/omarchy-pomodoro`

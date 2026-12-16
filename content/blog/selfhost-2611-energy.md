@@ -349,7 +349,7 @@ But the actual consumption pattern (TIME matters!)
 
 2. Think about plan B's: batteries are a thing and having the CM and homelab with [the bluetti as USP](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) is a nice first step to avoid micro-cuts and keep with your WFH setup without interruptions
 
-> When the `18Ah=288Wh` are short for your 3/4kwh daily consumption, you can think about some battery+micro-inverters to which you can plug and play some solar panels
+> When the `18Ah=288Wh` are short for your 3/4kwh daily consumption, you can think about some battery+ micro-inverters to which you can plug and play some solar panels
 
 3. Gain awareness of other energies that you are using at home, like [heating water for radiators](#sonoff-trvzb) in winter, for which you can make some automations around devices like the Sonoff `https://www.zigbee2mqtt.io/devices/TRVZB.html`
 
@@ -445,16 +445,20 @@ I can imagine thats sth you can avoid with a VPS and wgeasy.
 
 Also used this chance to improve the DNS setup:
 
-* https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns
+* `https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns`
 
 
 #### x DNS
 
-Technitium x [Unbound](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#unbound-dns) has been interesting in the dell and omarchy.
+Technitium x [Unbound](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#unbound-dns) has been interesting in the dell xps9350 and omarchy.
+
+{{< callout type="info" >}}
+This laptop consumes idle 5w!
+{{< /callout >}}
 
 Ive been wondering to bring the setup to the homelab and use it from the router from each device at home.
 
-Ive tested for few weeks first withing Omarchy, asking codex to add to blacklist strange DNS queries programmaticaly
+Ive tested for few weeks first within Omarchy, asking codex to add to blacklist strange DNS queries programmaticaly
 
 
 ---
@@ -472,14 +476,6 @@ Ive tested for few weeks first withing Omarchy, asking codex to add to blacklist
 
 2.  RPi [weather station](https://www.youtube.com/watch?v=5JfPzvcm0E8)
 
-<!-- 
-https://www.youtube.com/watch?v=5JfPzvcm0E8 
--->
-
-<!-- {{< youtube "5JfPzvcm0E8" >}} -->
-
-
-[Eigenvalues](https://www.youtube.com/watch?v=05QDX1xBpTE)
 
 ### Interesting Edge Tools
 
