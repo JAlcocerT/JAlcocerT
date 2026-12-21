@@ -653,7 +653,7 @@ What are you getting for the extra money?
 - Potentially better heating efficiency.
 
 {{< callout type="info" >}}
-[Think of **UART**](https://jalcocert.github.io/JAlcocerT/aerospace-101/#what-it-is-uart) as the mechanism for transmitting bytes, and **Modbus** as a language defining what those bytes mean.
+[Think of **UART**](https://jalcocert.github.io/JAlcocerT/aerospace-101/#what-it-is-uart) as the mechanism for transmitting bytes, and **Modbus** as a language defining what those bytes mean. See [canbus](https://jalcocert.github.io/JAlcocerT/electr-diode/#canbus-vs-others)
 {{< /callout >}}
 
 Technology	Purpose

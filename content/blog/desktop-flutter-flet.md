@@ -253,7 +253,7 @@ flutter run -d linux
 
 ### Flutter x GoPro HUD
 
-I was trying GoPros overlay for long
+I was trying GoPros overlays in search of an [optimal racing lines](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/) for [a long time](https://jalcocert.github.io/JAlcocerT/gopro-telemetry-desktop-with-go/)
 
 ```sh
 #git clone https://github.com/JAlcocerT/Py_RouteTracker
@@ -278,10 +278,11 @@ But somehow my friend could not run it on W11
 
 I did not debug much tbh
 
-But just wondering if flutter would make this easier
+But just wondering if flutter would make this easier as is cross-platform (?)
+
+Or maybe...i dont even need desktop and can be done via PWA.
 
 ---
-
 
 ## Conclusions
 

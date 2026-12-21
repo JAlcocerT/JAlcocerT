@@ -13,8 +13,8 @@ Five (+) years with selfhosting...
 
 **Intro**
 
-* Why Im writting this post: bc i wanted to put together technitium DNS into my cable modem, bring security to the homelab and hhtps/ssl/authentication to the energy points im capturing in my home automation DIY app
-* What Ive learnt with it: ive ended up creating a desktop rust app for battery and another for proton drive cli, consolidated 2026 PoCs into pwas
+* Why Im writting this post: *bc i wanted to put together technitium DNS into my cable modem, bring security to the homelab and hhtps/ssl/authentication to the energy points im capturing in my home automation DIY app*
+* What Ive learnt with it: *ive ended up creating a desktop rust app for battery and another for proton drive cli, consolidated 2026 PoCs into pwas*
 
 https://www.youtube.com/@QuantumMakers
 
@@ -158,6 +158,8 @@ Self-hosted homelab infrastructure visualizer — interactive network diagram wi
 
 ### DNS
 
+When sth fails at your homelab, [start looking at DNS](https://fossengineer.com/dns-domain-ops/).
+
 I got some [public scripts to modify DNS programmatically](https://github.com/JAlcocerT/Home-Lab/tree/main/z-dns-scripts)
 
 I tried pihole, have a look to adguard and `https://github.com/0xERR0R/blocky`
@@ -166,7 +168,14 @@ But [technitium](https://fossengineer.com/selfhosting-technitium-dns/) has been 
 
 * `https://selfh.st/survey/2026-results/`
 
-Some DNS just in case that there is `https://hayahora.futbol/`, you can try [XDP](https://xdp.es/about) via DoT
+Some DNS just in case that there is `https://hayahora.futbol/`, you can try [XDP](https://xdp.es/about) 
+
+
+{{< callout type="warning" >}}
+Forcing [XDP via DoT](https://fossengineer.com/xdp-dns-linux/) allow to see all my sites under cf, with just regular DNS over UDP most of them. Just that when using the laptop under another CM without DoT was blocking my internet
+{{< /callout >}}
+
+Needed to comment out:
 
 ```sh
 nano /etc/systemd/resolved.conf
@@ -219,6 +228,7 @@ After storing Shelly and TRV valve for few weeks, the sqlite has grown its recor
 
 Its now passing the 10M records and 3GB
 
+Getting to know zigbee as [another 2.4ghz radio protocol](https://fossengineer.com/2-4ghz-radio-protocols/) next to wifi has been amazing for some quick automations
 
 ### Auth
 
@@ -299,10 +309,7 @@ I really like services that operate without a db.
 
 If the architecture needs one, i like the portability of [sqlite](https://github.com/sqlite/sqlite), which is used inside many projects, like pocketbase or url shorteners.
 
-For OLAP workloads , you can have a look to duckdb
-
-
-PWAs can even make the gopro telemetry process work not only at desktop, but fully in the browser with ffmpeg as [seen here](https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/)
+PWAs can even make the gopro telemetry embed process and even the [racing line optimization](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/) work not only at desktop, but fully in the browser with ffmpeg as [seen here](https://fossengineer.com/selfhosting-py-routetracker-pitlane-pwa/) and as I tinkered here and here
 
 [Ppl are doing cool things around threejs](https://www.youtube.com/watch?v=NH2pyPoNbG8), so ive leveled up the mbsd app.
 
@@ -323,7 +330,7 @@ The structure is simple and you can use them offline in the desktop: [WASM](http
 
 1. Since a few years, ive been messing around [racing and data overlay](https://jalcocert.github.io/JAlcocerT/blog/tinker-racing/), put together some single point mass GD in an attemp to [get the optimal racing line](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#pwa---gopro-telemetry-extractor), the last time [here](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#go-pro-telemetry-overlay)
 
-> here is sth more: `https://gopro-telemetry-overlay.pages.dev`
+> [here](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#pwa---gopro-telemetry-extractor) is sth more: `https://gopro-telemetry-overlay.pages.dev`
 
 ```sh
 cd ./optimum-path/overlay-pwa
@@ -344,7 +351,11 @@ npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
 
 GoPro Telemetry extractor``
 
-GoPro Lap Optimization `https://www.jalcocertech.com/tools/optimum-lap-calculator/`
+GoPro Lap Optimization with CasAdi x IPOPT: `https://www.jalcocertech.com/tools/optimum-lap-calculator/`
+
+{{< callout type="info" >}}
+A fast lap is an optimization problem of minimizing t, while being constrained in power and grip
+{{< /callout >}}
 
 2. Around Write / blog [tools](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#tools): *margin CMS / field notes CMS*
 
@@ -357,6 +368,7 @@ GoPro Lap Optimization `https://www.jalcocertech.com/tools/optimum-lap-calculato
 6. Around SAHP, HVAC...Heat pump calculator / Energy / Go Solar at `https://www.jalcocertech.com/tools/heat-pump-calculator/`
 
 6. sun rays, osm mountains, buildings and house layouts
+
 7. Around [Trip Planner](https://jalcocert.github.io/JAlcocerT/py-vacations/#poc-trip-x-adk)
 
 8. Around [FPV KPIs](https://jalcocert.github.io/JAlcocerT/engineering-102/#fpv-kpis) 
@@ -378,8 +390,6 @@ Compensations be like https://www.levels.fyi/2025/
 
 > https://www.levels.fyi/heatmap/europe/
 
-
-
 Selfhosting and self-learning about servers have opened my mind by brute force these last years.
 
 {{< cards >}}
@@ -390,7 +400,6 @@ Selfhosting and self-learning about servers have opened my mind by brute force t
 {{< callout type="info" >}}
 Will I keep writing monthly posts?
 {{< /callout >}}
-
 
 ```sh
 git clone https://github.com/JAlcocerT/Home-Lab
@@ -436,7 +445,6 @@ xychart
 ### Tech Talks
 
 Using [these **brand assets**](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
-
 
 ---
 
@@ -496,7 +504,7 @@ Some people put playbooks so you can spin a homelab easily:
 Among VPS's I tried: hetzner, DO, ...
 {{< /callout >}}
 
-Ive come up with some [interesting Ci/CD worfklows](https://www.jalcocertech.com/blog/github-actions-one-person-business/), beyond the classic build images for your homelab 
+Ive come up with some [interesting CI/CD worfklows](https://www.jalcocertech.com/blog/github-actions-one-person-business/), beyond the classic build images for your homelab 
 
 Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/)
 

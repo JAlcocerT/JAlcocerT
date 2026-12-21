@@ -532,7 +532,7 @@ When portability, static output, rollback and git history matter...just go for a
 
 ### SONOFF TRVZB
 
-A modulating thermostatic valve!
+A modulating **thermostatic valve**!
 
 > The installation was really simple, I didnt even need to use the included adapters, as M30×1.5 threads worked out of the box
 
@@ -751,17 +751,9 @@ where $\Delta T = T_{\text{mean radiator}} - T_{\text{room}}$.
 In the example shown, the radiators are tested/rated at a **50 K** difference between radiator and room air, while on that day they run much cooler:
 
 * **Mean water temperature:** $(40^\circ\text{C} + 35^\circ\text{C}) / 2 = 37.5^\circ\text{C}$
-
-
 * **Room temperature:** $20^\circ\text{C}$
-
-
 * **Actual $\Delta T$:** $37.5 - 20 = 17.5\text{ K}$
-
-
 * **Factor:** $(17.5 / 50)^{1.3} \approx 0.255$
-
-
 
 Because `0.255` is less than `1`, the radiator only puts out **25.5%** of its rated $\Delta T_{50}$ capacity at those temperatures.
 
@@ -772,9 +764,7 @@ Assuming room air is $20^\circ\text{C}$:
 | Radiator Mean Temp | $\Delta T$ ($T_{\text{rad}} - 20^\circ\text{C}$) | Factor $(\Delta T / 50)^{1.3}$ | Share of Rated $\Delta T_{50}$ Output |
 | --- | --- | --- | --- |
 | **$30^\circ\text{C}$** | $10\text{ K}$ | **0.123** | ~12.3% |
-| **$37.5^\circ\text{C}$** *(graphic)* | $17.5\text{ K}$ | **0.255** | ~25.5%
-
- |
+| **$37.5^\circ\text{C}$** *(graphic)* | $17.5\text{ K}$ | **0.255** | ~25.5% |
 | **$45^\circ\text{C}$** | $25\text{ K}$ | **0.406** | ~40.6% |
 | **$55^\circ\text{C}$** | $35\text{ K}$ | **0.629** | ~62.9% |
 | **$70^\circ\text{C}$** | $50\text{ K}$ | **1.000** | 100% (standard test reference) |

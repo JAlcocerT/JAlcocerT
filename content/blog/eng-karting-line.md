@@ -94,6 +94,7 @@ This is a great reason to finally get a separated GPS module for my FPVs and oth
 
 #### Karting and Theoretical Optimum Path
 
+How to be faster?
 
 | Method | Result | Status | Notes |
 |---|---:|---|---|
@@ -202,6 +203,12 @@ I had a lot of fun in this circuit :)
 
 <!-- https://youtu.be/orzYl6u35ec -->
 
+{{< callout type="info" >}}
+A fast lap is an optimization problem of minimizing t, while being constrained in power and grip
+{{< /callout >}}
+
+So far, the [GD one or the minimum curvature one](#karting-and-theoretical-optimum-path) are a quick approximation, but you are leaving still time on the table
+
 ### PWA - GoPro telemetry extractor
 
 Not enough with the [ulm/ppl exam prep](https://ulm-ppl-test.pages.dev/) to get traffic at jalcocretech?
@@ -218,6 +225,8 @@ make dev #make deploy
 
 npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
 ```
+
+Just that it was not super fluid so far:
 
 <!-- https://youtu.be/1l7Q3Ul4Yh0 -->
 

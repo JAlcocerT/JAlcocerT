@@ -676,7 +676,8 @@ You cant have an AI business without a data first business.
 
 5. [Tomatoes IoT](https://jalcocert.github.io/JAlcocerT/home-lab-tools-for-iot/#the-tech-talk) end to end setup: *with arduino-cli, electronics simulations, components and their connections, mqtt and zigbee...*
 
-99. ~~Duckdb x motherduck...~~
+99. ~~Duckdb x motherduck...~~ For OLAP workloads , you can have a look to duckdb
+ 
 
 
 #### Closed Projects
