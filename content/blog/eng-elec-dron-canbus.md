@@ -109,13 +109,13 @@ Land and unplug the battery the moment that number dips down to 3.5V.
 
 ### Canbus electronics
 
-{{< youtube "evCUEQrAkn0" >}}
-<!-- 
-https://www.youtube.com/watch?v=evCUEQrAkn0 -->
-
 Tried this with an [outlander](https://en.wikipedia.org/wiki/Mitsubishi_Outlander)
 
 I mean passive **canbus sniffing**!
+
+{{< youtube "evCUEQrAkn0" >}}
+<!-- 
+https://www.youtube.com/watch?v=evCUEQrAkn0 -->
 
 With the **Jhoinrch RH02 USB adapter** and the **XMSJSIY OBD2 pigtail cable** currently in your cart, you have a perfect, fully complete hardware package to hack your fleet of cars.
 
@@ -1334,7 +1334,174 @@ If you look inside older cars, you'll find pins wired up here instead of pins 6 
 | **15** | ISO 9141-2 L-Line | Old vehicle computer wake-up trigger line. |
 | **16** | **Battery Power (+12V)** | Unswitched 12V juice directly from the battery (Always Live). |
 
-Your custom interface maps exactly to pins **5**, **6**, and **14**, which isolates the vehicle's high-speed brain network while safely disregarding all the unneeded noise! Ready to make your trip to the vehicle cabin?
+Your custom interface maps exactly to pins **5**, **6**, and **14**, which isolates the vehicle's high-speed brain network while safely disregarding all the unneeded noise!
+
+### Canbus vs others
+
+**CAN bus and Modbus are competing communication technologies**, particularly in industrial automation, but they operate at slightly different protocol layers and are designed for different purposes.
+
+**CAN bus vs Modbus RTU**
+
+| Feature             | Modbus RTU                   | CAN bus                               |
+| ------------------- | ---------------------------- | ------------------------------------- |
+| Typical wiring      | RS-485 differential pair     | CAN-H / CAN-L differential pair       |
+| Communication       | Request and response         | Message broadcasting                  |
+| Architecture        | Master/slave (client/server) | Multi-master                          |
+| Typical speed       | 9.6–115.2 kbps               | Up to 1 Mbps (Classical CAN)          |
+| Message priority    | No native mechanism          | Built-in arbitration                  |
+| Error detection     | CRC                          | Advanced error detection and recovery |
+| Complexity          | Low                          | Medium                                |
+| ESP32 support       | UART + RS-485 transceiver    | TWAI controller + CAN transceiver     |
+| ESPHome support     | Yes                          | Yes                                   |
+| Common applications | HVAC, energy meters, PLCs    | Cars, batteries, robotics, machinery  |
+
+**The main difference**
+
+**Modbus — centralized communication**
+
+The master asks each device for information. Devices normally respond only when requested.
+
+**CAN bus — distributed communication**
+
+Any node can initiate a message. The bus automatically resolves competing transmissions based on message priority.
+
+**How all these protocols relate**
+
+| Layer                    | Modbus system      | CAN system                    |
+| ------------------------ | ------------------ | ----------------------------- |
+| Application protocol     | Modbus RTU         | CANopen, J1939 or proprietary |
+| Communication controller | UART               | CAN / TWAI                    |
+| Electrical interface     | RS-485 transceiver | CAN transceiver               |
+| Physical wiring          | Twisted pair       | Twisted pair                  |
+
+Strictly speaking, **CANopen is a closer equivalent to Modbus**, since both define higher-level communication rules.
+
+**Which is better for home automation?**
+
+For an ESP32 and Home Assistant installation:
+
+- **Modbus:** Heat pumps, solar inverters, electricity meters and industrial sensors.
+- **CAN bus:** Battery management systems, EV systems and distributed controllers requiring reliable, fast communication.
+- **UART:** Direct communication with individual devices, such as a compatible Fujitsu indoor unit.
+
+CAN bus is technically more sophisticated, but that doesn't make it better for every application. 
+
+Reading a heat pump's temperature every five seconds doesn't require the speed or arbitration capabilities of CAN bus.
+
+There are quite a few alternatives to Modbus and CAN bus, especially in industrial automation, HVAC and smart homes. Some are open standards, while others are manufacturer-specific.
+
+**1. Common wired communication technologies**
+
+| **Technology**          | Typical speed   | Common applications                 |
+| ------------------- | --------------- | ----------------------------------- |
+| **UART**                | 9.6–115 kbps    | Embedded devices, heat pumps        |
+| **I²C**                 | 100–400 kbps    | Sensors, chips on a PCB             |
+| SPI             | 1–50+ Mbps      | Displays, memory, sensors           |
+| 1-Wire              | 16 kbps         | Temperature sensors                 |
+| Modbus RTU (RS-485) | 9.6–115 kbps    | Industrial equipment, energy meters |
+| **CAN bus**             | Up to 1 Mbps    | Vehicles, batteries, machinery      |
+| LIN bus             | Up to 20 kbps   | Automotive actuators                |
+| KNX TP              | 9.6 kbps        | Building automation                 |
+| BACnet MS/TP        | 9.6–115 kbps    | Commercial HVAC                     |
+| **Ethernet**            | 100–1,000+ Mbps | Networking, industrial automation   |
+
+These aren't all direct competitors, because they operate at different communication layers.
+
+**2. Understanding the communication layers**
+
+Application — what the messages mean
+
+**Modbus**
+
+**CANopen**
+
+**BACnet**
+
+**KNX**
+
+**MQTT**
+
+**Proprietary**
+
+Communication — how messages are transmitted
+
+**UART**
+
+**CAN**
+
+**TCP/IP**
+
+Physical interfaces — electrical signals
+
+**TTL**
+
+**RS-485**
+
+**RS-232**
+
+**CAN PHY**
+
+**Ethernet**
+
+**Wi-Fi**
+
+Simplified conceptual layers. Not every protocol can be combined with every interface.
+
+For example, Modbus can run over RS-485 (Modbus RTU) or Ethernet (Modbus TCP). The underlying connection changes, but much of the application protocol remains the same.
+
+**3. Wireless alternatives**
+
+| Technology   | Typical application             | Home Assistant support  |
+| ------------ | ------------------------------- | ----------------------- |
+| **Wi-Fi**        | ESP32, appliances               | Excellent               |
+| **Zigbee**       | Sensors, lights, switches       | Excellent               |
+| Z-Wave       | Home automation                 | Excellent               |
+| **Bluetooth LE** | Sensors, battery devices        | Excellent               |
+| Thread       | Low-power mesh networks         | Yes                     |
+| LoRa         | Long-distance sensors           | Via integrations        |
+| ESP-NOW      | Direct ESP-to-ESP communication | Via ESPHome or gateways |
+
+Matter is also worth knowing about. 
+
+It is an application-layer smart home standard that can operate over Thread, Wi-Fi or Ethernet.
+
+**4. What I would use for a smart house**
+
+If I were designing a house around ESP32 and Home Assistant, I would use the following:
+
+| Equipment                          | Preferred technology                 |
+| ---------------------------------- | ------------------------------------ |
+| Heat pump                          | Modbus                               |
+| Solar inverter                     | Modbus TCP                           |
+| Battery BMS                        | CAN bus                              |
+| Electricity meters                 | Modbus RTU                           |
+| Wired wall switches                | KNX or RS-485                        |
+| Underfloor heating valves          | ESP32 + relays                       |
+| Temperature sensors                | Zigbee or 1-Wire                     |
+| Motorized air-conditioning dampers | ESP32 + RS-485 or suitable actuators |
+| Lighting                           | Zigbee, KNX or DALI                  |
+| Central communication              | Ethernet + MQTT / ESPHome API        |
+
+**5. What can an ESP32 support?**
+
+The ESP32 is particularly versatile because it has hardware support for many of these technologies.
+
+| Interface       | Additional hardware required      |
+| --------------- | --------------------------------- |
+| UART (3.3V)     | None for compatible devices       |
+| I²C             | Usually pull-up resistors         |
+| SPI             | Usually none                      |
+| Modbus RTU      | RS-485 transceiver                |
+| CAN bus         | CAN transceiver                   |
+| RS-232          | MAX3232 transceiver               |
+| Wi-Fi           | None                              |
+| Bluetooth       | None on supported models          |
+| Zigbee / Thread | ESP32-C6, H2 or external radio    |
+| Ethernet        | Compatible PHY or Ethernet module |
+
+**If you want to learn just five technologies for DIY home automation, I would prioritize UART, RS-485/Modbus, CAN bus, I²C and MQTT.**
+
+Together, they will allow you to integrate a very wide range of sensors, industrial equipment, heat pumps, solar inverters and batteries without relying on proprietary cloud services.
 
 ---
 

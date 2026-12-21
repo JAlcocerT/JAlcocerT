@@ -410,7 +410,6 @@ For travel, i got to know `https://hotelist.com/` which is some kind of...numbeo
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/z-dns-scripts" title="Cloudflare x Porkbun DNS API Scripts ↗" >}}
 {{< /cards >}}
 
-
 * https://jalcocert.github.io/JAlcocerT/selfhosted-apps-oct-2025/#traefik-x-x300-homelab
 * https://fossengineer.com/selfhosting-traefik/
 

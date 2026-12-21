@@ -1,10 +1,10 @@
 ---
 title: "Controlling: cars, bikes and heat pumps or whatever"
-date: 2026-12-13
+date: 2026-12-18
 draft: false
 tags: ["MBSD x 3D Simulation","PID","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy"]
 description: 'From Control/System Theory, SISO, MIMO...to Hydronic design?'
-url: 'pid-for-bicycle-mbsd-model'
+url: 'pid-controlling'
 math: true
 ---
 
@@ -348,6 +348,8 @@ This makes your controller **Adaptive**.
 It learns to be gentle when the "Force" of the outside air is high and aggressive when the outside air is stagnant.
 
 
+## Controlling house temp
+
 ## Controlling a Bike
 
 
@@ -598,7 +600,73 @@ Does the idea of "tuning" the speed of the loop make sense for your specific pro
 1. Okata
 
 
-### mbsd suspension and steering transfer function 
+### Outro
+
+#### mbsd suspension and steering transfer function 
+
+
+#### Fujitsu x SmartHome
+
+This can be useful for [energy solutions](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#energy-data-points) and home automation ones around `https://www.jalcocertech.com/tools/heat-pump-calculator/`
+
+A Fujitsu ACG36-KA is actually already a form of **aerotermia**.
+
+The difference is that it is an air-to-air heat pump, whereas what is commonly sold as *aerotermia* in Spain is an air-to-water heat pump.
+
+Both extract energy from the outdoor air, but distribute it differently.
+
+Air-to-air heat pump. Distributes hot or cold air through ducts.
+
+**Aerotermia aire-agua**
+
+Heats or cools water for underfloor heating, fan coils and potentially domestic hot water.
+
+For your 130 m² house, the approximate equivalent would be an **air-to-water heat pump in the 9–12 kW range**, subject to a proper heat-load calculation.
+
+| Specification      | Your Fujitsu | Panasonic Aerotermia |
+| ------------------ | ------------ | -------------------- |
+| Heating power      | 10.8 kW      | 9 kW                 |
+| Cooling power      | 9.5 kW       | 8.8 kW               |
+| Heating COP        | 3.56         | 5.03 at 35°C         |
+| Heating SCOP       | 3.90         | 4.96 at 35°C         |
+| Heating SCOP       | 3.90         | 3.57 at 55°C         |
+| Domestic hot water | No           | Yes, with tank       |
+| Underfloor heating | No           | Yes                  |
+
+**Which is better for Seville?**
+
+| Feature              | Fujitsu ducted | Aerotermia air-water                            |
+| -------------------- | -------------- | ----------------------------------------------- |
+| Summer cooling       | Excellent      | Depends on emitters                             |
+| Winter comfort       | Good           | Excellent with underfloor heating               |
+| Humidity removal     | Yes            | Requires fan coils or separate dehumidification |
+| Installation cost    | Lower          | Higher                                          |
+| Maintenance          | Simpler        | More complex                                    |
+| Hot water production | No             | Yes                                             |
+
+What are you getting for the extra money?
+- More uniform heating throughout the house.
+- Warm floors in winter.
+- Virtually silent heat distribution.
+- No noticeable air currents when heating.
+- Domestic hot water production.
+- Potentially better heating efficiency.
+
+{{< callout type="info" >}}
+[Think of **UART**](https://jalcocert.github.io/JAlcocerT/aerospace-101/#what-it-is-uart) as the mechanism for transmitting bytes, and **Modbus** as a language defining what those bytes mean.
+{{< /callout >}}
+
+Technology	Purpose
+UART	Serial transmission of data
+RS-485	Electrical signaling, suitable for longer cables
+Modbus RTU	Standardized communication protocol
+Fujitsu protocol	Manufacturer-specific communication protocol
+ESPHome	Software running on the ESP32
+Modbus RTU commonly uses UART through an RS-485 transceiver. However, UART can also carry proprietary protocols that have nothing to do with Modbus.
+
+I would investigate the direct UART approach first.
+
+It is inexpensive, entirely local and doesn't require a proprietary cloud service.
 
 ---
 

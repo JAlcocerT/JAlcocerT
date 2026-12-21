@@ -1,6 +1,6 @@
 ---
 title: "What a Year...2026"
-date: 2026-12-11
+date: 2026-12-21
 draft: false
 tags: ["Year-Review","FY26","Looking back","Learnings"]
 description: 'Flee, my friend, into your solitude! I see you stung by poisonous flies'
@@ -8,12 +8,11 @@ url: 'tech-recap-2026'
 ---
 
 
-do we really need `betterpic` and similar tools?
+Do we really need `betterpic` and similar tools?
 
-Or have they been superseeded by image 2 from openai?
+Or have they been superseeded by image 2 [from openai](https://developers.openai.com/cookbook/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations?site_locale=en)?
 
 https://skills.sh/
-
 
 
 https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf
@@ -50,10 +49,9 @@ https://www.gowork.pl/carlos-diaz-gonzalez-digital-media,27067068/dane-kontaktow
 
 It seems that [my external situation changed faster than *my internal OS*](https://github.com/JAlcocerT/my-logseq-notes/blob/main/journals/2026_09_12.md)
 
-A change of mindset causes overtime a change of life outputs overtime (for better or worst).
+> A change of mindset causes overtime a change of life outputs overtime (for better or worst).
 
 ### Curated Posts / Videos
-
 
 **Side Quests**
 
@@ -64,21 +62,7 @@ From [JS](https://jalcocert.github.io/JAlcocerT/javascript-for-static-websites/)
 From regular openAI API calls, to do have them [done via BAML](https://jalcocert.github.io/JAlcocerT/creating-a-generative-bi-solution/#baml-x-pgsql-x-matplotlib)
 
 
-
 <!-- ![Data Analytics - webook](/blog_img/shipping/dna-1ton-ebook.png) -->
-
-{{< cards cols="2" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Career | Docs ↗" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/cool-ebooks//" title="eBooks | Docs ↗" icon="book-open" >}}
-{{< /cards >}}
-
-0. For social media outreach, `https://www.growchief.com/` was an inspiration.
-
-Also their discord bouble on the web for any BiP Project.
-
-> As the alternative see: `heyreach` for Linkedin and `smartlead` for cold mails
-
-> > https://github.com/opencoredev/social-sdk - https://social-sdk.dev/docs/platforms
 
 {{< cards cols="2" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Career | Docs ↗" >}}
@@ -99,6 +83,12 @@ Then, feedback to the lead engine.
 
 Its all possible if you have a clear foundations, for example, around medallion.
 
+
+{{< cards cols="2" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Career | Docs ↗" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/cool-ebooks//" title="eBooks | Docs ↗" icon="book-open" >}}
+{{< /cards >}}
+
 2. [Audio TTS/S2T](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/#conclusions): among all I tried locally, [voicebox surprised me the most](https://fossengineer.com/voicebox-local-ai-voice-studio/), also KoKoro, which comes inside hyperframes, did quite well
 
 {{< cards cols="2" >}}
@@ -106,7 +96,7 @@ Its all possible if you have a clear foundations, for example, around medallion.
   {{< card link="https://jalcocert.github.io/JAlcocerT/cool-ebooks//" title="eBooks | Docs ↗" icon="book-open" >}}
 {{< /cards >}}
 
-3. Delivery Analytics - Bc you better [drive outcomes](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#bluf) or get obsolete
+3. Delivery Analytics - Bc you better [drive outcomes](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#bluf) or...get obsolete
 
 4. Promote in subreddit to get feedback?
 
@@ -118,15 +108,15 @@ But I Just continued here.
 
 The same blog as last year, public and even clonable :)
 
-And that has gone nicely, I got some sponsorship!
+And that has gone nicely, I got some sponsorships in the pipeline!
 
 People are using these platforms to do so: *and you have to place your email for later use*
 
 * `https://webinarjam.com/`
 
-0. [Improved FOSS](https://fossengineer.com/apps/) from blog to doc like.
+2. [Improved FOSS](https://fossengineer.com/apps/) from blog to doc like.
 
-Multilanguage and all that stuff. 
+~~Multilanguage and all that stuff.~~
 
 Still *(and will be kept)* as HUGO.
 
@@ -137,7 +127,7 @@ dig fossengineer.com any
 
 Added some articles like: https://fossengineer.com/no-hello/ from the [learnings here](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#quick-reference)
 
-0. Talking about Home-Lab and selfhosting: *I keep admiring the work that `selfh.st` puts weekly*
+3. Talking about Home-Lab and selfhosting: *I keep admiring the work that `selfh.st` puts weekly*
 
 I have done a *~monthly* series on stuff Ive tried or actively used in the homelab.
 
@@ -149,76 +139,6 @@ Oh, and Im quite happy with proton mail and custom domains: *more since there is
   {{< card link="https://github.com/JAlcocerT/Home-Lab/" title="HomeLab repo ↗" >}}
 {{< /cards >}}
 
-{{% details title="HA has a buildint SQLite to store and plot MQTT Data!" closed="true" %}}
-
-
-0. Create individual pages on `jalcocertech.com` with stripe plugged.
-
-Share on social media / ads and do `draft:true` when old, but history will be kept on code `.mdx`
-
-0. BiP user flows around newsletter layers
-
-0. Creating D&A Reports with AI: *Because power BI and looker might not be enough for the ai era*
-
-0. [Blogspot](https://jalcocert.github.io/JAlcocerT/how-to-perform-free-web-audit/#preparing-for-blogspot-migration) vs Wordpress Migrations *with Free web Audits plugged in*
-
-The free web audit *productized service* is a thing: <https://webaudit.jalcocertech.com/>
-
-Which I put together [here](https://github.com/JAlcocerT/poc_webs_magnet).
-
-This thing is burning, as per the [PHP cve of october](https://fossengineer.com/php-drama-ssl-certificates-october-2026/).
-
-0. DIY website enhancements: *around a PaaS Website Hosting.*
-
-0. Restaurant SaaS: *aka Multi tenant Astro Apps with protected routes*
-
-0. Embeded Chatbots for a business website x [Business Knowledge Base setup](https://jalcocert.github.io/JAlcocerT/custom-bots-kb/)!.
-
-This is going to hit hard in the upcoming years.
-
-Account for the bast amount of silos that there are in every industry that can be improved.
-
-
-Forget about MMM marketing analytics, **personalized outreach** is the next big thing.
-
-If you are a data engineer with some imagination: *go become a GTM engineer*.
-
-0. ecommerce
-
-Selfhost it, provide an AI driven COO or do D&A to cluster users for proper recommendation and revenue optimization
-
-0. Tinkered with **new APIs**
-
-* `https://github.com/agustinusnathaniel/pub-apis`
-* `https://publicapis.sznm.dev/`
-
-0. Data driven stories
-
-* `https://viborc.com/`
-
-0. About [Posthog](https://jalcocert.github.io/JAlcocerT/how-to-record-web-sessions/#posthog): *I used it for the wedding thingy*
-
-Another idea was: Post an ebook page post on IG, then, the web session will be recorded and a YT video can be made out of that
-
-
-0. How to create a **waiting list** to test your ideas + ListMonk + SMTP - Share on ig too.
-
-0. Web Analytics x Link Analytics: *GDPR compliant*
-
-I still go for [Umami](https://github.com/JAlcocerT/Home-Lab/tree/main/umami) for Web Analytics.
-
-But in case you need the link analytics:
-
-* https://jalcocert.github.io/JAlcocerT/t3-like-chat/#selfhosted-webanalytics
-* https://github.com/idhamsy/openshortlink
-
-> `OpenShort.link` is the all-in-one, open-source, serverless URL shortener.
-
-> > It runs 100% on Cloudflare and offers one-click installation.
-
-{{% /details %}}
-
-
 
 {{< cards cols="2" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/how-to-perform-free-web-audit" title="Web Audits 101 x BlogSpot | Post ↗" >}}
@@ -226,29 +146,6 @@ But in case you need the link analytics:
 {{< /cards >}}
 
 Which got enhanced: *after I focused on it*
-
-{{< cards cols="2" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Web Audits 101 x Gallery Improvement | Post ↗" >}}
-  {{< card link="https://github.com/" title=" Repo ↗" icon="github" >}}
-{{< /cards >}}
-
-
-{{< cards cols="2" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Web Audits 101 x Gallery | Post ↗" >}}
-  {{< card link="https://github.com/" title=" Repo ↗" icon="github" >}}
-{{< /cards >}}
-
-
-{{< cards >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/webs-for-restaurants" title="Restaurants micro-SaaS ↗" >}}
-  {{< card link="https://github.com/" title=" Repo ↗" icon="github" >}}
-{{< /cards >}}
-
-
-{{< cards cols="2" >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/custom-bots-kb" title=" | Post ↗" >}}
-  {{< card link="https://github.com/" title=" Repo ↗" icon="github" >}}
-{{< /cards >}}
 
 0. Creating a [Custom **Real Estate Agency** with RAG ChatBoT](https://jalcocert.github.io/JAlcocerT/custom-re-rag/). A [Success Story](https://youtu.be/bCMs02nL2O4)!.
 
@@ -303,19 +200,7 @@ Having regular [notes](https://jalcocert.github.io/JAlcocerT/no-code-tools-for-b
 
 Ive also added some D&A industry use cases and [articles](https://www.jalcocertech.com/support/articles/)
 
-{{< cards >}}
-  {{< card link="https://github.com/JAlcocerT/1ton-ebooks" title="Ebooks Repo- D&A ↗" icon="github" >}}
-  {{< card link="https://github.com/JAlcocerT/cv-laitex" title="CV Latex - Offer Tracker ↗" icon="github" >}}
-{{< /cards >}}
 
-<!-- 
-deeper Power BI expertise, particularly in BI semantic model design and self-service analytics. 
-consumer analytics - fmcg - consumer insights
--->
-
-{{< cards >}}
-  {{< card link="https://github.com/clidey/whodb" title="WhoDB Github ↗" icon="github" >}}
-{{< /cards >}}
 
 1. Weddings and ads 101: *a micro-SaaS ,game' has great GM, it just needs OpEx to get rolling!*
 
@@ -429,11 +314,6 @@ flowchart LR
 Because [social sign](https://jalcocert.github.io/JAlcocerT/social-signin-101/#conclusions) is not only cool, but useful for your SaaS.
 
 {{< cards >}}
-  {{< card link="https://github.com/clidey/whodb" title="WhoDB Github ↗" icon="github" >}}
-  {{< card link="https://github.com/clidey/whodb" title="WhoDB Github ↗" icon="github" >}}
-{{< /cards >}}
-
-{{< cards >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/docs/dev/authentication/" title="Authentication | Docs ↗" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/docs/dev/fe-vs-be/" title="FE vs BE | Docs ↗" icon="book-open" >}}
 {{< /cards >}}
@@ -470,20 +350,17 @@ Should I call this Embeded analytics?
 
 I ended up [planting tomatoes around IoT](https://jalcocert.github.io/JAlcocerT/plants-101/)
 
-With very interesting yield results for the tomatoes: batch 1, 2 and 3
+With very interesting yield results for the tomatoes: batch 1, 2 [and 3](https://jalcocert.github.io/JAlcocerT/iot-crop-intelligence/#tomato-evolution)
 
-{{< youtube "_YBjNO8urfE" >}}
-
+<!-- 
+{{< youtube "YBjNO8urfE" >}} 
+-->
 
 Also along the way, I made a solid IoT setups
 
 Which are ground work for energy solutions
 
 11. Oh, yea, energy is a thing!
-
-
-
-
 
 11. Mechanisms reloaded.
 
@@ -495,14 +372,14 @@ But not in [matlab, nor octave](https://jalcocert.github.io/JAlcocerT/matlab-vs-
 
 Just [pure Python](https://jalcocert.github.io/JAlcocerT/useful-python-stuff/#uv).
 
-This includes [the bicycle project](https://jalcocert.github.io/JAlcocerT/3d-mbsd-bicycle/#real-time-bike-simulator-in-python)
+This includes [the bicycle project](https://jalcocert.github.io/JAlcocerT/3d-mbsd-bicycle/#real-time-bike-simulator-in-python) 
 
 <!-- https://ereding.etsi.us.es/bibing/proyectos/abreproy/90128/
 https://youtu.be/0CLNWADDrtY -->
 
-{{< youtube "0CLNWADDrtY" >}}
+<!-- {{< youtube "0CLNWADDrtY" >}} -->
 
-Migrated with Claude Code btw.
+Migrated with Claude Code btw. Now a pwa `https://www.jalcocertech.com/tools/bike-simulator/`
 
 For racers, see how to estimate the [**optimum circuit path** based with a simple model](https://jalcocert.github.io/JAlcocerT/kart-optimum-path/) based on a go pro data and [gradient descent](https://jalcocert.github.io/JAlcocerT/kart-optimum-path/#the-mass-point-model--gradient-based-optimization).
 
@@ -801,6 +678,156 @@ You cant have an AI business without a data first business.
 
 99. ~~Duckdb x motherduck...~~
 
+
+#### Closed Projects
+
+Aka ~~,failed apps'~~: *projects where i ~~just~~ learnt*
+
+1. ~~ClingThere~~ and ~~BaJ~~
+2. ~~bctmeet~~ you artists can serve yourself [here](https://jalcocert.github.io/JAlcocerT/link-artists/)
+3. ~~Trip-Planner~~ - Yes, the one created [here](https://github.com/JAlcocerT/Py_Trip_Planner/) that you can SelfHost and use!
+4. ~~financeinmotion.fyi~~ superseeded by Unfolding Data *(YT + ChartJS / Matplotlib / Remotion)*
+5. ~~EntrepreAI~~, with all those: CV CreAItor,Speech RAIter,AIssistant - PPT, ...
+6. ~~Webifyer / Web CreAItor~~ : DFY/DWY websites for those with the right signal.
+7. ~~Wordpress MigrAItions~~ same with ~~Portfolio CreAItor~~
+8. ~~Cursos udemy~~
+9. ~~PyInsightChAIn~~ Understand crypto with AI? Just copy paste the code yourself :)
+10. ~~IoDoctor reloaded~~: A second opinion, No kyc, [no receta](https://github.com/cssninjaStudio/dokto)
+
+The good thing about closing projects, is that you realise that *they were not meant to be* from its conception.
+
+Maybe you were trying to jump with a not so efficient method
+
+See `https://en.wikipedia.org/wiki/Dick_Fosbury` for inspiration
+
+{{% details title="A collection of *stupid ideas* to test AI models 🤯" closed="true" %}}
+
+1. App for dogs
+2. App counter for knitting
+3. Pomodoro / Focus to do
+4. [DJi Tello Android](https://jalcocert.github.io/JAlcocerT/desktop-apps-with-rust/#tello-x-rust)
+
+Calculators (CSR based)			
+
+AI powered podcast (?)	Get a Blog (or how to ebook)	ES/EN finance blog ~ 
+
+PyStocks | LiberoCompass/LiberoPortfolio - Web	Twitter/X
+	E-Comerce CozyKnittingClub		travelmap
+	knitting app para medidas - vs excel based		polar steps
+			countries been app / find penguins
+	Daily Stoic - AI Powered Web Podcast (Text2Audio + YT?)		
+	openengineer.ing		
+
+Intentar venta en allegro de 3dprints 
+Cajas para PCs 
+Utiles para cocina 
+Utiles para bicicletas 
+
+Bodas - SlubneChwile				
+~~Portfolio CreAItor	Wordpress MigrAItion~~
+~~CV CreAItor,Speech RAIter,AIssistant - PPT, ...~~			
+
+YT Tech Videos - JAlcocerTech
+
+YT Shorts/Videos 4K: Ufolding Data / IoTrack
+* ~~YT Videos with Streamlit // FinanceInMotion // visualAIzed~~
+
+YT - GoPro/DJI Telemtry Overlay Python
+* ~~PyStocks - Publish it on X/Reddit (?) ? RStocks Re-Bump?~~
+* ~~LibrePortfolio.fyi (ES)~~
+* ~~[PyVacAItions](https://jalcocert.github.io/JAlcocerT/py-vacations/#conclusions) // TripAdvAIsor~~
+* ~~Real Estate Inv Calculator (Streamlit & Reflex)~~
+* ~~Real Estate Paint Estimaitor with AI~~
+* ~~app lista negra (orlandos)~~
+			
+~~AI Powered shorts ~ PyStocks~~
+
+YT Tech Videos - JAlcocerTech. You dont need that much tech skills, but marketing skills `https://www.vrsen.ai/`		
+
+YT Shorts/Videos 4K: BeyondaJourney / IoTrack				
+
+YT Videos with Streamlit // FinanceInMotion // visualAIzed				
+
+Finance in Motion / Unfolding Data (YT + ChartJS / Matplotlib / Remotion)			AI Powered shorts ~ PyStocks	
+
+Automations n8n chatbots etc				
+
+{{% /details %}}
+
+
+```mermaid
+graph LR
+    A[1. Get Money & Earn Active Income] --> B[2. Save It & Build Cash Collateral]
+    B --> C[3. Choose Elite Assets You'd Own Forever]
+    C --> D[4. Sell Cash-Secured Puts Step 1]
+    
+    D -->|Option Expires Worthless| E[Collect Put Fee & Keep Cash]
+    E --> D
+    
+    D -->|Stock Drops Below Strike| F[5. Force-Assigned Shares at a Discount]
+    F --> G[6. Sell Covered Calls Step 2]
+    G -->|Collect Option Rent + Organic Dividends| G
+    
+    G -->|Stock Rallies Past Strike| H[Shares Called Away at a Profit]
+    H -->|Capital Returned as Cash + Capital Gains| B
+
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style C fill:#bbf,stroke:#333,stroke-width:2px
+    style D fill:#ffcccb,stroke:#333,stroke-width:2px
+    style G fill:#d4edda,stroke:#333,stroke-width:2px
+```
+	
+
+> Options to take into consideration when creating: *brand colors, seo, check links, no 404*
+
+That moment when you realized that you have been doing service all the time.
+
+And that R&D was all that time dedicated to skills upgrades.
+
+Using time...to enhance the human capital you got.
+
+Crazy.
+
+Marketing with `cold emails` where the applications you sent to companies with BANT.
+
+> If you present an offer to people with BANT and does not work, is it broken?
+
+> > Any offer and its pricing has
+
+And doing interviews? 
+
+You guessed it: sales.
+
+```mermaid
+graph LR
+    %% Unit Economics Engine
+    subgraph Engine [Unit Economics Engine]
+        P[Price] --> M1{x}
+        Q[Quantity/Volume] --> M1
+        M1 -- "Revenue" --> GM[Gross Margin %]
+        GM -- "Gross Profit" --> OM[Operating Margin %]
+        OM -- "Operating Income" --> IB[Interest/Borrowing Cost]
+        IB -- "EBT" --> TB[Tax Burden %]
+        TB -- "Net Profit" --> A
+    end
+
+    %% Main Flow
+    A[Business Net Profit<br/>Focus] -- "5x Life Expenses" --> B{Allocation Hub}
+
+    %% Distribution Branches
+    B -- "x2.5 (50%)" --> C["Keep & Grow Wealth<br/>(Diversify)"]
+    B -- "x1.5 (30%)" --> D[Tax]
+    B -- "x1.0 (20%)" --> E[Lifestyle]
+
+    %% Styling
+    style Engine fill:#f0f4f8,stroke:#0056b3,stroke-width:2px
+    style A fill:#f9f,stroke:#333,stroke-width:2px
+    style B fill:#fff,stroke:#333,stroke-dasharray: 5 5
+    style C fill:#d4edda,stroke:#28a745,stroke-width:2px
+    style D fill:#f8d7da,stroke:#dc3545,stroke-width:1px
+    style E fill:#fff3cd,stroke:#ffc107,stroke-width:1px
+```
+
 ### Outro
 
 I climbed again [(again)](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/#outro--random) to the top of a country:
@@ -842,7 +869,9 @@ Trading all risk/volatility is selling the tail probability of bigger success
 
 > How do many still complain about no upside when they have traded fully the upside for a *'risk free'* promise?
 
-Founders write strategy decks, ship nothing. Dont be a founder.
+Founders write strategy decks, ship nothing. 
+
+Dont be a founder.
 
 No premature pivot. Continue in one direction.
 
@@ -855,7 +884,7 @@ Every business is a kind of game and you can see how many of them play: `https:/
 * `https://rar.ms.gov.pl/rar/dane-podmiotu/0000053665?strona=1`
 
 1. Choose your hard
-2. What a priviledge is to choose what challenge make you struggle
+2. What a priviledge is to choose what challenge makes you struggle
 3. Attention is all you need
 4. Intelligence and risk tolerance are 2 different skills and favoured in different environments
 5. Doing something for an extended period of time without guarantees of success is what makes the difference
@@ -867,8 +896,6 @@ See these as your time vs your money Your time vs your money
 A certain Negative cash flow year one then...uncertainty
 
 ![alt text](/blog_img/data-experiments/life-flows-blured.png)
-![meme self savotage](/blog_img/memes/bike.png)
-
 
 6. You dont judge a system by its process but by its result
 
@@ -920,6 +947,8 @@ Most likely, you can get away and have an answer for your [BA](https://jalcocert
 [can you](https://jalcocert.github.io/JAlcocerT/poc-103/#helping-pms-and-pdms)...articulate/define whats the intent/purpose at least?
 
 If you dont bring execution nor [clarity for execution](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-oct/#clarity-of-execution), what do you bring?
+
+![meme self savotage](/blog_img/memes/bike.png)
 
 > Provide any: Vision & funding - Ambiguity reduction - execution *else, better be saving now*
 
@@ -1102,7 +1131,7 @@ The fwk: keep / stop / start.
 Ill be...
 
 * Getting the [ULM-PPL](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#faq) somewhere in the world: [Aerolite 103](https://en.wikipedia.org/wiki/Aero-Works_Aerolite_103), cesnas, wait for me!
-* Tinkering with physical AI: CFD+FEM [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), [Git-native mechanism engineering](https://jalcocert.github.io/JAlcocerT/visualizing-suspension-nvh/#pyvista) and what not
+* Tinkering with physical AI: CFD+FEM [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), [Git-native mechanism engineering](https://jalcocert.github.io/JAlcocerT/visualizing-suspension-nvh/#pyvista), reproducible virtual vehicle development platform and what not
 * Doing energy solutions like [go-solar](https://github.com/JAlcocerT/poc/tree/main/go-solar)!
 
 > Agents need a current and desire state, physics provides the environment and git the trazability we need
@@ -1275,152 +1304,3 @@ Wait...how many years already?!?!
 [2025](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025) - BiP *and social sign in/up*
 
 2026 - *the end of the fomo (?)*
-
-#### Closed Projects
-
-Aka ~~,failed apps'~~: *projects where i ~~just~~ learnt*
-
-1. ~~ClingThere~~ and ~~BaJ~~
-2. ~~bctmeet~~ you artists can serve yourself [here](https://jalcocert.github.io/JAlcocerT/link-artists/)
-3. ~~Trip-Planner~~ - Yes, the one created [here](https://github.com/JAlcocerT/Py_Trip_Planner/) that you can SelfHost and use!
-4. ~~financeinmotion.fyi~~ superseeded by Unfolding Data *(YT + ChartJS / Matplotlib / Remotion)*
-5. ~~EntrepreAI~~, with all those: CV CreAItor,Speech RAIter,AIssistant - PPT, ...
-6. ~~Webifyer / Web CreAItor~~ : DFY/DWY websites for those with the right signal.
-7. ~~Wordpress MigrAItions~~ same with ~~Portfolio CreAItor~~
-8. ~~Cursos udemy~~
-9. ~~PyInsightChAIn~~ Understand crypto with AI? Just copy paste the code yourself :)
-10. ~~IoDoctor reloaded~~: A second opinion, No kyc, [no receta](https://github.com/cssninjaStudio/dokto)
-
-The good thing about closing projects, is that you realise that *they were not meant to be* from its conception.
-
-Maybe you were trying to jump with a not so efficient method
-
-See `https://en.wikipedia.org/wiki/Dick_Fosbury` for inspiration
-
-{{% details title="A collection of *stupid ideas* to test AI models 🤯" closed="true" %}}
-
-1. App for dogs
-2. App counter for knitting
-3. Pomodoro / Focus to do
-4. [DJi Tello Android](https://jalcocert.github.io/JAlcocerT/desktop-apps-with-rust/#tello-x-rust)
-
-Calculators (CSR based)			
-
-AI powered podcast (?)	Get a Blog (or how to ebook)	ES/EN finance blog ~ 
-
-PyStocks | LiberoCompass/LiberoPortfolio - Web	Twitter/X
-	E-Comerce CozyKnittingClub		travelmap
-	knitting app para medidas - vs excel based		polar steps
-			countries been app / find penguins
-	Daily Stoic - AI Powered Web Podcast (Text2Audio + YT?)		
-	openengineer.ing		
-
-Intentar venta en allegro de 3dprints 
-Cajas para PCs 
-Utiles para cocina 
-Utiles para bicicletas 
-
-Bodas - SlubneChwile				
-~~Portfolio CreAItor	Wordpress MigrAItion~~
-~~CV CreAItor,Speech RAIter,AIssistant - PPT, ...~~			
-
-YT Tech Videos - JAlcocerTech
-
-YT Shorts/Videos 4K: Ufolding Data / IoTrack
-* ~~YT Videos with Streamlit // FinanceInMotion // visualAIzed~~
-
-YT - GoPro/DJI Telemtry Overlay Python
-* ~~PyStocks - Publish it on X/Reddit (?) ? RStocks Re-Bump?~~
-* ~~LibrePortfolio.fyi (ES)~~
-* ~~[PyVacAItions](https://jalcocert.github.io/JAlcocerT/py-vacations/#conclusions) // TripAdvAIsor~~
-* ~~Real Estate Inv Calculator (Streamlit & Reflex)~~
-* ~~Real Estate Paint Estimaitor with AI~~
-* ~~app lista negra (orlandos)~~
-			
-~~AI Powered shorts ~ PyStocks~~
-
-YT Tech Videos - JAlcocerTech. You dont need that much tech skills, but marketing skills `https://www.vrsen.ai/`		
-
-YT Shorts/Videos 4K: BeyondaJourney / IoTrack				
-
-YT Videos with Streamlit // FinanceInMotion // visualAIzed				
-
-Finance in Motion / Unfolding Data (YT + ChartJS / Matplotlib / Remotion)			AI Powered shorts ~ PyStocks	
-
-Automations n8n chatbots etc				
-
-{{% /details %}}
-
-
-```mermaid
-graph LR
-    A[1. Get Money & Earn Active Income] --> B[2. Save It & Build Cash Collateral]
-    B --> C[3. Choose Elite Assets You'd Own Forever]
-    C --> D[4. Sell Cash-Secured Puts Step 1]
-    
-    D -->|Option Expires Worthless| E[Collect Put Fee & Keep Cash]
-    E --> D
-    
-    D -->|Stock Drops Below Strike| F[5. Force-Assigned Shares at a Discount]
-    F --> G[6. Sell Covered Calls Step 2]
-    G -->|Collect Option Rent + Organic Dividends| G
-    
-    G -->|Stock Rallies Past Strike| H[Shares Called Away at a Profit]
-    H -->|Capital Returned as Cash + Capital Gains| B
-
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style C fill:#bbf,stroke:#333,stroke-width:2px
-    style D fill:#ffcccb,stroke:#333,stroke-width:2px
-    style G fill:#d4edda,stroke:#333,stroke-width:2px
-```
-	
-
-> Options to take into consideration when creating: *brand colors, seo, check links, no 404*
-
-That moment when you realized that you have been doing service all the time.
-
-And that R&D was all that time dedicated to skills upgrades.
-
-Using time...to enhance the human capital you got.
-
-Crazy.
-
-Marketing with `cold emails` where the applications you sent to companies with BANT.
-
-> If you present an offer to people with BANT and does not work, is it broken?
-
-> > Any offer and its pricing has
-
-And doing interviews? 
-
-You guessed it: sales.
-
-```mermaid
-graph LR
-    %% Unit Economics Engine
-    subgraph Engine [Unit Economics Engine]
-        P[Price] --> M1{x}
-        Q[Quantity/Volume] --> M1
-        M1 -- "Revenue" --> GM[Gross Margin %]
-        GM -- "Gross Profit" --> OM[Operating Margin %]
-        OM -- "Operating Income" --> IB[Interest/Borrowing Cost]
-        IB -- "EBT" --> TB[Tax Burden %]
-        TB -- "Net Profit" --> A
-    end
-
-    %% Main Flow
-    A[Business Net Profit<br/>Focus] -- "5x Life Expenses" --> B{Allocation Hub}
-
-    %% Distribution Branches
-    B -- "x2.5 (50%)" --> C["Keep & Grow Wealth<br/>(Diversify)"]
-    B -- "x1.5 (30%)" --> D[Tax]
-    B -- "x1.0 (20%)" --> E[Lifestyle]
-
-    %% Styling
-    style Engine fill:#f0f4f8,stroke:#0056b3,stroke-width:2px
-    style A fill:#f9f,stroke:#333,stroke-width:2px
-    style B fill:#fff,stroke:#333,stroke-dasharray: 5 5
-    style C fill:#d4edda,stroke:#28a745,stroke-width:2px
-    style D fill:#f8d7da,stroke:#dc3545,stroke-width:1px
-    style E fill:#fff3cd,stroke:#ffc107,stroke-width:1px
-```

@@ -2,7 +2,7 @@
 title: "Aerospace 101 x DIY 1S Drone"
 date: 2026-06-25
 draft: false
-tags: ["Fluids","Electronics","Betaflight FPV","ERLS x Edge TX","Propulsion x Aerodynamics"]
+tags: ["Fluids","Electronics","Betaflight FPV","ERLS x Edge TX","Propulsion x Aerodynamics","UART"]
 description: 'What are aerospace engineers having in mind? Dron BOM to figure out.'
 url: 'aerospace-101'
 math: true
