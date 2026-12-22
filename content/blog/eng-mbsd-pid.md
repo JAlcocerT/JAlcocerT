@@ -1,8 +1,8 @@
 ---
 title: "Controlling: cars, bikes and heat pumps or whatever"
-date: 2026-12-18
+date: 2026-12-23
 draft: false
-tags: ["MBSD x 3D Simulation","PID","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy"]
+tags: ["MBSD x 3D Simulation","PID","FRF vs Transfer Function","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy"]
 description: 'From Control/System Theory, SISO, MIMO...to Hydronic design?'
 url: 'pid-controlling'
 math: true
@@ -19,9 +19,6 @@ How different control theory from my automatic watering setup for crop intellige
 
 Be a system theory pro with PIDs?
 
-PID
-
-margen de fase
 
 <!-- https://www.youtube.com/watch?v=dFudZiQ5ocY -->
 
@@ -50,7 +47,7 @@ Here is how the two relate to your greenhouse project:
 
 ---
 
-## 1. Systems Theory: The "Big Picture"
+1. Systems Theory: The "Big Picture"
 
 Systems theory is the study of how different parts interact to create a whole. In your case, the "System" isn't just the greenhouse; it's an interconnected web:
 
@@ -64,8 +61,7 @@ For example, if you open the window to lower heat (Temperature System), you acci
 
 Systems theory helps you understand that you can't change one knob without affecting the other.
 
-
-## 2. Control Theory: The "Action"
+2. Control Theory: The "Action"
 
 Control theory is the math and logic used to make that system behave the way you want. It focuses on the **Feedback Loop**.
 
@@ -89,14 +85,11 @@ Engineers love these four-letter categories to describe how "busy" a system is:
 * **MIMO (Multiple-Input Multiple-Output):** * *Example:* Temp and Humidity sensors controlling windows, fans, and a mister system all at once.
     * *Vibe:* Complex. This is where variables start "fighting" each other.
 
-
-Bingo. You've hit the "Level 2" of control theory. 
-
 The **Transfer Function** is exactly that: a mathematical bridge that moves you from the **Time Domain** (where things are messy and involve calculus) to the **Frequency Domain** (where things are algebraic and much easier to manipulate).
 
 Here’s why we do that:
 
-## 1. Why Frequency Space? (The Laplace Transform)
+1. Why Frequency Space? (The Laplace Transform)
 In the real world (Time Domain), your greenhouse temperature changes according to an ODE. Solving those usually involves integration, which is a pain. 
 
 By using the **Laplace Transform**, we swap the time variable ($t$) for a complex frequency variable ($s$). 
@@ -109,45 +102,40 @@ $$G(s) = \frac{Y(s)}{U(s)}$$
 
 Where $Y(s)$ is your output (Temp) and $U(s)$ is your input (Window Position).
 
+2. What the "Frequency" actually tells you
 
-
----
-
-## 2. What the "Frequency" actually tells you
 In a greenhouse, "frequency" isn't about radio waves; it’s about **response speed**.
 * **Low Frequency:** Slow changes, like the sun moving across the sky over 12 hours. Your PID handles this easily.
 * **High Frequency:** Rapid changes, like a sensor "flickering" or a sudden gust of wind. If your controller reacts too fast to these high frequencies, your window motor will jitter and burn out.
 
 By looking at the transfer function in frequency space, you can design a **Filter** to ignore the high-frequency noise and only react to the actual temperature trends.
 
----
+3. The "Bode Plot" (The ultimate ODE Diagram)
 
-## 3. The "Bode Plot" (The ultimate ODE Diagram)
-Since you asked about diagrams earlier, the **Bode Plot** is the king of frequency space diagrams. It shows:
+Since you asked about diagrams earlier, the **Bode Plot** is the king of frequency space diagrams. 
+
+It shows:
 1.  **Magnitude:** How much does the window movement actually affect the temp?
 2.  **Phase:** How long is the "lag" between the window opening and the sensor feeling the drop?
 
 If the lag (phase shift) is too big and your "Gain" (magnitude) is too high, the system will start oscillating wildly. This is called **Instability**, and the Bode Plot tells you exactly when it's going to happen.
 
+4. Bringing it back to your Greenhouse
 
-
----
-
-## 4. Bringing it back to your Greenhouse
 Even if you never write the $G(s)$ equation, you are "feeling out" the frequency response when you tune your PID:
+
 * If you increase the **Integral (I)** term, you are improving the "Low Frequency" accuracy (making sure the temp hits the target eventually).
 * If you increase the **Derivative (D)** term, you are trying to predict "High Frequency" changes (catching the temp before it overshoots).
 
-Do you have a background in math or engineering, or are you just "dangerously curious" because of this project? (It's a great way to learn!)
-
----
 
 ## Why SISO is the "Gold Standard" for Beginners
+
 If you can treat your greenhouse as a **SISO** system, your life becomes much easier. 
 
 Even if you have humidity sensors, many people choose to "ignore" them for the primary control logic and just run a **SISO PID loop** for temperature. They then treat humidity as a **"Safety Override"** (e.g., "If humidity > 90%, open windows regardless of what the temp PID says").
 
 ### The "Transfer Function" Concept
+
 In a SISO system, control theorists often look for the **Transfer Function**. This is a mathematical shorthand (usually written as $H(s)$ or $G(s)$) that describes exactly how much the output changes for every unit of change in the input.
 
 $$G(s) = \frac{Output(s)}{Input(s)}$$
@@ -156,12 +144,13 @@ $$G(s) = \frac{Output(s)}{Input(s)}$$
 
 Even without the math, you are essentially trying to "find" this relationship by tuning your PID gains. You're asking: *"If I move the window 10%, how many degrees does the temperature drop?"* That ratio is the heart of SISO control.
 
-Are you planning to write the code for this yourself (like on an Arduino or Raspberry Pi), or are you looking at off-the-shelf PID controllers?
 
 ---
 
 ## 3. The "Black Box" vs. "White Box"
+
 This brings us back to your question about equations:
+
 * **White Box (Model-Based):** You use ODEs because you know exactly how the system works internally. You have equations for the thermal conductivity of the glass and the airflow of the vents.
 * **Black Box (Data-Driven):** This is what you are doing with a PID. You don't care about the internal physics equations; you just watch the input (sensor) and the output (window) and adjust the "gains" until it works.
 
@@ -377,6 +366,9 @@ Who could have guessed that in the end of the day reality matters more than mode
 
 Boooom.
 
+Do you have a background in math or engineering, or are you just "dangerously curious" because of this project? (It's a great way to learn!)
+
+Become *dangerously curious*:
 
 {{< cards >}}
   {{< card link="https://consulting.jalcocertech.com" title="Consulting Services" image="/blog_img/entrepre/consulting.png" subtitle="Consulting - Tier of Service" >}}
@@ -401,12 +393,11 @@ $$H(s) = \frac{Y(s)}{X(s)}$$
 
 where $s = \sigma + j\omega$.
 
-An **FRF** is simply the Transfer Function evaluated only along the imaginary axis ($s = j\omega$).
+An **FRF** is simply the **Transfer Function** evaluated only along the imaginary axis ($s = j\omega$).
 
 In other words, we assume the transient parts of the signal ($\sigma$) have died out, and we are only looking at the steady-state sinusoidal response.
 
 $$FRF(\omega) = H(j\omega)$$
-
 
 2. Structural Dynamics vs. Control Theory
 
@@ -427,7 +418,6 @@ In Control Theory, you use a **Nyquist Plot** (a polar plot of the Transfer Func
 In our **Active Mass Damping** chapter, the "Actuator Delay" we discussed is a classic Nyquist problem. 
 
 If the phase shift caused by the delay reaches $180^\circ$ while the gain is still high, the Nyquist plot "encircles" the critical point $(-1, 0)$, and your vibration canceller becomes a vibration **amplifier**.
-
 
 In the mbsd series, we have been using **FRFs** to describe:
 
@@ -459,9 +449,9 @@ linear models — same mathematical object as a measured FRF, just a
 different origin. Conversely, control engineers do measure transfer
 functions experimentally too (system identification).
 
+> **Would you like to see how the Nyquist plot for our I4 engine looks when we add that 4ms actuator delay? It’s a very visual way to see the system "crossing the line" into instability.**
 
-
-**Would you like to see how the Nyquist plot for our I4 engine looks when we add that 4ms actuator delay? It’s a very visual way to see the system "crossing the line" into instability.**
+### margen de fase
 
 ### Bode vs Nyquist
 
@@ -524,13 +514,11 @@ Whether it's a software loop or a physical box, the signal flow is always:
 
 #### PID Examples
 
-You’ve nailed it. A microcontroller itself is just the "brain" (the hardware), but when you load **PID logic** onto it, it becomes a **PID Controller**. 
+A microcontroller itself is just the "brain" (the hardware), but when you load **PID logic** onto it, it becomes a **PID Controller**. 
 
 In modern engineering, we rarely build separate physical boxes for every task; we just run dozens of "PID loops" simultaneously inside the car's or drone's main computer.
 
----
-
-## 1. The Drone: A High-Speed PID Balancing Act
+1. The Drone: A High-Speed PID Balancing Act
 A drone is the ultimate example of PID in action because a quadcopter is **inherently unstable**. If the computer stops calculating for even a second, it falls like a stone.
 
 * **The Sensors:** Gyroscopes and Accelerometers (measuring tilt angle).
@@ -540,11 +528,7 @@ A drone is the ultimate example of PID in action because a quadcopter is **inher
     * **D (Derivative):** "I’m moving back to center very fast; slow down the motor thrust now so I don't over-tilt to the right."
 * **The Output:** Pulse Width Modulation (PWM) signals to the four Electronic Speed Controllers (ESCs) that drive the motors.
 
-
-
----
-
-## 2. The Car: Fuel Injection and Cruise Control
+2. The Car: Fuel Injection and Cruise Control
 Modern cars are essentially a network of dozens of PID loops talking to each other.
 
 * **Fuel Injection (Lambda Control):** The car has an Oxygen sensor in the exhaust. If it senses too much oxygen (lean), the PID tells the fuel injectors to stay open a few milliseconds longer.
@@ -555,10 +539,8 @@ Modern cars are essentially a network of dozens of PID loops talking to each oth
     * **The Math:** If you hit a hill and your speed drops, the "P" term opens the gas. As you crest the hill, the "D" term sees the speed increasing and backs off the gas before you go over the speed limit.
 
 
+3. The "Loop" is the Key
 
----
-
-## 3. The "Loop" is the Key
 The reason we call it a **PID Loop** is that the code usually looks something like this inside the microcontroller:
 
 ```python
@@ -577,9 +559,7 @@ while True:
     sleep(0.01) # Run 100 times per second
 ```
 
----
-
-## 4. Why Use a Microcontroller for Your Greenhouse?
+4. Why Use a Microcontroller for Your Greenhouse?
 
 For your greenhouse, using a microcontroller (like an ESP32 or Arduino) is better than a "dumb" mechanical thermostat because:
 
@@ -587,13 +567,14 @@ For your greenhouse, using a microcontroller (like an ESP32 or Arduino) is bette
 2.  **Logging:** You can send the data to your phone or a database to see a "history graph" of your greenhouse.
 3.  **Complex Logic:** You can tell the windows to "Close if it starts raining" (using a rain sensor) or "Close if it's too windy" (using an anemometer), which a simple PID box can't do.
 
-### One Final Thought on "Stability"
+One Final Thought on "Stability"
 
-In a drone, the PID loop runs **4,000 times per second** because things change fast. In your greenhouse, the temperature changes slowly, so your PID loop might only need to run **once every 10 seconds**. 
+In a drone, the PID loop runs **4,000 times per second** because things change fast. 
+
+In a greenhouse, the temperature changes slowly, so your PID loop might only need to run **once every 10 seconds**. 
 
 If you run a greenhouse PID too fast, you'll wear out your window motors because they'll try to react to every tiny "flicker" in the sensor data!
 
-Does the idea of "tuning" the speed of the loop make sense for your specific project?
 
 ### References
 

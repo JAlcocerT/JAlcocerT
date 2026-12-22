@@ -136,7 +136,7 @@ The p-value resulting from the test is compared to a pre-defined significance le
 
 ### Conditional Probability
 
-Yes, conditional probability plays a role in A/B testing, though not always explicitly in the core t-test calculations.
+Conditional probability plays a role in A/B testing, though not always explicitly in the core t-test calculations.
 
 The **Bayesian formula** is simply:
 
@@ -150,7 +150,6 @@ where:
 * P(B|A) is the likelihood 
 * P(A) is the prior probability 
 * P(B) is the marginal likelihood (or evidence) 
-
 
 Here's how:
 

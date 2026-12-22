@@ -345,11 +345,14 @@ npx wrangler pages deploy dist --project-name=gopro-telemetry-overlay
 
 <!-- https://youtu.be/1l7Q3Ul4Yh0 -->
 
-{{< youtube "1l7Q3Ul4Yh0" >}}
+{{< youtube "ULrgPXyJAGE" >}}
 
-> This one superseeds apexsim: 
+<!-- 
+https://youtu.be/ULrgPXyJAGE -->
 
-GoPro Telemetry extractor``
+> This one superseeds apexsim  & go-karting:)
+
+GoPro Telemetry extractor and embeded `https://www.jalcocertech.com/tools/gopro-hud/`
 
 GoPro Lap Optimization with CasAdi x IPOPT: `https://www.jalcocertech.com/tools/optimum-lap-calculator/`
 
@@ -361,7 +364,7 @@ A fast lap is an optimization problem of minimizing t, while being constrained i
 
 3. Speech Sparring,*which superseeded my workflow using `https://app.fireflies.ai/perks`* around [TTS/STT](https://jalcocert.github.io/JAlcocerT/py-vacations/#poc-trip-x-adk)
 
-4. Motor/bike simulator with 9-DOF in a regular web page, for which Pyodide and threeJs helped a ton :)
+4. Motor/bike simulator with 9-DOF in a regular web page, for which Pyodide and ThreeJs helped a ton :)
 
 > and one for an exo-car: https://app.multibodysystemsdynamics.com/drive
 
@@ -384,9 +387,9 @@ BLDC pump
 
 vs stepper/servos (brushed) like the sg90
 
-https://levels.io/
+`https://levels.io/`
 
-Compensations be like https://www.levels.fyi/2025/
+Compensations be like `https://www.levels.fyi/2025/`
 
 > https://www.levels.fyi/heatmap/europe/
 
