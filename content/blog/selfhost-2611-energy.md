@@ -294,6 +294,8 @@ Ive covered recently few projects that help with house design: [house planner](h
 
 > > Having in mind geo tools like [blenderGIS](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/#blender-x-gis) or RustGIS can be helpful!
 
+You can also have a look to: `https://www.jalcocertech.com/tools/sunlight-simulator/`
+
 #### What to do with excess sun energy?
 
 An [AC](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#which-ac-is-enough-for-my-house)/heat pump?
@@ -449,7 +451,7 @@ Also used this chance to improve the DNS setup:
 
 #### x DNS
 
-Technitium x [Unbound](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#unbound-dns) has been interesting in the dell xps9350 and omarchy.
+Technitium x [Unbound](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#unbound-dns) has been interesting in the dell **xps 9350** and omarchy.
 
 {{< callout type="info" >}}
 This laptop consumes idle 5w!
@@ -624,6 +626,9 @@ The clearest real-world measurements are probably the fridge (~0.5 kWh/day), hom
 Its lovely to find ppl that also share their data: https://www.youtube.com/@r0b3r
 
 {{< youtube "dd8lXZEvdXM" >}}
+
+714kwh for a feb (1800kwh a winter), compared to a [250kwh/3 in south ES](https://github.com/JAlcocerT/poc/tree/main/aerothermics/z-facturas-es) or a [2600kwh for a winter in PL](https://github.com/JAlcocerT/poc/blob/main/aerothermics/z-energy-warsaw-vs-spain.md)
+
 <!-- 
 https://www.youtube.com/watch?v=dd8lXZEvdXM -->
 

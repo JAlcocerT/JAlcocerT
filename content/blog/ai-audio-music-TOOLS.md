@@ -7,7 +7,6 @@ description: 'Tryign to Make music with AI?'
 url: 'music-with-ai-tools'
 ---
 
-
 **TL;DR**
 
 Few years back I helped a friend to create a song and publish it to spotify.
@@ -35,7 +34,6 @@ You have multiple options to create music with AI, including ready-to-use platfo
 
 - **Collaborative AI Platforms**: Some tools leverage crowd-sourced or evolving AI models to generate music that you can customize.
 
-
 {{< cards >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/interesting-apis/#11labs" title="Tinkering with 11labs - Post ↗" image="/blog_img/GenAI/elevenlabs/11labs-download-tts.png" subtitle="ElevenLabs music creation via API" >}}
 {{< /cards >}}
@@ -62,6 +60,8 @@ I particularly enjoyed CoquiTTS: https://jalcocert.github.io/JAlcocerT/local-ai-
 * https://jalcocert.github.io/JAlcocerT/audio-recap/#the-fastapi-speech-rater
 
 ![Fast API x Astro Theme Connected Showing Admin Panel to record or TTS or S2T](/blog_img/GenAI/audio/fastapi-astro-signedin-dash.png)
+
+### Selfhosted music
 
 {{< cards cols="1" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/gonic" title="Gonic | Docker Config 🐋 ↗" >}}

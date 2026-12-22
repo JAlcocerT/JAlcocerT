@@ -44,9 +44,18 @@ From all those: **voicebox** was the clear winner to me.
 
 ### Selfhosted music server
 
-Just [setup Gonic](https://fossengineer.com/selfhosting-gonic/) or Navidrome.
+Just [setup Gonic](https://fossengineer.com/selfhosting-gonic/) or Navidrome are nice for a [music homelab](https://jalcocert.github.io/JAlcocerT/music-with-ai-tools/)
 
-If you like CLIs: https://fossengineer.com/cliamp-terminal-music-player/
+{{< cards cols="1" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/gonic" title="Gonic 🐋 ↗" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/jellyfin" title="Jellyfin 🐋 ↗" >}}
+{{< /cards >}}
+
+Modern alternatives?
+
+See: https://github.com/swingmx/swingmusic, [sonixd or feishin](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-oct-2025/#more-stuff-lately)
+
+If you like CLIs, have [a look to cliamp](https://fossengineer.com/cliamp-terminal-music-player/)
 
 ## AI x Music
 

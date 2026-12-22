@@ -31,10 +31,7 @@ All those backups, monitoring, IoT...
 
 Yes, all that.
 
-
 https://mermaid.js.org/syntax/entityRelationshipDiagram.html 
-
-https://github.com/swingmx/swingmusic
 
 
 ## HomeLab x OSS
@@ -98,7 +95,6 @@ Security, OSTINT etc matters and these can help:
 
 2. For security monitoring, consider [these homelab hardening notes](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-bip/#homelab-hardening) and [skills](https://github.com/JAlcocerT/poc_webs_magnet/tree/master/.agents/skills/security-audit/scripts)
 
-
 You can try these: [wp](https://github.com/JAlcocerT/Home-Lab/tree/main/wordpress), [ghost](https://github.com/JAlcocerT/Home-Lab/tree/main/ghost)...
 
 But do you really have to?
@@ -133,7 +129,6 @@ Or your services & wifi
 
 ## Networking
 
-
 * http://192.168.1.2:3034/hermesagent/pi-connectivity
 #http://192.168.1.2:3034/hermesagent/tr471-checks
 #http://192.168.1.2:3034/hermesagent/selfhosted-connectivity
@@ -141,7 +136,6 @@ Or your services & wifi
 #https://github.com/JAlcocerT/hermesagent/tree/tinker/hermesagent/pi-connectivity
 
 sqlite vs duck vs `https://github.com/facebook/rocksdb/` *which is the one that conduit uses*
-
 
 `https://www.pragmaticengineer.com/`
 
@@ -153,17 +147,12 @@ https://www.bitdoze.com/self-hosted-apps-cloudflare-workers/#second-brain--723-
 https://www.bitdoze.com/deploy-emdash-cloudflare-workers/
 https://www.bitdoze.com/emdash-send-email/
 
-
 * `https://selfhosted.show`
-
 * `https://github.com/Pouzor/homelable`
 
 Self-hosted homelab infrastructure visualizer — interactive network diagram with live status monitoring
 
-
 `https://networkingtoolbox.net/`
-
-
 `https://github.com/henrygd/beszel/releases/tag/v0.21.0`
 `https://beszel.dev/guide/wifi`
 
@@ -180,7 +169,6 @@ But [technitium](https://fossengineer.com/selfhosting-technitium-dns/) has been 
 * `https://selfh.st/survey/2026-results/`
 
 Some DNS just in case that there is `https://hayahora.futbol/`, you can try [XDP](https://xdp.es/about) 
-
 
 {{< callout type="warning" >}}
 Forcing [XDP via DoT](https://fossengineer.com/xdp-dns-linux/) allow to see all my sites under cf, with just regular DNS over UDP most of them. Just that when using the laptop under another CM without DoT was blocking my internet
@@ -199,7 +187,6 @@ nano /etc/systemd/resolved.conf
 ### Back-Ups
 
 Ive built on [top of proton cli a RUST desktop app](#protoncli-x-rust) to finally have one solution that is good enough to sync and see all online files.
-
 
 #### Your Videos and Media
 
@@ -233,6 +220,8 @@ git clone /JalcocerT/foldergram
 
 High performance self-hosted photo and video management solution.
 
+For a TTS/music server, see [this](https://jalcocert.github.io/JAlcocerT/selfhosted-tts/#selfhosted-music-server)
+
 ### Home Automation / IoT
 
 After storing Shelly and TRV valve for few weeks, the sqlite has grown its records quite a lot.
@@ -249,12 +238,11 @@ You can use `https://github.com/FiloSottile/mkcert`
 
 > A simple zero-config tool to make locally trusted development certificates with any names you'd like.
 
-But Traefik was a nice local setup for https
+But Traefik was a nice local setup for https and bring compatibility with TinyAuth and more advanced setups like [authelia](https://www.authelia.com/integration/proxies/traefik/)
 
 {{< callout type="warning" >}}
 Create the **A DNS Record** pointing to the Pi home address, like `pi-portainer.jalcocertech.xyz` before spinning the Traefik container!
 {{< /callout >}}
-
 
 #### SSL x HTTPs
 
@@ -404,10 +392,11 @@ A fast lap is an optimization problem of minimizing t, while being constrained i
 
 9. Prep [ppl/ulm theory](https://jalcocert.github.io/JAlcocerT/aircraft-engine-analysis/#preparing-the-practical)
 
-
 ---
 
 ## Conclusions
+
+Ready for BUGmaggedon?
 
 BLDC pump
 
@@ -800,6 +789,10 @@ pie title Monthly Electricity (Kwh)
 
 For a 70m2 i was using ~37kwh/year to maintain a ~confortable temp with 1kw during winter months, [this kpi](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#w-per-m3-per-k) had help of surrounded neighbours
 
+> In a [pure winter month](https://github.com/JAlcocerT/poc/blob/main/aerothermics/z-energy-warsaw-vs-spain.md#warsaw-a-full-year), i used ~700kwh of heat compared to ~100kwh of electricity
+
+> > As there are months were i dont need to heat, overal in a year the heat energy expenditure is a x2
+
 3. **Transport**: in case that you charge an EV at home, [from ~12.9 kWh/100 km](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#energy-data-points) of the cupra i measured to ~20kWh/100 km @ 70 km/h avg if you go faster in less ideal conditions or say a diesel of ~5l/100km would be ~50kw at 100km/h, aka 50kwh/100 km
 
 In spain, the avg car does 10k km a year, hence 500 kwh/month
@@ -808,15 +801,24 @@ In spain, the avg car does 10k km a year, hence 500 kwh/month
 The ~2000kwh/month figure I got from [this post](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#solar) still dont make sense to me, *even for the US* and accounting for the 3 above sections
 {{< /callout >}}
 
-[Some ppl](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) overpay for solar setup, which reduces ROI and missallocate resources that could be directed towards a battery to help in case of blackouts
+[Some ppl](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) overpay for solar setup, which reduces ROI and missallocate resources that could be directed towards a battery to help [in case of blackouts](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#blackout-prep-work)
+
+
+{{< callout type="info" >}}
+The overall picture if you move around with an ICE engine instead of [exploring the world with a bike](https://jalcocert.github.io/JAlcocerT/blog/summary23/)
+{{< /callout >}}
 
 ```mermaid
-pie title Sample Total Energy Spent kwh
+pie title Sample Yearly Energy Spent kwh
          "Elec" : 1250
          "Heat Rooms" : 2500
          "Hot Water" : 1500
          "Transport" : 5000
 ```
+
+> Depending on [the country](https://github.com/JAlcocerT/poc/tree/main/aerothermics/z-facturas-es) and [home](https://github.com/JAlcocerT/poc/tree/main/aerothermics/video-two-homes), you could get ~2500kwh electr + some gas for hot water
+
+> > You could also realize that you are using 700kwh for ac a summer, aka moving ~25kwh/day of heat to the outside, but you are getting ~1.5kw/m2 in 
 
 #### Serverless
 
