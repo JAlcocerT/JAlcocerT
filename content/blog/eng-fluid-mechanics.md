@@ -3,7 +3,7 @@ title: "Fluidssss"
 date: 2026-05-06
 draft: false
 tags: ["Fluid Dynamics","Betz","Volumetric Efficiency","Bernuli","Euler"]
-description: 'The physics of fluids. With OpenFoam'
+description: 'The physics of fluids. With OpenFoam and projectchrono'
 url: 'fluids'
 math: true
 ---
@@ -299,7 +299,7 @@ While the "math" matches up beautifully for **Laminar Flow** (smooth water), it 
 
 1. `https://github.com/projectchrono/chrono`
 
-> High-performance C++ library for multiphysics and multibody dynamics simulations
+> High-performance C++ library for **multiphysics** and multibody dynamics simulations
 
 2. `https://github.com/OpenModelica/OpenModelica`
 

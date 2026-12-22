@@ -685,11 +685,11 @@ $$H_{V,\text{env}} = \frac{1{,}033{,}600}{167.75 \times 672 \times 21.6} = \math
 * **Use $H_{V,\text{eff}}$ (~0.28 W/(m³·K))** to predict **your actual utility bills** when you live in the flat normally.
 * **Use $H_{V,\text{env}}$ (~0.45–0.50 W/(m³·K))** to **size a heat pump or radiators**, because engineers size equipment for a cold, cloudy night when solar gain is zero and you want margin to warm the flat up if it was left unheated.
 
-#### Correction factors
+**Correction factors**
 
 Yes—that graphic matches the exact math we just walked through, showing how **radiator heat output** is compared against **whole-home heat loss** at a specific operating point (*"Un día normal de invierno · 0 °C fuera"* = "A normal winter day · 0 °C outside").
 
-### Left Side: Radiator Heat Emission (`EMISIÓN RADIADORES`)
+Left Side: Radiator Heat Emission (`EMISIÓN RADIADORES`)
 
 * **Base formula:** $Q = n \cdot Q_{50} \cdot (\Delta T / 50)^{1.3}$ (where $n = 120$ radiator elements/ribs and $Q_{50} = 140\text{ W}$ per element at $\Delta T = 50\text{ K}$)
 
@@ -705,31 +705,23 @@ Yes—that graphic matches the exact math we just walked through, showing how **
 
 * **Total radiator output (`POTENCIA`):** $120 \times 140\text{ W} \times 0.255 \approx 4.29\text{ kW}$
 
-
-
-### Right Side: House Heat Loss (`PÉRDIDAS DE LA CASA`)
+Right Side: House Heat Loss (`PÉRDIDAS DE LA CASA`)
 
 * **Base formula:** $Q = G \cdot V \cdot \Delta T$
 
-
 * **Volume (`VOLUMEN`):** $140\text{ m}^2 \times 2.5\text{ m} = 350\text{ m}^3$
-
 
 * **Heat loss coefficient (`G`):** $0.60\text{ W}/(\text{m}^3\cdot\text{K})$ (referenced from a 2003 building standard, NBE-CT-79)
 
-
 * **Indoor–outdoor difference ($\Delta T$):** $20^\circ\text{C} - 0^\circ\text{C} = 20\text{ K}$
-
 
 * **Required heating power (`POTENCIA`):** $0.60 \times 350 \times 20 = 4.20\text{ kW}$
 
-
-
-### Bottom Line (`4,29 kW ≥ 4,20 kW · Cuadra`)
+Bottom Line (`4,29 kW ≥ 4,20 kW · Cuadra`)
 
 At $40^\circ\text{C}$ flow water and $0^\circ\text{C}$ outside, the radiators can deliver **4.29 kW**, which slightly exceeds the **4.20 kW** needed to hold $20^\circ\text{C}$ indoors (*"Cuadra"* = it matches/balances out).
 
-### How to Apply This to Your Own Setup
+How to Apply This to Your Own Setup
 
 * **Swap the two sides for your goal:** In the graphic, $G$ is assumed ($0.60$) to check if the radiators are big enough. For your flat, if you measure average radiator output $P_{\text{rad}}$ (in Watts) and average indoor/outdoor temperatures, you solve for $G$ instead:
 
@@ -739,14 +731,13 @@ $$G = \frac{P_{\text{rad}}}{V \times (T_{\text{in}} - T_{\text{out}})}$$
 1. The graphic uses **mean water temperature** $(T_{\text{supply}} + T_{\text{return}})/2$, not surface temperature—surface metal is usually a bit cooler, and multi-panel/finned radiators aren't always counted by simple "elements" like cast-iron column radiators.
 2. A multi-unit apartment shares walls, floors, and ceilings with neighboring flats, so its effective $G$ (and actual heat demand) can differ noticeably from a detached house with four exposed walls and a roof.
 
-
 In that graphic, the **correction factor** (`FACTOR`) is the multiplier that scales a radiator's rated heat output at standard test conditions ($\Delta T = 50\text{ K}$) down—or up—to match its actual operating temperature difference:
 
 $$\text{Factor} = \left(\frac{\Delta T}{50}\right)^{1.3}$$
 
 where $\Delta T = T_{\text{mean radiator}} - T_{\text{room}}$.
 
-### How It Works in the Graphic
+How It Works in the Graphic
 
 In the example shown, the radiators are tested/rated at a **50 K** difference between radiator and room air, while on that day they run much cooler:
 
@@ -757,7 +748,7 @@ In the example shown, the radiators are tested/rated at a **50 K** difference be
 
 Because `0.255` is less than `1`, the radiator only puts out **25.5%** of its rated $\Delta T_{50}$ capacity at those temperatures.
 
-### Quick Reference for Different $\Delta T$ Values
+Quick Reference for Different $\Delta T$ Values
 
 Assuming room air is $20^\circ\text{C}$:
 
@@ -769,21 +760,21 @@ Assuming room air is $20^\circ\text{C}$:
 | **$55^\circ\text{C}$** | $35\text{ K}$ | **0.629** | ~62.9% |
 | **$70^\circ\text{C}$** | $50\text{ K}$ | **1.000** | 100% (standard test reference) |
 
-### What to Keep in Mind
+What to Keep in Mind
 
 * **Below $1.0$ when running cool:** Modern low-temperature heating (like $35\text{–}45^\circ\text{C}$ water) usually gives a factor around **$0.15\text{–}0.45$**, which is why big radiators or many elements are needed when water isn't piping hot.
 * **Above $1.0$ if running hotter:** If a radiator runs above $\Delta T = 50\text{ K}$ (for example, $75^\circ\text{C}$ mean in a $20^\circ\text{C}$ room $\rightarrow \Delta T = 55\text{ K}$), the factor is slightly greater than `1` ($\approx 1.13$).
 
 Not a "stupid" formula—more of a **practical engineering shortcut** built on top of real physics.
 
-### Why It Looks Like a Shortcut
+Why It Looks Like a Shortcut
 
 Instead of solving fluid dynamics (air velocities, boundary layers, turbulence) for **convection** and integrating view factors + fourth-power temperatures ($T^4$) for **radiation** separately for every radiator shape, heating engineers take a shortcut:
 
 1. **Test once at a standard benchmark ($\Delta T = 50\text{ K}$):** Labs (like EN 442 testing) measure the total real heat output—both convection and radiation combined—for a given radiator model at a standard temperature difference.
 2. **Wrap the real physics into a power law:** Across normal room and radiator temperatures, the combined curve of convection + radiation happens to follow $(\Delta T / 50)^n$ very closely, with $n$ usually around **$1.25$ to $1.35$** (commonly **$1.3$**).
 
-### When It Works Well vs. When It Falls Short
+When It Works Well vs. When It Falls Short
 
 * **Why it's actually useful:** For sizing radiators or estimating output without running a CFD simulation, $(\Delta T / 50)^{1.3}$ is surprisingly accurate—typically within a few percent—as long as you use the right rated output at $\Delta T = 50\text{ K}$ and the right mean temperature.
 * **Where it's rough:** It hides *how* the heat leaves the radiator (convection vs. radiation split), assumes normal airflow around the radiator (enclosing it in a tight cover or heavy curtains changes things), and uses a single exponent rather than modeling every physical detail from scratch.
@@ -798,9 +789,7 @@ $$Q_{\text{tot}}(\Delta T) = Q_{\text{conv}}(\Delta T) + Q_{\text{rad}}(\Delta T
 
 where $\Delta T = T_s - T_\infty$ (or $T_m - T_\infty$ in standard radiator rating notation, using Kelvin for temperature differences; let $T_s$ be effective surface/mean temperature in $\text{K}$ and $T_\infty$ be ambient air/room temperature in $\text{K}$).
 
----
-
-### 1. Natural Convection Scaling ($Q_{\text{conv}}$)
+1. Natural Convection Scaling ($Q_{\text{conv}}$)
 
 For a vertical surface or horizontal cylinder/finned array in natural convection, the average Nusselt number has the standard correlation form:
 
@@ -821,9 +810,7 @@ For a radiator operating across laminar/transitional/turbulent local zones (plat
 
 $$Q_{\text{conv}}(\Delta T) \propto (\Delta T)^{1.25 \text{ to } 1.33}$$
 
----
-
-### 2. Thermal Radiation Scaling ($Q_{\text{rad}}$)
+2. Thermal Radiation Scaling ($Q_{\text{rad}}$)
 
 Assuming a gray surface with emissivity $\varepsilon$ inside a large isothermal enclosure at $T_\infty$ (view factor $F_{s\to\infty} \approx 1$):
 
@@ -839,9 +826,7 @@ $$Q_{\text{rad}}(\Delta T) \approx 4\varepsilon \sigma A_r T_\infty^3 \, \Delta 
 
 Notice that pure radiation is **nearly linear in $\Delta T$** (effective exponent $\approx 1.0\text{–}1.15$ over hydronic radiator ranges), whereas natural convection has a steeper slope ($\approx 1.25\text{–}1.33$).
 
----
-
-### 3. Combining Both Terms into a Single Power Law
+3. Combining Both Terms into a Single Power Law
 
 The exact total heat transfer is a **sum of two non-linear terms**, not a pure monomial:
 
@@ -859,7 +844,7 @@ across typical radiator operating regimes ($\Delta T \sim 15\text{–}60\text{ K
 
 $$n \approx 1.25 \text{ to } 1.35 \quad (\text{commonly } 1.3 \text{ or } 4/3)$$
 
-### Where the Approximation Breaks Down
+Where the Approximation Breaks Down
 
 1. **High radiation fraction + low $\Delta T$:** A smooth, un-finned panel or radiant surface with high $\varepsilon$ and low convection has a lower effective exponent (closer to $1.1\text{–}1.2$) than a tightly finned convector.
 2. **Large $\Delta T / T_\infty$:** At high temperatures, the $T_s^4$ term curves upward faster than $\Delta T^{1.3}$ predicts.

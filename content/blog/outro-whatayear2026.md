@@ -398,15 +398,18 @@ Dont ask me how, but I managed to [plug Blender](https://jalcocert.github.io/JAl
 
 All as a code
 
-With [CadQuery as the bridge](https://jalcocert.github.io/JAlcocerT/cad-design-mbsd/).
+With [CadQuery as the bridge](https://jalcocert.github.io/JAlcocerT/cad-design-mbsd/#conclusions).
 
-{{< youtube "1WzRJM8HVKg" >}}
+<!-- 
+{{< youtube "1WzRJM8HVKg" >}} 
+-->
 
 So what?
 
-You can now [simulate engine vibrations](https://jalcocert.github.io/JAlcocerT/simulating-the-shape-of-engine-balance/) fully as code:
+You can now [simulate engine vibrations](https://jalcocert.github.io/JAlcocerT/simulating-the-shape-of-engine-balance/) fully [as code](https://jalcocert.github.io/JAlcocerT/simulating-the-shape-of-engine-balance/#conclusions):
 
-{{< youtube "QQq3d_QHmns" >}}
+<!-- 
+{{< youtube "QQq3d_QHmns" >}} -->
 
 <!-- 
 {{< youtube "1WzRJM8HVKg" >}} 
@@ -414,9 +417,9 @@ You can now [simulate engine vibrations](https://jalcocert.github.io/JAlcocerT/s
 
 Oh, but ive done simulations not only for mechanisms
 
-And not only an ebook: https://ebooks.jalcocertech.com/books/mechanism-analytics/
+> And not only an ebook: https://ebooks.jalcocertech.com/books/mechanism-analytics/
 
-12. Because ive also done electronical simulations
+12. Because ive also done electr/onical simulations
 
 All started with the prep work around [electromagnetism](https://jalcocert.github.io/JAlcocerT/electromagnetism-101) and electronics 101 for [the tomatoes experiment](https://jalcocert.github.io/JAlcocerT/plants-101/#1-tomato-seeds-pomidor).
 
@@ -432,7 +435,7 @@ https://youtu.be/xycErOBk9mI
 
 You can get to know [how the rays of sun](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#what-about-blender) will hit your building along the year
 
-Even if your building does not exist yet:
+Even if your building does not exist yet: `https://www.jalcocertech.com/tools/sunlight-simulator/`
 
 <!-- https://youtu.be/xycErOBk9mI -->
 
@@ -440,9 +443,11 @@ Even if your building does not exist yet:
 
 and plug to that some [iot to measure heat transfer](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#iot-walls-sun-and-heat-transfer)
 
-12. Geolocation - [Geospatial data](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#geo-analytics) recap [for racing](https://jalcocert.github.io/JAlcocerT/blog/tinker-racing/) and HUD video overlays.
+12. Geolocation - [Geospatial data](https://jalcocert.github.io/JAlcocerT/selfhosting-data-analytics/#geo-analytics), with [France' DVF having nice data](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/#french-dfv-prices-x-geo) to [ship data viz ideas](https://github.com/JAlcocerT/poc/tree/main/building-geo-fr-osm/use-cases) and a recap [for racing](https://jalcocert.github.io/JAlcocerT/blog/tinker-racing/) and HUD video overlays.
 
 This was huge.
+
+https://youtu.be/xWmhr66OdCg
 
 From the initial public repo, I created another one:
 
@@ -475,7 +480,11 @@ Later a [PySide6 (Qt) for the tello](https://gitlab.com/fossengineer1/dron/-/tre
 A truly universal native desktop binary—one file running unchanged on Windows, Linux, and macOS—does not practically exist
 {{< /callout >}}
 
-{{< youtube "M03HU4DWhyE" >}}
+<!-- {{< youtube "M03HU4DWhyE" >}} -->
+
+{{< youtube "1l7Q3Ul4Yh0" >}}
+
+In the end, this worked not only via CLI, but also as pwa :)
 
 {{< callout type="info" >}}
 Getting rust to work with CNN made me do [this AI architectural recap](https://github.com/JAlcocerT/poc/tree/main/physics-ai)
@@ -544,6 +553,10 @@ cd eda-f1
 uv run f1_q3_short.py #Interactive Q3 animation video (15s Short)
 ```
 
+> Models are [significantly better now](https://github.com/JAlcocerT/eda-f1/tree/master/ghost-lap-3d) than in Q1
+
+https://youtube.com/shorts/avN6ZcBSE3c
+
 14. Twitter / X powered by PyStocks / stonks / libreportfolio.
 
 `https://www.interactivebrokers.com/en/trading/ibkr-desktop-download.php`
@@ -570,6 +583,10 @@ Because the datainmotion `libreportfolio` branch with gweiss method and so on wa
 uv run tests/plot_historical_gweiss.py TROW --start 2005-01-01 --brand "@LibrePortfolio" --warmup-days 400
 ```
 
+And again, models are getting better:
+
+
+
 All powered via [Unfolding Data](https://gitlab.com/fossengineer1/unfolding-data)
 
 <!-- {{< cards >}}
@@ -584,7 +601,7 @@ All powered via [Unfolding Data](https://gitlab.com/fossengineer1/unfolding-data
 git clone https://github.com/JAlcocerT/UnfoldingData
 ```
 
-efecto cantillon for inflation and entrepreneur mindset
+Efecto cantillon for inflation and entrepreneur mindset
 
 > Cantillon defined the entrepreneur as someone who *buys at a certain price and sells at an uncertain price.*
 

@@ -178,7 +178,7 @@ This is based on the `gopro-dashboard-overlay`:
 
 ![suck vs gopro dashboard overlay python](/blog_img/data-experiments/kart-data.png)
 
-This, on another iteration of my initial hud:
+This, on another iteration of my *initial hud*:
 
 {{< youtube "w2wwC7j882k" >}}
 
@@ -282,6 +282,7 @@ As you can see, I ended up adding the 200HZ accerelometer data as well into a G-
 
 [![Lap Analysis](https://raw.githubusercontent.com/JAlcocerT/Py_RouteTracker/main/overlay/gforce_debug.png)](https://github.com/JAlcocerT/Py_RouteTracker/blob/main/overlay/gforce_debug.png)
 
+Then, brought the concept to the video:
 <!-- 
 https://youtu.be/c0YkQhsUNrg
  -->
@@ -299,6 +300,8 @@ python3.10 /home/jalcocert/Desktop/Py_RouteTracker/overlay/lap_timer_v7.py
 The result has been:
 
 {{< youtube "Cv0-m9B3l_Y" >}}
+
+And here you have the table with the analysis per turn:
 
 [![Lap Analysis](https://raw.githubusercontent.com/JAlcocerT/Py_RouteTracker/main/overlay/lap_compare_table_L1_vs_L5.png)](https://github.com/JAlcocerT/Py_RouteTracker/blob/main/overlay/lap_compare_table_L1_vs_L5.png)
 
@@ -352,6 +355,8 @@ python3.10 /home/jalcocert/Desktop/Py_RouteTracker/overlay/lap_timer_v6.py
 
 ## FAQ
 
+If you are wondering how to make some videos, now is simple :)
+
 <!-- 
 https://youtu.be/tQOxnCz2lwM?si=XTgvyi-qnm3ZKiAl
  -->
@@ -365,12 +370,11 @@ https://youtu.be/tQOxnCz2lwM?si=XTgvyi-qnm3ZKiAl
 2. inCarDoc
 3. Car Scanner
 4. ScanMaster-ELM
-5. https://github.com/fr3ts0n/AndrOBD/
+5. `https://github.com/fr3ts0n/AndrOBD/`
 
 > Android **OBD** diagnostics with any ELM327 adapter
 
-* https://f-droid.org/packages/com.fr3ts0n.ecu.gui.androbd/
-
+* `https://f-droid.org/packages/com.fr3ts0n.ecu.gui.androbd/`
 
 {{< youtube "LToBbKTHAkw" >}}
 
@@ -383,7 +387,9 @@ AndrOBD (Connect to your car's OBD system)
 
 **OBD-II (On-Board Diagnostics II):**
 
-OBD-II is a standardized system used in most cars since the mid-1990s.  Its primary purpose is to monitor the vehicle's emissions systems and report any faults.
+OBD-II is a standardized system used in most cars since the mid-1990s.
+
+Its primary purpose is to monitor the vehicle's emissions systems and report any faults.
 
 When a problem is detected (like a misfiring engine or a faulty sensor), a Diagnostic Trouble Code (DTC) is stored, and the "check engine" light (or similar warning light) is illuminated on the dashboard.
 

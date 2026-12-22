@@ -110,7 +110,18 @@ Monitor your pages anytime with:
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/umami" title="Umami Web Analytics | Docker Config 🐋 ↗" >}}
 {{< /cards >}}
 
-Having a script that adds programmatically your monitors to uptime is nice
+```sh
+cd ./home-lab/umami
+make up #admin/umami
+```
+
+You can ask your agent to add new monitors (page view and/or tool events) for web analytics :)
+
+{{< callout type="info" >}}
+Yes, this means that ecommerce intent attribution for which you might have been paid is solved for <20$/month
+{{< /callout >}}
+
+Having a script that adds programmatically your monitors to uptime is nice:
 
 Connecting uptime kuma `http://192.168.1.2:3001/dashboard/7` with ntfy is a good idea as well
 
@@ -247,12 +258,27 @@ Create the **A DNS Record** pointing to the Pi home address, like `pi-portainer.
 
 #### SSL x HTTPs
 
-The setup is simple:
+The setup is [simple](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-traefik-connection.md):
 
 ```sh
 cd ./home-lab/traefik
 #nano .env
 ```
+
+Once ready:
+
+```sh
+openssl s_client -showcerts -servername iot.casa.jalcocertech.com -connect iot.casa.jalcocertech.com:443 </dev/null
+```
+
+SSL seems simple, but there have been [some recent incidents around it](https://fossengineer.com/php-drama-ssl-certificates-october-2026/#what-happened-to-ssl-certificates).
+
+And believe it or not, this relates [with encryption](https://jalcocert.github.io/JAlcocerT/encryption-101/): rsa4096 and sha256
+
+Bc...how do you know who signed the content of the site you are visiting?
+
+With android apps, the process [is around p12](https://www.jalcocertech.com/support/articles/android-signing-key-vs-bitcoin-seed-phrase/)
+
 
 {{< filetree/container >}}
   {{< filetree/folder name="config" >}}
@@ -406,7 +432,7 @@ Will I keep writing monthly posts?
 
 ```sh
 git clone https://github.com/JAlcocerT/Home-Lab
-lazydocker
+lazydocker #lazygit
 #htop #btop #glances
 docker system df
 #docker stop $(docker ps -a -q) #stop all
@@ -618,6 +644,15 @@ A typical one is the DNS service
 
 You can also create your own, for example: *so that [your battery](#configuring-an-os) wont charge over 80% to preserve its lifespan*
 
+
+{{< callout type="warning" >}}
+For some reason W11 needs a lenovo driver to make the same
+{{< /callout >}}
+
+```sh
+winget install --id 9WZDNCRFJ4MV --source msstore
+```
+
 #### Package Management
 
 If you want to be the owner of the infra, you better know these.
@@ -721,6 +756,8 @@ I put together [this](https://github.com/JAlcocerT/proton-drive-desktop)
 make install-deb
 ```
 
+Ideally, bridging the selfhosted nextcloud to the paid proton drive could be a nice to have
+
 ### Too much energy Points
 
 Ive added a [TRV gen 2](https://www.zigbee2mqtt.io/devices/TRV-ZBT.html) (thermostatic radiator valve) to the selfhosted energy monitoring setup from last month.
@@ -742,6 +779,44 @@ If you are wondering why this is so much efficient than wifi, despite being in t
 > With a heat pump, with a COP x4 would be giving such return 
 
 2. 
+
+#### Energy TLDR
+
+Want [data points](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#energy-data-points)?
+
+1. **Electrical** stuff [at home](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#home-energy): washing machines, fridges, laptops...
+
+```mermaid
+pie title Monthly Electricity (Kwh)
+    "Kitchen & Major Appliances (Fridge, Cooking, Dishwasher)" : 40
+    "Laptops & Monitors" : 10
+    "Homelab & Cable Modem / Wi-Fi" : 20
+    "Washing Machine & Laundry" : 10
+    "Lighting & Electronics Standby" : 10
+    "Other / Occasional Loads" : 5
+```
+
+2. **Temperature** regulation: aka heat, AC, hot water...
+
+For a 70m2 i was using ~37kwh/year to maintain a ~confortable temp with 1kw during winter months, [this kpi](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#w-per-m3-per-k) had help of surrounded neighbours
+
+3. **Transport**: in case that you charge an EV at home, [from ~12.9 kWh/100 km](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#energy-data-points) of the cupra i measured to ~20kWh/100 km @ 70 km/h avg if you go faster in less ideal conditions or say a diesel of ~5l/100km would be ~50kw at 100km/h, aka 50kwh/100 km
+
+In spain, the avg car does 10k km a year, hence 500 kwh/month
+
+{{< callout type="info" >}}
+The ~2000kwh/month figure I got from [this post](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#solar) still dont make sense to me, *even for the US* and accounting for the 3 above sections
+{{< /callout >}}
+
+[Some ppl](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) overpay for solar setup, which reduces ROI and missallocate resources that could be directed towards a battery to help in case of blackouts
+
+```mermaid
+pie title Sample Total Energy Spent kwh
+         "Elec" : 1250
+         "Heat Rooms" : 2500
+         "Hot Water" : 1500
+         "Transport" : 5000
+```
 
 #### Serverless
 
@@ -802,6 +877,10 @@ It just keeps working with the power of CSR under the hood.
 
 > Getting the optimum lap also calculated from your go pro's GPS, even more: `https://www.jalcocertech.com/tools/optimum-lap-calculator/`
 
+{{< callout type="info" >}}
+Raceroom has an SDK to read all life driving parameters. There are some OSS ones like [speed dreams](https://forge.a-lec.org/speed-dreams/speed-dreams-code/), [torcs](https://torcs.sourceforge.net/) and [carla](https://carla.readthedocs.io/en/latest/tuto_G_chrono/)
+{{< /callout >}}
+
 7. Last but not least, its crazy that we can have a real time **bike simulator** that can run in your browser, with the full physics and with nice graphs **thanks to [ThreeJS](https://threejs.org/)**
 
 * https://app.multibodysystemsdynamics.com/drive?ramp=2.0&rack=30&bias=60&frame=baseline
@@ -816,11 +895,11 @@ I have been still using my homelab
 
 Just that the **focus** this year has been **stability**.
 
-Specially around nextcloud for the family and friends
+Specially around nextcloud for the family and friends and [with security in place](https://fossengineer.com/upgrade-nextcloud-php2shell/)
 
-The crucial P3 Plus nvme with up to 5000mb/s is doing good :)
+The crucial P3 Plus nvme with up to ~5000mb/s is doing good :)
 
-I got a 1TB samsung 870 qvo as SO drive with up to 560mb/s
+I got a 1TB samsung 870 qvo as SO drive with up to ~560mb/s
 
 I kept enjoying termix and since recently, also tmux, *ghostty and...[**herdr**](https://fossengineer.com/herdr-terminal-agent-multiplexer/)*:
 
