@@ -229,7 +229,7 @@ Getting to know zigbee as [another 2.4ghz radio protocol](https://fossengineer.c
 
 ### Auth
 
-Last year I wrote [about forward auth](https://jalcocert.github.io/JAlcocerT/front-end-and-auth/#whats-forward-auth) and [auth around cf workers](https://jalcocert.github.io/JAlcocerT/fastapi-x-pocketbase/#cloudflare-workers-auth)
+Last year I wrote [about **forward auth**](https://jalcocert.github.io/JAlcocerT/front-end-and-auth/#whats-forward-auth) and [auth around cf workers](https://jalcocert.github.io/JAlcocerT/fastapi-x-pocketbase/#cloudflare-workers-auth)
 
 You can use `https://github.com/FiloSottile/mkcert`
 
@@ -238,8 +238,12 @@ You can use `https://github.com/FiloSottile/mkcert`
 But Traefik was a nice local setup for https and bring compatibility with TinyAuth and more advanced setups like [authelia](https://www.authelia.com/integration/proxies/traefik/)
 
 {{< callout type="warning" >}}
-Create the **A DNS Record** pointing to the Pi home address, like `pi-portainer.jalcocertech.xyz` before spinning the Traefik container!
+Create the **A DNS Record** pointing to the Pi home address BEFORE spinning the Traefik container!
 {{< /callout >}}
+
+ppl are talking well about pocketID v3: `https://techhut.tv/pocket-id-v3-immich`
+
+
 
 #### SSL x HTTPs
 

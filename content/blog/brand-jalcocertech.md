@@ -2288,7 +2288,7 @@ Your time costs more than the tools
 
 
 {{< callout type="info" >}}
-Placed here the [medallion learnings setup](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-13.md), here the [costs setup](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-14.md) and here the [weekly workflow to take the learnings & load more leads](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-18.md)
+Placed here the [**medallion** learnings setup](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-13.md), here the [costs setup](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-14.md) and here the [weekly workflow to take the learnings & load more leads](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-18.md)
 {{< /callout >}}
 
 You just need to have these steps clear for the weekly reviews: [wk42 review](https://github.com/JAlcocerT/my-logseq-notes/blob/main/daily-solo/wk41y26/2026-10-18.md)

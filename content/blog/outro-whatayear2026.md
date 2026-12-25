@@ -367,6 +367,8 @@ This includes [the bicycle project](https://jalcocert.github.io/JAlcocerT/3d-mbs
 
 Synthesis, like the one at `https://motiongen.io/` but without having to register somewhere :)
 
+> For now not as cool as `airshaper` where you can do [CFD sims](https://www.youtube.com/watch?v=M5FT9skcAAI)
+
 <!-- https://ereding.etsi.us.es/bibing/proyectos/abreproy/90128/
 https://youtu.be/0CLNWADDrtY -->
 
@@ -932,7 +934,9 @@ A certain Negative cash flow year one then...uncertainty
 6. You dont judge a system by its process but by its result
 
 7. Diminishing returns are still returns
+
 8. You just loose if you dont try
+
 9. Complexity is a good excuse / shelter - that gives the sensation that nobody will copy you, that you are working...
 
 10. First you focus. Create. Then you diversify to maintain.
@@ -969,6 +973,7 @@ A certain Negative cash flow year one then...uncertainty
 
 26. who, what, by when
 
+27. Every job is your next old job `https://www.levels.fyi/heatmap/`
 
 #### Open Questions
 
@@ -1146,7 +1151,7 @@ Aero:
 
 1. LetsGoAviate
 2. SteFly (glider)
-3. https://www.youtube.com/@neuronautics_Lab/videos
+3. https://www.youtube.com/@neuronautics_Lab/videos with his awsome [projects](https://www.youtube.com/watch?v=FcN5DQcueHI) that you can [support](https://cults3d.com/en/3d-model/gadget/neuronaut-nx-2-ai-optimized-organic-flying-wing)
 
 Tech
 
@@ -1176,9 +1181,6 @@ What you might need is [a hub](https://github.com/JAlcocerT/jalcocertech/tree/ma
   {{< card link="https://github.com/JAlcocerT/jalcocertech-core" title="JAlcocerTech Core ↗" icon="github" >}}
   {{< card link="https://github.com/JAlcocerT/jalcocertech-services" title="JAlcocerTec Services ↗" icon="github" >}}
 {{< /cards >}}
-
-
-
 
 #### Keep Doing
 
@@ -1251,7 +1253,6 @@ xargs -0 awk '
 
 {{% /details %}}
 
-
 Which has not happened at all.
 
 > Having a daily information framework / journal in place helps, condensed with zetlekasten for portability
@@ -1314,7 +1315,6 @@ I stopped doing SSG customizations, yet provided free ebook guide for the ones t
 
 Else, use a PaaS or watch a yt tutorial to setup wordpress and deal with PHP :)
 
-
 {{% /details %}}
 
 #### Start Doing
@@ -1322,8 +1322,7 @@ Else, use a PaaS or watch a yt tutorial to setup wordpress and deal with PHP :)
 1. Promoting what I do via youtube/jalcocertech.com/fossengineer. *Curated niche posts, expanding knowledge I already gained here*
 2. Share and resonate with new peers on reddit/twitter/youtube/whatever forums. Its not ycombinator, nor producthunt but its sth
 3. New workflows and wraps are nice, but just over things that are worth doing. *Lean: DELETE before you Automate.*
-
-
+4. Build real stuff. 3d prints or metal with CNC like a Makera carvera air and what not
 
 ### Discovery of the Years
 
