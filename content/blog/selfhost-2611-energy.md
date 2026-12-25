@@ -276,7 +276,9 @@ I started the experiments earlier [this year](https://youtube.com/shorts/cHIPjAG
 
 Last time i left it at [building geo PL](https://github.com/JAlcocerT/poc/tree/main/building-geo-pl/renders) that was considering the OSM buildings.
 
-### House 2D to 3D
+> Now you have this: https://www.jalcocertech.com/tools/sunlight-simulator/
+
+#### House 2D to 3D
 
 Ive covered recently few projects that help with house design: [house planner](https://fossengineer.com/selfhosting-house-planner-floor-plan-3d/), 
 
@@ -294,7 +296,11 @@ Ive covered recently few projects that help with house design: [house planner](h
 
 > > Having in mind geo tools like [blenderGIS](https://jalcocert.github.io/JAlcocerT/geo-data-analytics/#blender-x-gis) or RustGIS can be helpful!
 
-You can also have a look to: `https://www.jalcocertech.com/tools/sunlight-simulator/`
+You can also have a look to: `https://www.jalcocertech.com/tools/sunlight-simulator/` as i have one house plane with 3JS
+
+{{< callout type="warning" >}}
+Architect diagrams are *quite declarative* and now you can make animations around the construction process
+{{< /callout >}}
 
 #### What to do with excess sun energy?
 
@@ -306,6 +312,7 @@ Heat water and storage it for consumption?
 
 You can charge your fpv batteries, like the 4s ovonic I got of 1300mah aka 19.2wh
 
+
 ---
 
 ## Conclusions
@@ -316,7 +323,7 @@ It seems that calling dashboard to such project is an understatement.
 
 And it actually makes sense.
 
-In facts, such systems are a **self-hosted SCADA** (one of [PLC](https://en.wikipedia.org/wiki/Programmable_logic_controller)).
+In facts, such systems are a **self-hosted SCADA** (Supervisory control and data acquisitio - one of [PLC](https://en.wikipedia.org/wiki/Programmable_logic_controller)).
 
 {{< cards >}}
   {{< card link="https://ebooks.jalcocertech.com" title="Free Knowledge ↗" icon="book-open" >}}
@@ -884,14 +891,20 @@ $$\frac{Q}{\Delta t} = \underbrace{(H_{V,\text{env}} \cdot V)}_{\text{Slope}} \c
 * **Use $H_{V,\text{eff}}$ (~0.28 W/m³K)** to benchmark operating cost.
 * **Extract $H_{V,\text{env}}$ (~0.45–0.50 W/m³K)** via multi-day $\bar{P}$ vs. $\Delta T$ regression (filtering out sunny days or adding a pyranometer/cloud proxy) whenever you need to size a compressor, check minimum modulation limits (preventing short-cycling in mild weather), or design emitter $\Delta T$.
 
+{{< callout type="info" >}}
+As a quick [**experiment** with a stove](https://github.com/JAlcocerT/poc/blob/main/iot-rpi-dht/experiments/room-transients/mesa-camilla-thermal-transient.html), I got ~46w/m3k, the same simplified concept can be applied to a full room with an AC
+{{< /callout >}}
+
+
 ### HVAC CFD
+
+PPL doing cool stuff
 
 <!-- https://www.youtube.com/watch?v=2gq0v0pNupA -->
 
 {{< youtube "2gq0v0pNupA" >}}
 
-
-### HVAC vs SAHP
+HVAC vs SAHP
 
 https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability
 ![alt text](/blog_img/mechanics/heat_pump.gif)

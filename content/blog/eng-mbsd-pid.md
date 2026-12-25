@@ -2,7 +2,7 @@
 title: "Controlling: cars, bikes and heat pumps or whatever"
 date: 2026-12-23
 draft: false
-tags: ["MBSD x 3D Simulation","PID","FRF vs Transfer Function","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy"]
+tags: ["MBSD x 3D Simulation","PID","FRF vs Transfer Function","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy","sg90"]
 description: 'From Control/System Theory, SISO, MIMO...to Hydronic design?'
 url: 'pid-controlling'
 math: true
@@ -35,7 +35,7 @@ what?
 
 ## System Theory
 
-What you’re describing—the relationship between your sensors, the window motor, and the air inside—is a classic example of **Control Theory**, which is a major branch of **Systems Theory**.
+The relationship between the sensors, the window motor, and the air inside is a classic example of **Control Theory**, which is a major branch of **Systems Theory**.
 
 
 {{< callout type="warning" >}}
@@ -72,7 +72,7 @@ In your greenhouse, you are building a **Closed-Loop System**:
 4.  **Actuate:** The motor moves the window.
 5.  **Repeat:** The new temperature is sensed, and the loop starts over.
 
-Spot on. If you are only looking at one input (like your temperature sensor) to control one output (the window motor), that is a **SISO** system.
+If you are only looking at one input (like your temperature sensor) to control one output (the window motor), that is a **SISO** system.
 
 ## The Acronyms of Control Theory
 
@@ -112,7 +112,7 @@ By looking at the transfer function in frequency space, you can design a **Filte
 
 3. The "Bode Plot" (The ultimate ODE Diagram)
 
-Since you asked about diagrams earlier, the **Bode Plot** is the king of frequency space diagrams. 
+The **Bode Plot** is the king of frequency space diagrams. 
 
 It shows:
 1.  **Magnitude:** How much does the window movement actually affect the temp?
@@ -149,7 +149,7 @@ Even without the math, you are essentially trying to "find" this relationship by
 
 ## 3. The "Black Box" vs. "White Box"
 
-This brings us back to your question about equations:
+Do you need the equations at all? It depends on which box you pick:
 
 * **White Box (Model-Based):** You use ODEs because you know exactly how the system works internally. You have equations for the thermal conductivity of the glass and the airflow of the vents.
 * **Black Box (Data-Driven):** This is what you are doing with a PID. You don't care about the internal physics equations; you just watch the input (sensor) and the output (window) and adjust the "gains" until it works.
@@ -160,12 +160,10 @@ This brings us back to your question about equations:
 Because you are dealing with two variables (Temp and Humidity) but only one primary tool (the Windows), you are entering the world of **MIMO (Multiple-Input Multiple-Output)** control.
 
 If you just use a simple PID for temperature, your humidity might go crazy. Control theory offers a few "hacks" for this without needing hard math:
-* **Priority Logic:** "Keep temp at 75°F, UNLESS humidity drops below 40%, then close the windows regardless of temp."
+* **Priority Logic:** "Keep temp at 75°F, UNLESS humidity drops below 40%, then close the windows, *but never while it is hot*." Without that last part it is dangerous: with strong sun, a closed greenhouse is an oven. In [my simulation](#the-greenhouse-with-numbers) that rule reached 50.6 °C.
 * **Deadbands:** Don't move the windows if the temp is "close enough" (e.g., between 73°F and 77°F). This prevents your motors from wearing out by moving every time a cloud passes by.
 
 
-
-Does it feel more manageable to think of it as a "trial and error" tuning process, or are you interested in the logic of how to balance the temperature and humidity specifically?
 
 ### Ode Diagrams x Control Theory
 
@@ -217,17 +215,41 @@ If you are into fpv drones, betaflight gives you control for the PID to set how 
 
 {{< youtube "tZ2Ku_vZ3qw" >}}
 
+A drone is **MIMO**: four motors, and each one touches roll, pitch, yaw and lift. But Betaflight flies it with **three SISO loops**, one per axis.
+
+The trick is the **mixer**. The loops ask for "some roll" or "some pitch", and a fixed table turns that into the right change on all four motors.
+
+I took 48 minutes of black box from my iFlight 5 inch to check it:
+
+* The mixer works: in flight, roll, pitch and yaw practically do not disturb each other.
+* The pitch loop has a **[phase margin](#margen-de-fase) of 44°** at 12 Hz.
+* That means about **10 ms of extra delay** would make it unstable. This is why too much filtering brings oscillations.
+* In a model fitted to those flights, removing the D takes the margin from 40° to 4°.
+
+![A real pitch move: what was asked, what each term did, and the four motors](/blog_img/mechanics/drone-pitch-move.png)
+
+Feedforward gives the sharpest pushes, whenever the stick moves quickly. P corrects the error that is left, and D resists the rotation.
+
+{{< callout type="warning" >}}
+One quad, with the default tune. Do not copy gains from here to yours.
+{{< /callout >}}
+
+And 93% of that flying was in Angle or Horizon mode. There, a slower loop on the tilt helps to set the target of the fast one. That is called a **cascade**.
+
+To play with the mixer and the gains without crashing: [the drone page](https://github.com/JAlcocerT/poc/blob/main/physics-control-drone/index.html) (private repo, for now).
+
 
 ## PID x DHT Sensors
 
 
-![DHT Webapp](https://raw.githubusercontent.com/JAlcocerT/RPi/main/Z_MicroControllers/dht-webapp/dht-webapp.png)
-
-
-
 The short answer is: **You can absolutely use PID logic without writing a single formal equation.**
 
-In fact, this is how most industrial and hobbyist greenhouse systems work. You don't need to be a mathematician to build a great controller, but it helps to understand why the PID works even when the math is "hidden."
+In fact, this is how most industrial and hobbyist greenhouse systems work. 
+
+You don't need to be a mathematician to build a great controller, but it helps to understand why the PID works even when the math is "hidden."
+
+![DHT Webapp](https://raw.githubusercontent.com/JAlcocerT/RPi/main/Z_MicroControllers/dht-webapp/dht-webapp.png)
+
 
 1. Why you don't need equations (The PID way)
 
@@ -260,7 +282,6 @@ The basic tuning workflow:
 3.  **Increase $K_i$** slowly to make sure the temperature eventually hits the *exact* setpoint.
 4.  **Add a tiny bit of $K_d$** only if the windows are moving too aggressively or "chattering."
 
-
 4. A Word of Caution: Nonlinearity
 
 Greenhouses are tricky because opening a window 10% when it's 20°C outside has a much different effect than opening it 10% when it's -5°C outside. 
@@ -269,25 +290,20 @@ Because you aren't using equations to account for the outside weather, your PID 
 
 This is why many greenhouse controllers use **Gain Scheduling**—basically having one "gentle" PID setting for winter and a "strong" one for summer.
 
+In a greenhouse, temperature and humidity are "coupled" (opening a window drops temp *and* usually drops humidity). 
 
-
-Which sensor are you prioritizing?
-
-In a greenhouse, temperature and humidity are "coupled" (opening a window drops temp *and* usually drops humidity). If you try to run two separate PIDs—one for temp and one for humidity—using the same windows, they might "fight" each other. 
-
-Are you planning to control them both with just the top windows, or do you have a mister/humidifier as well?
+If you try to run two separate PIDs—one for temp and one for humidity—using the same windows, they might "fight" each other. 
 
 ### Feedforward vsSimpe Feedback Controllers
 
-You have just described the jump from a **Simple Feedback Controller** to **Feedforward Control**.
+This is the jump from a **Simple Feedback Controller** to **Feedforward Control**.
 
 In a standard PID loop (Feedback), the controller is "reactive." It waits for the humidity to change, realizes there is an error, and then moves the window. The problem? By the time the sensor sees the spike, your plants are already damp.
 
 By measuring the outside temperature and humidity, you are adding "Intelligence" to the system so it can anticipate trouble before it happens.
 
----
+1. Feedforward Control: The "Look Ahead"
 
-## 1. Feedforward Control: The "Look Ahead"
 In control theory, **Feedforward** is an open-loop path that adjusts the output based on a **disturbance** (like the outside weather) before that disturbance actually hits your inside sensors.
 
 * **The Logic:** If it’s 95% humidity outside and you open the window to cool the greenhouse, the inside humidity will spike instantly. 
@@ -295,21 +311,19 @@ In control theory, **Feedforward** is an open-loop path that adjusts the output 
 * **The Benefit:** It "pre-positions" the window. If the outside air is bone-dry, the controller knows it only needs to crack the window to drop the humidity. If the outside air is muggy, it knows it needs to open the window much wider (or not at all).
 
 
+2. Dealing with "Coupled" Variables
 
----
-
-## 2. Dealing with "Coupled" Variables
-The reason a "seasonal setup" is usually a bad idea is exactly what you suspect: **The physics change.** In the winter, a 1-inch gap in the window might drop the humidity by 20% in one minute because the cold air is so dry. In the summer, that same 1-inch gap might do nothing. This is known as a change in **System Gain**.
+The reason a "seasonal setup" is usually a bad idea: **the physics change.** In the winter, a 1-inch gap in the window might drop the humidity by 20% in one minute because the cold air is so dry. In the summer, that same 1-inch gap might do nothing. This is known as a change in **System Gain**.
 
 Instead of a seasonal switch, you can use your sensors to calculate the **Delta ($\Delta$)**:
 * **$\Delta$ Temperature:** (Inside Temp - Outside Temp)
 * **$\Delta$ Humidity:** (Inside Humidity - Outside Humidity)
 
+And add the **wind**. The same gap lets much more air in on a windy day, whatever the temperatures say.
+
 You can use these deltas to "scale" your PID. If the Delta is huge, you turn the PID "Gain" ($K_p$) down so the window doesn't move too aggressively. If the Delta is small, you turn the Gain up so the window moves more to get the same effect.
 
----
-
-## 3. The "Psychrometric" Logic
+3. The "Psychrometric" Logic
 
 If you want to be a real Greenhouse Pro, you don't just measure temperature and humidity—you calculate the **Vapor Pressure Deficit (VPD)**. 
 
@@ -318,44 +332,444 @@ Humidity alone is a bit of a "liar" because 80% humidity at 60°F feels very dif
 VPD tells you exactly how much "drying power" the air has.
 
 * **SISO with a Twist:** Your "Input" to the PID isn't % Humidity; it's the calculated VPD value. 
-
 * **The Result:** Your windows will move to maintain the perfect evaporation rate for the plants, automatically accounting for the relationship between heat and moisture.
 
----
+4. Should you do it?
 
-## 4. Should you do it?
+**Yes.** Measuring the outside "State" makes your system significantly more stable. 
 
-**Yes.** Measuring the outside "State" makes your system significantly more stable. It prevents the "Hunting" behavior where the windows swing open and shut because the controller was surprised by how cold or dry the outside air was.
+It prevents the "Hunting" behavior where the windows swing open and shut because the controller was surprised by how cold or dry the outside air was.
 
 **In Python or C++, this is easy:**
 
 Instead of a fixed $K_p$, you just make $K_p$ a variable:
-`Kp = base_gain * (inside_temp - outside_temp)`
+`Kp = base_gain * reference_delta / max(abs(inside_temp - outside_temp), min_delta)`
 
-This makes your controller **Adaptive**.
+The bigger the difference, the more each centimetre of window does, so the gain goes down.
 
-It learns to be gentle when the "Force" of the outside air is high and aggressive when the outside air is stagnant.
+If you have an anemometer, scale it by the air that each opening lets in too:
+`Kp = Kp * reference_flow / max(flow_per_opening(wind, inside_temp - outside_temp), min_flow)`
+
+On a simulated cold and windy day, dividing by the temperature difference alone was not enough: the loop was still unstable. With the air flow included, the motor travelled 0.2 strokes in 5 hours instead of the 7.4 of a fixed gain.
+
+This is **gain scheduling**. Nothing is learnt, it is a rule you write.
+
+The controller is gentle when the "Force" of the outside air is high and more aggressive when the outside air is stagnant.
+
+### The greenhouse, with numbers
+
+I wanted to see all this working, so I simulated a 4 x 6 m greenhouse with a crop, a motorised window and a mister, using real weather from Seville.
+
+{{< callout type="info" >}}
+The weather is real. The greenhouse and the crop are typical values, not measured. Trust the patterns more than the exact hours.
+{{< /callout >}}
+
+The window is really **two knobs in one**: it changes temperature and dryness together. On a hot day, opening it fully cools about 5 °C, but the air gets far too dry.
+
+So who should control what? The obvious answer is window for temperature, mister for dryness. It is only right when it is cool outside:
+
+![Which knob should control temperature, against the outdoor temperature](/blog_img/mechanics/greenhouse-pairing.png)
+
+The *relative gain* says how well a knob and a measurement go together. Above 0.5 the window should take the temperature, below 0.5 it should not.
+
+Above roughly 23 °C it is better to **swap them**: the window looks after dryness and the mister after temperature.
+
+| Hours in the good range (out of 168) | April | July |
+|---|---|---|
+| Window on temperature, no mister | 13 | 6 |
+| Window on temperature, mister on dryness | 31 | 44 |
+| Window opens if hot *or* humid, mister on dryness | 114 | 50 |
+| Window on dryness, mister on temperature | 124 | 90 |
+| Looking ahead with the model | 123 | 91 |
+
+* In April most of the improvement comes from airing at night, not from the swap itself.
+* The fancy controller that looks ahead only matched two simple loops that are well paired.
+* No controller saves July: at best, about 20 of the 93 daylight hours are good. A 50% shade cloth took the peak from 44 to 39 °C. **Fix the greenhouse first, then the controller.**
+
+To try the pairings yourself: [the greenhouse page](https://github.com/JAlcocerT/poc/blob/main/physics-control-greenhouse/index.html) (private repo, for now).
 
 
 ## Controlling house temp
 
+The greenhouse was the black box. 
+
+For the house I went the white box way: take the equations of a heat pump calculator, give them **time**, and then close the loop.
+
+![Block diagram of the heat pump control loop](/blog_img/mechanics/heatpump-loop.png)
+
+{{< callout type="info" >}}
+All the numbers here are simulated: a 120 m² house that loses 6 kW at -2 °C, with heat pump tables from a real manufacturer. The thermal masses and delays are typical values, not measured in my house.
+{{< /callout >}}
+
+### A house has three memories
+
+A calculator says *heat in = heat out*.
+
+In reality the difference gets stored, and it is stored in three places:
+
+| Store | With radiators | With underfloor heating |
+|---|---|---|
+| Room air | 6 min | 6 min |
+| Water (or the floor screed) | 37 min | 6.5 h |
+| Walls | 21 h | 42 h |
+
+Add 1 kW and the water reacts quickly, the room moves a bit, and then everything drifts for days while the walls catch up.
+
+![Water, room and walls after adding 1 kW of heat](/blog_img/mechanics/heatpump-stores.png)
+
+Good news for the calculator: over a real fortnight, a well-controlled house used within 2% of the electricity that the version without time predicts.
+
+### SISO: one sensor, one heat pump
+
+I tried it with the coldest fortnight in Madrid between 2015 and 2024: storm Filomena, January 2021. 
+
+Radiators and an 8 kW unit:
+
+| Control | Typical error | Electricity |
+|---|---|---|
+| On/off thermostat | 0.57 °C | 678 kWh |
+| Weather compensation only (feedforward) | 0.73 °C | 516 kWh |
+| PI (feedback) | 0.14 °C | 487 kWh |
+| PI + weather compensation | 0.08 °C | 485 kWh |
+| PI, but 17 °C at night | 0.92 °C | 489 kWh |
+
+![Room and outdoor temperature during the fortnight](/blog_img/mechanics/heatpump-fortnight.png)
+
+* The **on/off thermostat is a limit cycle**: it never settles, by design. It also used 39% more electricity than the PI for the same heat, because full power needs hotter water and that kills the COP.
+* **Weather compensation is pure feedforward**. It acts before the room gets cold, but it never checks the result.
+* **Lowering the temperature at night** saved 5% of the heat and no electricity. The morning recovery needs hotter water.
+
+### MIMO: two rooms, one heat pump
+
+Now two rooms share the water. There are three things to move (heat pump and two valves) and three to hold (two rooms and the water).
+
+Put one thermostat in the sunny room and look what happens to the other one:
+
+![Room 2 goes cold when the sun heats room 1](/blog_img/mechanics/heatpump-two-rooms.png)
+
+The thermostat sees sun, slows the heat pump down, and room 2 ends up **2.6 °C** too cold. Nobody was measuring it.
+
+* One valve per room, each with its own loop, brings that down to about 0.1 °C.
+* A fancy controller that knows all the couplings (LQR) did **no better** than separate loops that are well tuned.
+* The saving was somewhere else. Once both rooms are held, the water temperature is a free choice. Lowering it until one valve is almost fully open saved around 4% in this example.
+
+### Looking ahead: predictive control
+
+PID reacts. **Model Predictive Control (MPC)** uses the model, the weather forecast and the electricity price to plan the next 36 hours, applies the first half hour, and plans again.
+
+The walls and the floor become your battery.
+
+![PI against predictive control with underfloor heating and 3 kWp of solar](/blog_img/mechanics/heatpump-predictive.png)
+
+Both had to keep the house at about 19.5 °C or more, with a made-up tariff of 0.09, 0.13 and 0.20 €/kWh:
+
+| | PI | Predictive | Difference |
+|---|---|---|---|
+| Radiators | 63.4 € | 60.8 € | -4% |
+| Radiators + 3 kWp solar | 56.7 € | 52.8 € | -7% |
+| Underfloor | 58.9 € | 48.5 € | -18% |
+| Underfloor + 3 kWp solar | 51.1 € | 41.5 € | -19% |
+
+The slower the house, the more it pays to know the future. A floor that needs hours to react has to be kept too warm all the time, just in case.
+
+This is the best case: the weather forecast is perfect and the controller knows the house well. 
+
+With "tomorrow will be like today" as the forecast, it still kept most of the saving, but the room dipped to about 19 °C.
+
+To move the gains and the setpoints: [the heat pump page](https://github.com/JAlcocerT/poc/blob/main/physics-control-heatpump/index.html) (private repo, for now).
+
+## A MIMO system doesn't always need a MIMO controller
+
+The three examples are MIMO, and in none of them did I need one big controller that decides everything:
+
+| | House | Greenhouse | Drone |
+|---|---|---|---|
+| Knobs | Heat pump and valves | Window and mister | Four motors |
+| To hold | Rooms and water | Temperature and dryness | Roll, pitch, yaw, lift |
+| How it becomes simple loops | Each valve with its own room | Pair by weather, and swap when hot | A fixed mixer |
+| Rhythm of the loop | 2.7 h | 26 min | 84 ms |
+| Extra delay it survives | 27 min | 4 min | 10 ms |
+| What pays most | Looking ahead | Choosing the pairing | Cutting delay |
+
+*House and greenhouse are simulated and tuned for a phase margin of 60°. The drone is measured.*
+
+[The bike](#controlling-a-bike) goes one step further: a single knob for four things, solved with loops inside loops.
+
+A real MIMO controller earns its place when:
+
+* no pairing works, because everything is too coupled
+* there are limits, prices or forecasts to respect, like in the [predictive control](#looking-ahead-predictive-control) of the house
+
+## The geek section: deriving a transfer function
+
+Everywhere you read *"use Laplace and you get G(s)"*. 
+
+Here is the whole path for that house, step by step.
+
+**1. Heat balances.** Whatever comes in and does not go out is stored. 
+
+Water $T_w$, air $T_a$ and walls $T_m$, with $T_o$ outdoors:
+
+<div style="overflow-x:auto">
+$$
+\begin{aligned}
+C_w\dot T_w&amp;=Q-K\,(T_w-T_a)^n\\
+C_a\dot T_a&amp;=K\,(T_w-T_a)^n+Q_{\text{free}}-H_v(T_a-T_o)-H_{am}(T_a-T_m)\\
+C_m\dot T_m&amp;=H_{am}(T_a-T_m)-H_{me}(T_m-T_o)
+\end{aligned}
+$$
+</div>
+
+The $C$ are heat capacities. The $H$ say how easily heat flows: $H_v$ through windows and ventilation, $H_{am}$ from air to walls, $H_{me}$ from walls to outdoors.
+
+**2. Make it linear.** A radiator is not linear ($n = 1.3$). So pick an operating point and look only at small changes $\theta$ around it. The first term of Taylor gives:
+
+<div style="overflow-x:auto">
+$$
+K\,(T_w-T_a)^n\approx\bar Q+k_e\,(\theta_w-\theta_a),\qquad k_e=\frac{n\,\bar Q}{\bar T_w-\bar T_a}
+$$
+</div>
+
+That $k_e$ grows with hotter water. This is why the same PID does not feel the same in January and in April, and why gain scheduling exists.
+
+**3. Laplace.** Integrate by parts, starting from rest, and a derivative becomes a multiplication:
+
+<div style="overflow-x:auto">
+$$
+\mathcal L\{\dot\theta\}=\int_0^\infty\dot\theta\,e^{-st}dt=s\,\Theta(s)-\theta(0)=s\,\Theta(s)
+$$
+</div>
+
+Three differential equations become three normal ones. With $H_a = k_e + H_v + H_{am}$ and $H_m = H_{am} + H_{me}$, and the outdoors held still:
+
+<div style="overflow-x:auto">
+$$
+\begin{aligned}
+(C_ws+k_e)\,\Theta_w&amp;=Q+k_e\Theta_a\\
+(C_as+H_a)\,\Theta_a&amp;=k_e\Theta_w+H_{am}\Theta_m\\
+(C_ms+H_m)\,\Theta_m&amp;=H_{am}\Theta_a
+\end{aligned}
+$$
+</div>
+
+**4. Eliminate.** Take $\Theta_w$ from the first, $\Theta_m$ from the third, and put them into the second:
+
+<div style="overflow-x:auto">
+$$
+\left[(C_as+H_a)-\frac{k_e^2}{C_ws+k_e}-\frac{H_{am}^2}{C_ms+H_m}\right]\Theta_a=\frac{k_e}{C_ws+k_e}\,Q
+$$
+</div>
+
+Clear the fractions, and there it is, from heat to room temperature:
+
+<div style="overflow-x:auto">
+$$
+G(s)=\frac{\Theta_a}{Q}=\frac{k_e\,(C_ms+H_m)}{\big[(C_ws+k_e)(C_as+H_a)-k_e^2\big](C_ms+H_m)-H_{am}^2(C_ws+k_e)}
+$$
+</div>
+
+With the numbers of this house at 5 °C outdoors ($s$ in 1/h):
+
+<div style="overflow-x:auto">
+$$
+G(s)=\frac{6.94\,s+3.67}{1.36\,s^3+15.55\,s^2+22.03\,s+1}
+$$
+</div>
+
+**5. Read it.**
+
+* Three stores, so $s^3$, so **three poles**. Their time constants $-1/p$ are 21 h, 37 min and 6 min: the table from before.
+* At $s = 0$ everything cancels except $1/UA$, with $UA$ the total heat loss of the house: **3.67 °C per kW**. The calculator again.
+* During the first hours the walls have not moved, and 1 kW gives only $1/(H_v + H_{am})$: **0.35 °C**. Ten times less! You tune the loop with this number and you pay the bill with the other one.
+
+**6. Close the loop.** The complete chain $L(s)$ is the PI, the house, the lags of the heat pump and the sensor, and the dead time $\tau_d$:
+
+<div style="overflow-x:auto">
+$$
+L(s)=K_p\,\frac{T_is+1}{T_is}\cdot G(s)\cdot\frac{1}{\tau_Qs+1}\cdot\frac{1}{\tau_ss+1}\cdot e^{-s\tau_d}
+$$
+</div>
+<div style="overflow-x:auto">
+$$
+\Theta_a=\frac{L}{1+L}\,R+\frac{1}{1+L}\,G_d\,\Theta_o
+$$
+</div>
+
+$R$ is the setpoint and $G_d$ is how the outdoor temperature reaches the room. Everything interesting happens when $1 + L$ gets close to zero. That is what [the phase margin](#margen-de-fase) measures.
+
+I checked this derivation against the matrix version $c(sI - A)^{-1}B$ and against the full nonlinear simulation, and they agree.
+
+The long version, with all the equations: [the maths page](https://github.com/JAlcocerT/poc/blob/main/physics-control-heatpump/theory.html) (private repo, for now).
+
 ## Controlling a Bike
 
+The greenhouse has two knobs for two things. A bike is the opposite: **one knob, the handlebar, and four things to hold**: position, heading, lean and the handlebar itself.
 
-From the improvement list of my bike simulator:
+And if you do it wrong, you fall.
 
-```sh
-#git clone
-cd mbsd/bike-real-time-simulator
+I already had a [bike simulator with 9 degrees of freedom](#where-all-this-lives) from my university days. On its to do list there was: *"add a simple PD controller that steers the bicycle to follow a predefined path"*.
 
+So I tried it. At 10 m/s, the bike is on the ground in less than 5 seconds. That PD goes straight from heading to handlebar, and nobody is deciding **how much to lean**.
+
+### To go left, steer right
+
+You do this every time you ride, probably without noticing:
+
+![Leaning to the left starts with the handlebar to the right](/blog_img/mechanics/bike-countersteer.png)
+
+To turn left you have to lean left. And to lean left, the wheels have to move out from under you, so the handlebar goes **right first**. It is called countersteering.
+
+The short version of the maths: a bike is an upside-down pendulum of height $h$ whose base you move by steering. With lean $\varphi$, handlebar $\delta$ (both positive to the left), wheelbase $W$, and $b$ how far the mass is ahead of the rear wheel:
+
+<div style="overflow-x:auto">
+$$
+h\,\ddot\varphi = g\,\varphi - \frac{v^2}{W}\,\delta - \frac{b\,v}{W}\,\dot\delta
+$$
+</div>
+
+The first term makes you fall. The second one, turning, lifts you back up. And it grows with the **speed squared**.
+
+### Can it ride without hands?
+
+Take your hands off and there is no controller at all. Will the bike stay up?
+
+This is where the **poles** pay off. Same recipe as in [the geek section](#the-geek-section-deriving-a-transfer-function): get the transfer function, from the torque of the hands to the handlebar, and look at its denominator:
+
+$$
+A s^4 + B s^3 + C s^2 + D s + E = 0
+$$
+
+Four poles this time, and they move with the speed. If all of them are on the left side, the bike balances itself:
+
+![The wobble dies out above 8.3 m/s, and the slow tipping starts above 13.6 m/s](/blog_img/mechanics/bike-poles.png)
+
+* **Too slow** (below 8.3 m/s): a wobble that grows.
+* **In between**: it rides alone, steering into the fall by itself.
+* **Too fast** (above 13.6 m/s): no wobble, it just tips over. But so slowly that at 14 m/s the lean takes about a minute to double, so any rider corrects it without noticing.
+
+And you don't even need to find the poles.
+
+With the five coefficients positive, the **Routh-Hurwitz** test only asks for one more thing:
+
+$$
+B C D > A D^2 + B^2 E
+$$
+
+That one is about the wobble. The tipping is about $E$, which becomes negative when you go too fast.
+
+There is one more surprise: the top part of the fraction has a **zero on the right side**. That means that the answer starts in the wrong direction. It is the countersteering from before, hidden in the maths.
+
+*This is for my simulated bike, with very thin tyres that don't slip. With tyres 4 cm wide, it only rides alone at around 7.5 m/s.*
+
+### Loops inside loops
+
+One knob and four goals becomes a cascade, where each loop gives orders to the next one:
+
+```text
+position -> heading -> lean -> handlebar -> torque
 ```
 
+Each one is a simple SISO loop. The trick is in the lean loop, whose gain has to follow the speed:
 
-8. Scenario / Trajectory Following
+$$
+\delta = \frac{g W}{v^2} (2 \varphi + 0.8 \dot\varphi)
+$$
 
-Add a simple PD controller that steers the bicycle to follow a predefined path (e.g. a circle, a figure-8, a slalom). 
+It is the same [gain scheduling](#feedforward-vssimpe-feedback-controllers) idea as the greenhouse windows.
 
-This makes the simulator useful for studying bicycle dynamics without requiring a human operator, and enables automated parameter sweeps.
+With the gain fixed for 6 m/s, the bike falls at 3 m/s because it steers too little, and at 15 m/s because it steers too much. 
+
+With this one it stays up from 2 to 15 m/s, and changes lane where the PD fell.
+
+### Is the simulator right?
+
+Before trusting it, I compared it with the published bicycle equations (Meijaard and others, 2007). 
+
+The multibody part was fine: Jacobians, masses and gravity. 
+
+Three things around it were not:
+
+* The **tyre slip** used the speed of the wheel centre, not of the contact point. Leaning looked like sliding.
+* The **steering torque** pushed the whole bike from outside, instead of acting between handlebar and frame.
+* The **front tyre** chose its contact side from the lean of the frame, not from its own.
+
+With those fixed, and very thin tyres like the theory assumes, both agree from 2 to 15 m/s.
+
+### How does the bike know its lean?
+
+All of the above assumes that you can measure the lean. Can you?
+
+Here comes the good part: in the third year of engineering we had a lab practice with a **real instrumented bike**.
+
+An inclinometer for the lean, a potentiometer on the handlebar, 9 magnets on the rear wheel, and two IMUs. I still have the log of the ride.
+
+The practice was to measure the ride, rebuild the motion with a model of four rigid bodies and nine coordinates, and then work out the torques of the rider.
+
+The signals were cleaned with a **Butterworth** filter (second order, 10 Hz), because that is what the handout asked for. 
+
+This time I gave the same ride to a **Kalman filter**:
+
+![Lean needed by each turn, against the Kalman filter and the inclinometer](/blog_img/mechanics/bike-lean-kalman.png)
+
+The grey line is the lean that each turn needs, calculated from just the handlebar and the wheel speed. The inclinometer **misses the turns completely**.
+
+It makes sense once you see it: an inclinometer behaves like a plumb line.
+
+In a balanced turn the sideways push cancels the lean, so it says that you are upright.
+
+| Lean from | Match with the turns (1 = perfect) | Typical error |
+|---|---|---|
+| Inclinometer, as in the practice | -0.10 | 5.2° |
+| Gyro alone | 0.93 | 2.5° |
+| Kalman, without telling it about turns | 0.88 | 3.4° |
+| **Kalman** | **0.96** | **1.8°** |
+
+The filter combines two sensors. The gyro gives the quick changes, but it drifts.
+
+The accelerometer corrects the drift, as long as you subtract the turning:
+
+$$
+a_y = v \omega_z - g\sin\varphi
+$$
+
+So, Butterworth or Kalman?
+
+| | Butterworth | Kalman |
+|---|---|---|
+| **Pros** | Simple, one number to choose, no model needed | Combines sensors, corrects the drift of the gyro, little delay |
+| **Cons** | Adds delay (about 20 ms here), and cannot fix a sensor that is wrong | Needs a good model, noise values and aligned sensors |
+
+For analysing a ride afterwards, Butterworth was a reasonable choice. The problem was not the filter, it was the sensor. That also means that our results in the turns were probably wrong. Sorry, professor.
+
+And to balance the bike live? In simulation, with the noise of the real sensors, the recipe of the practice falls in less than 3 seconds at every speed I tried. With Kalman it stays up, although it can end up to 2 m away from the lane centre, because one degree of error in the lean is enough for that.
+
+*There is no "true" lean in the log: the reference assumes balanced turns. The balancing part is simulated, on a flat road and without wind.*
+
+### Where all this lives
+
+Both repos are private for now, so this is mostly a map for my future self:
+
+| Repo | Folder | What is there |
+|---|---|---|
+| `poc` | [`physics-control-bike/`](https://github.com/JAlcocerT/poc/blob/main/physics-control-bike/index.html) | Everything in this section, interactive. The findings and limits are in `learnings.md` |
+| `poc` | `physics-control-bike/bike9.py` | Rides the simulator and compares it with the theory, with and without the three corrections |
+| `poc` | `physics-control-bike/poles.js` | The transfer function, the poles and the conditions to ride alone |
+| `poc` | `physics-control-bike/estimate.js` | The Kalman filter, and the balancing with noisy sensors |
+| `mbsd` | `bike-real-time-simulator/` | The 9 degrees of freedom simulator, now with the three corrections and a test against the theory (`Python_version/test_benchmark.py`). The PD idea is in `pid-poc.md` |
+| `mbsd` | `bike-practicas-cdm/` | The lab practice in MATLAB, with the handouts |
+| `mbsd` | `bike-practicas-cdm-python/` | The practice translated to Python, with the raw log in `data/DATOS.txt` |
+
+And these are all the interactive pages in `poc`. GitHub shows their code: to use them, clone the repo and open the HTML in your browser, no server needed.
+
+| Page | What you can do there |
+|---|---|
+| [House and heat pump](https://github.com/JAlcocerT/poc/blob/main/physics-control-heatpump/index.html) | Control one room, then two, and look ahead with the weather forecast |
+| [The maths of the house](https://github.com/JAlcocerT/poc/blob/main/physics-control-heatpump/theory.html) | From the heat balance to the transfer function, Bode, Nyquist and LQR |
+| [Greenhouse](https://github.com/JAlcocerT/poc/blob/main/physics-control-greenhouse/index.html) | Pair the window and the mister, and see when to swap them |
+| [Drone](https://github.com/JAlcocerT/poc/blob/main/physics-control-drone/index.html) | The mixer, a real pitch move, and a tuning simulator from my flight logs |
+| [VTOL](https://github.com/JAlcocerT/poc/blob/main/physics-control-vtol/index.html) | Switch from drone to plane and back, and find out when it falls |
+| [Bike](https://github.com/JAlcocerT/poc/blob/main/physics-control-bike/index.html) | Countersteer, move the poles with the speed, and balance with noisy sensors |
+| [Kart](https://github.com/JAlcocerT/poc/blob/main/physics-control-kart/index.html) | The bike practice again, but for a kart: which sensors you need to know the grip at each end |
 
 
 ---
@@ -366,7 +780,11 @@ Who could have guessed that in the end of the day reality matters more than mode
 
 Boooom.
 
-Do you have a background in math or engineering, or are you just "dangerously curious" because of this project? (It's a great way to learn!)
+Well, almost. After doing [the heat pump](#controlling-house-temp) the white box way:
+
+* The **model** was not needed to tune a decent PI. It was needed to understand *why* it works, and to know what is worth fixing.
+* A sensor in the right place beats a smarter algorithm.
+* The slower the system, the more it pays to look ahead.
 
 Become *dangerously curious*:
 
@@ -449,11 +867,46 @@ linear models — same mathematical object as a measured FRF, just a
 different origin. Conversely, control engineers do measure transfer
 functions experimentally too (system identification).
 
-> **Would you like to see how the Nyquist plot for our I4 engine looks when we add that 4ms actuator delay? It’s a very visual way to see the system "crossing the line" into instability.**
-
 ### margen de fase
 
+The phase margin (*margen de fase*) answers: **how much more delay can my loop take before it goes crazy?**
+
+A loop is on the edge of instability when the signal comes back with the same size and upside down: gain 1 and phase $-180^\circ$. So go to the frequency $\omega_c$ where the gain is 1 and see how far you are from there:
+
+<div style="overflow-x:auto">
+$$
+\varphi_m=180^\circ+\angle L(j\omega_c),\qquad \text{extra delay}=\frac{\varphi_m}{\omega_c}
+$$
+</div>
+
+As the loop is a product, the phases just add up. For [the heat pump](#controlling-house-temp) with a tuned PI, at a period of 2.7 h:
+
+| Who spends it | Phase |
+|---|---|
+| House: water, air and walls | -80° |
+| Heat pump lag (3 min) | -7° |
+| Sensor lag (5 min) | -11° |
+| Dead time (5 min) | -11° |
+| Integral part of the PI | -11° |
+| **Total** | **-120°** |
+| **Phase margin** | **60°** |
+
+Those 60° are 27 more minutes of delay. The **gain margin** is the same idea with size: multiply the gain by 2.67 and it starts oscillating. The time simulation starts to diverge at that same gain.
+
 ### Bode vs Nyquist
+
+They are the same data, $L(j\omega)$, drawn in two ways:
+
+![Bode and Nyquist plots of the heat pump loop](/blog_img/mechanics/heatpump-bode-nyquist.png)
+
+| | **Bode** | **Nyquist** |
+|---|---|---|
+| Draws | Gain and phase, each against frequency | One curve in the complex plane |
+| The danger | Phase at -180° while the gain is still above 1 | Going around the point -1 |
+| Good for | Tuning: you see which frequencies and who adds the lag | Deciding stability, also in the odd cases where the Bode margins mislead |
+| What you lose | Closeness to -1 is split in two plots | The frequency is hidden along the curve |
+
+In practice: tune with Bode, double-check with Nyquist.
 
 ### How does a PID look like?
 
@@ -476,7 +929,7 @@ They are then summed together to create the **Control Signal ($u(t)$)**.
 
 2. What a PID "Looks Like" Physically
 
-You are correct—it is an electronic device, but it comes in three main flavors:
+It is usually an electronic device, and it comes in three main flavors:
 
 A. The "Black Box" Industrial Controller (Hardware)
 
@@ -544,20 +997,32 @@ Modern cars are essentially a network of dozens of PID loops talking to each oth
 The reason we call it a **PID Loop** is that the code usually looks something like this inside the microcontroller:
 
 ```python
+dt = 0.01                 # seconds: 100 times per second
+I = 0
+last_reading = read_sensor()
+
 while True:
-    error = setpoint - sensor_reading
-    
-    # The PID Math
+    reading = read_sensor()
+    error = setpoint - reading
+
     P = Kp * error
-    I = I + (Ki * error)
-    D = Kd * (error - last_error)
-    
-    output = P + I + D
-    
+    D = -Kd * (reading - last_reading) / dt   # on the reading: no kick when you move the setpoint
+    wanted = P + I + D
+    output = min(max(wanted, OUT_MIN), OUT_MAX)
+
+    # Anti-windup: do not keep integrating while the actuator is already at its limit
+    if output == wanted or (wanted - output) * error < 0:
+        I += Ki * error * dt
+
     send_to_motor(output)
-    last_error = error
-    sleep(0.01) # Run 100 times per second
+    last_reading = reading
+    sleep(dt)
 ```
+
+Two details that most snippets skip:
+
+* **`dt` is part of the maths.** Without it, changing how often the loop runs silently changes your tuning.
+* **Anti-windup.** If the actuator is stuck at its maximum, the integral keeps growing and you pay for it later. In the [heat pump example](#controlling-house-temp), leaving it out turned a 0.4 °C overshoot into 3.1 °C.
 
 4. Why Use a Microcontroller for Your Greenhouse?
 
@@ -569,7 +1034,7 @@ For your greenhouse, using a microcontroller (like an ESP32 or Arduino) is bette
 
 One Final Thought on "Stability"
 
-In a drone, the PID loop runs **4,000 times per second** because things change fast. 
+In a drone, the PID loop runs **4,000 times per second** (mine does, according to its logs) because things change fast. 
 
 In a greenhouse, the temperature changes slowly, so your PID loop might only need to run **once every 10 seconds**. 
 

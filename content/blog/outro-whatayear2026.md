@@ -1,6 +1,6 @@
 ---
 title: "What a Year...2026"
-date: 2026-12-21
+date: 2026-12-25
 draft: false
 tags: ["Year-Review","FY26","Looking back","Learnings"]
 description: 'Flee, my friend, into your solitude! I see you stung by poisonous flies'
@@ -12,13 +12,6 @@ Do we really need `betterpic` and similar tools?
 
 Or have they been superseeded by image 2 [from openai](https://developers.openai.com/cookbook/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations?site_locale=en)?
 
-https://skills.sh/
-
-
-https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf
-
-aristotel onassis
-
 **TL;DR**
 
 The taste of goodbye
@@ -26,19 +19,17 @@ The taste of goodbye
 **Intro**
 
 * WHY Im writting this post: *Bc...Have the [last 3 years](https://jalcocert.github.io/JAlcocerT/this-year-was-crazy/) been...9?*
-* WHAT [Ive learnt](#conclusions) with it: *Ive ended*
+* WHAT [Ive learnt](#conclusions) with it: *Ive ended up cleaning all the messy writting of the last few years on this oss + public blog*
 
 Coming from [last year review](https://jalcocert.github.io/JAlcocerT/tech-recap-and-more-2025/), with the habit i started [some time back](https://jalcocert.github.io/JAlcocerT/blog/summary20/).
 
 I havent read new books, but have gone [back to my notes](https://github.com/JAlcocerT/jalcocertech-services/tree/master/docs/destilled-ebooks/z-read-books-notes), understood my [patterns and blinspots](https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-summary.md), specially to form [an operator 101](https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md). 
 
-This has been possible thanks to some `/skills`.
+This has been possible thanks to [some `/skills`](https://skills.sh/).
 
 There are many [possibilities around 2.4ghz](https://fossengineer.com/2-4ghz-radio-protocols/#the-short-version), depending on how you encode info
 
-
-Whats working, whats not and whats next?
-
+Whats working, whats not and [whats next](https://jalcocert.github.io/JAlcocerT/what-do-i-do/#whats-next-for-me)?
 
 {{< youtube "iwFSTYUL1yw" >}}
 
@@ -51,6 +42,8 @@ It seems that [my external situation changed faster than *my internal OS*](https
 
 > A change of mindset causes overtime a change of life outputs overtime (for better or worst).
 
+> > Get ready to get philosophical the next months, [agents](https://jalcocert.github.io/JAlcocerT/jalcocertech-services-bip/#we-are-agents), [entities](https://mermaid.js.org/syntax/entityRelationshipDiagram.html), dark factories, [company brain](https://jalcocert.github.io/JAlcocerT/selfhosting-information-flow/#company-brain)...
+
 ### Curated Posts / Videos
 
 **Side Quests**
@@ -60,7 +53,6 @@ It seems that [my external situation changed faster than *my internal OS*](https
 From [JS](https://jalcocert.github.io/JAlcocerT/javascript-for-static-websites/) we evolved to [TS](https://jalcocert.github.io/JAlcocerT/whats-typescript/)
 
 From regular openAI API calls, to do have them [done via BAML](https://jalcocert.github.io/JAlcocerT/creating-a-generative-bi-solution/#baml-x-pgsql-x-matplotlib)
-
 
 <!-- ![Data Analytics - webook](/blog_img/shipping/dna-1ton-ebook.png) -->
 
@@ -82,7 +74,6 @@ Get proper data lineage & trazability to see what worked (what are the *features
 Then, feedback to the lead engine.
 
 Its all possible if you have a clear foundations, for example, around medallion.
-
 
 {{< cards cols="2" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/career/" title="Career | Docs ↗" >}}
@@ -177,7 +168,7 @@ And that I quickly put together [here](https://jalcocert.github.io/JAlcocerT/int
   {{< card link="https://github.com/JAlcocerT/1ton-ebooks/" title="From 1 to n Ebooks | Repo ↗" icon="github" >}}
 {{< /cards >}}
 
-0. Publishing ebooks be like: `https://www.amazon.es/sendtokindle`
+0. Publishing ebooks be like: `https://www.amazon.es/sendtokindle`, distilling notes [like so](https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md)
 
 > Want a website? DIY your own with this free ebook when subscribed / DWY with consulting / contact for a DFY.
 
@@ -346,7 +337,7 @@ Which I used for the first **tech [talk](#tech-talks)** of this year.
 
 10. IoT: *From sensors, to databases and QnA*
 
-Should I call this Embeded analytics?
+Should I call this Embeded analytics? or...[Scada](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#conclusions)?
 
 I ended up [planting tomatoes around IoT](https://jalcocert.github.io/JAlcocerT/plants-101/)
 
@@ -360,7 +351,7 @@ Also along the way, I made a solid IoT setups
 
 Which are ground work for energy solutions
 
-11. Oh, yea, energy is a thing!
+11. Oh, yea, [energy](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#conclusions) is a thing! *And you can [measure it](https://jalcocert.github.io/JAlcocerT/selfhosting-and-servers-review/#too-much-energy-points)*
 
 11. Mechanisms reloaded.
 
@@ -372,7 +363,9 @@ But not in [matlab, nor octave](https://jalcocert.github.io/JAlcocerT/matlab-vs-
 
 Just [pure Python](https://jalcocert.github.io/JAlcocerT/useful-python-stuff/#uv).
 
-This includes [the bicycle project](https://jalcocert.github.io/JAlcocerT/3d-mbsd-bicycle/#real-time-bike-simulator-in-python) 
+This includes [the bicycle project](https://jalcocert.github.io/JAlcocerT/3d-mbsd-bicycle/#real-time-bike-simulator-in-python) converted [to python mbsd-core](https://github.com/JAlcocerT/multi-body/tree/master/external/pyvista-use-cases/bike)
+
+Synthesis, like the one at `https://motiongen.io/` but without having to register somewhere :)
 
 <!-- https://ereding.etsi.us.es/bibing/proyectos/abreproy/90128/
 https://youtu.be/0CLNWADDrtY -->
@@ -387,7 +380,9 @@ For racers, see how to estimate the [**optimum circuit path** based with a simpl
 
 > > [Sympy](https://github.com/sympy/sympy) can differenciate, but its not an optimizer :)
 
-{{< youtube "3A6fIKeBTRo" >}}
+You can go from [this GD](https://youtu.be/3A6fIKeBTRo), to this: https://www.jalcocertech.com/tools/optimum-lap-calculator/
+
+<!-- {{< youtube "3A6fIKeBTRo" >}} -->
 
 {{< cards >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/docs/coolresources/engineering/" title="Engineering | Docs ↗" icon="book-open" >}}
@@ -407,6 +402,13 @@ With [CadQuery as the bridge](https://jalcocert.github.io/JAlcocerT/cad-design-m
 So what?
 
 You can now [simulate engine vibrations](https://jalcocert.github.io/JAlcocerT/simulating-the-shape-of-engine-balance/) fully [as code](https://jalcocert.github.io/JAlcocerT/simulating-the-shape-of-engine-balance/#conclusions):
+
+That was interesting in ~Q1, but just recently I had to install [cc desktop](https://code.claude.com/docs/en/desktop-linux) to try [3d builds](https://claude.com/resources/articles/claude-3d-builds) and pretty much solves 3D...and even assembly / manufacturing process
+
+
+> Yes, [3d have been solved](https://www.youtube.com/watch?v=ct_DHWdHhWQ) in the last ~6 months. See `https://ruhrside.com/play/`
+
+> > I wont be surprised ~~if~~ when in the next 12 months we will have a lot going on in virtual/simulated environments with real physics plugged in
 
 <!-- 
 {{< youtube "QQq3d_QHmns" >}} -->
@@ -435,11 +437,11 @@ https://youtu.be/xycErOBk9mI
 
 You can get to know [how the rays of sun](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#what-about-blender) will hit your building along the year
 
-Even if your building does not exist yet: `https://www.jalcocertech.com/tools/sunlight-simulator/`
+Even if [your building](https://youtu.be/xycErOBk9mI) does not exist yet: `https://www.jalcocertech.com/tools/sunlight-simulator/`
 
 <!-- https://youtu.be/xycErOBk9mI -->
 
-{{< youtube "xycErOBk9mI" >}}
+<!-- {{< youtube "xycErOBk9mI" >}} -->
 
 and plug to that some [iot to measure heat transfer](https://jalcocert.github.io/JAlcocerT/data-driven-insulation-evaluation/#iot-walls-sun-and-heat-transfer)
 
@@ -447,7 +449,12 @@ and plug to that some [iot to measure heat transfer](https://jalcocert.github.io
 
 This was huge.
 
-https://youtu.be/xWmhr66OdCg
+<!-- https://youtu.be/xWmhr66OdCg -->
+
+{{< youtube "xWmhr66OdCg" >}}
+
+> 
+
 
 From the initial public repo, I created another one:
 
@@ -555,7 +562,9 @@ uv run f1_q3_short.py #Interactive Q3 animation video (15s Short)
 
 > Models are [significantly better now](https://github.com/JAlcocerT/eda-f1/tree/master/ghost-lap-3d) than in Q1
 
-https://youtube.com/shorts/avN6ZcBSE3c
+<!-- https://youtube.com/shorts/avN6ZcBSE3c -->
+
+{{< youtube "avN6ZcBSE3c" >}}
 
 14. Twitter / X powered by PyStocks / stonks / libreportfolio.
 
@@ -611,9 +620,11 @@ To him, the entrepreneur is the "risk-bearer" who stabilizes the market by takin
 
 > Fundamental, Fun, Future [the 3 f's :)](#open-questions)
 
+<!--
 {{< cards >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/creating-curated-and-automated-content" title="Custom Real Estate WebApp with editor, scrapper and RAG ChatBot ↗" icon="github" >}}
 {{< /cards >}}
+ -->
 
 Talking about trends, what happened with crypto bros?
 
@@ -627,10 +638,7 @@ Polymarket was right [about Mercedes in preseason](https://jalcocert.github.io/J
 
 Basically: *Im not focusing on building a B2C tech audience.*
 
-I finally uploaded some from last year, just with youtube music:
-
-* [Goose Desktop](https://youtu.be/ZW5eEocyrTU) 
-* [GrowChief](https://youtu.be/in8uTdLhFqI)
+I finally uploaded some from last year, just with youtube music: [Goose Desktop](https://youtu.be/ZW5eEocyrTU), [GrowChief](https://youtu.be/in8uTdLhFqI)
 
 Others, from the vibe coding sessions: *helped to bring [quick demos](https://youtu.be/WFi0LD8Ux4A) to their related product landing.*
 
@@ -650,13 +658,15 @@ From that point I started making quick videos: from [intro to tech talks](https:
 
 19. How i [mapped a canbus](https://youtube.com/shorts/q-BlvhkLqcU) and failed to connect it properly to a car and [get signals](https://www.youtube.com/shorts/j3N4mu-YAaI) before [Spa](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#spa)
 
-20. I ended up learning quite a lot about electronics, sent to manufacture my first pcb and wrap it all around the automatic watering setup, with a dashboard ofc
+20. I ended up learning quite a lot about electronics, sent to [manufacture my first pcb](https://github.com/JAlcocerT/poc/tree/main/iot-esp-water/esp32-cpp-mqtt-pump/power-stage-104) and wrap it all around the automatic watering setup, with [a dashboard](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2) ofc
 
 Ive also put a new `/note` section with zettlekasten notes based on my posts
 
 {{% details title="Ideas begin as product questions, business goals, engineering problems, or personal observations 🚀" closed="true" %}}
 
-They become representations such as requirements, notes, models, telemetry, and documentation. They are then tested through software, agents, infrastructure, manufacturing, or physical experiments. 
+They become representations such as requirements, notes, models, telemetry, and documentation. 
+
+They are then tested through software, agents, infrastructure, manufacturing, or physical experiments. 
 
 The result feeds back into the next decision.
 
@@ -677,6 +687,8 @@ The categories are connected rather than exclusive.
 
 The useful question is usually: **what intent is being represented, how can it be tested, and what did the result teach?**
 
+> `poc/physics-tribology/` and mimo siso
+
 #### Tech Talks
 
 First things first.
@@ -695,8 +707,6 @@ You cant have an AI business without a data first business.
 
 99. ~~Duckdb x motherduck...~~ For OLAP workloads , you can have a look to duckdb
  
-
-
 #### Closed Projects
 
 Aka ~~,failed apps'~~: *projects where i ~~just~~ learnt*
@@ -730,11 +740,11 @@ Calculators (CSR based)
 AI powered podcast (?)	Get a Blog (or how to ebook)	ES/EN finance blog ~ 
 
 PyStocks | LiberoCompass/LiberoPortfolio - Web	Twitter/X
-	E-Comerce CozyKnittingClub		travelmap
-	knitting app para medidas - vs excel based		polar steps
-			countries been app / find penguins
-	Daily Stoic - AI Powered Web Podcast (Text2Audio + YT?)		
-	openengineer.ing		
+E-Comerce CozyKnittingClub		travelmap
+knitting app para medidas - vs excel based		polar steps
+countries been app / find penguins
+Daily Stoic - AI Powered Web Podcast (Text2Audio + YT?)		
+openengineer.ing		
 
 Intentar venta en allegro de 3dprints 
 Cajas para PCs 
@@ -811,6 +821,10 @@ Marketing with `cold emails` where the applications you sent to companies with B
 > If you present an offer to people with BANT and does not work, is it broken?
 
 > > Any offer and its pricing has
+
+Remember about the funnels and friction: ask for collaboration to 100 random ppl in the street, chat with 10, convert 2.
+
+
 
 And doing interviews? 
 
@@ -1085,11 +1099,13 @@ or the only thing is there can be is active *and deferred active*?
 
 16. Disposable/ephimeral software ~ Lean JIT
 
-> This means that blueprints, courses and wikis are obsolte btw
+> This means that [blueprints](https://github.com/martingaido/ai-prompt-engineering-docs/blob/main/gemini-for-google-workspace-prompting-guide-101.pdf), courses and wikis are obsolte btw, just that many dont know yet
 
 17. Semantics vs Ontology vs taxology 
 
 18. Allucinations vs Creativity
+
+19. Unfair advantge *aka WORK*
 
 #### Interesting Posts
 
@@ -1152,12 +1168,16 @@ Ill be...
 * Tinkering with physical AI: CFD+FEM [like this one](https://www.linkedin.com/posts/tensorengineering_cfd-fea-fsi-activity-7533842630640738304-6pEU), [Git-native mechanism engineering](https://jalcocert.github.io/JAlcocerT/visualizing-suspension-nvh/#pyvista), reproducible virtual vehicle development platform and what not
 * Doing energy solutions like [go-solar](https://github.com/JAlcocerT/poc/tree/main/go-solar)!
 
-> Agents need a current and desire state, physics provides the environment and git the trazability we need
+> Agents need a current and desired state, physics provides the environment and git the trazability we need
+
+What you might need is [a hub](https://github.com/JAlcocerT/jalcocertech/tree/main-site-cloudflare-hub) for all the tinkering:
 
 {{< cards cols="2" >}}
-  {{< card link="https://github.com/JAlcocerT/jalcocertech-core" title="Core ↗" icon="github" >}}
-  {{< card link="https://github.com/JAlcocerT/jalcocertech-services" title="Services ↗" icon="github" >}}
+  {{< card link="https://github.com/JAlcocerT/jalcocertech-core" title="JAlcocerTech Core ↗" icon="github" >}}
+  {{< card link="https://github.com/JAlcocerT/jalcocertech-services" title="JAlcocerTec Services ↗" icon="github" >}}
 {{< /cards >}}
+
+
 
 
 #### Keep Doing

@@ -616,7 +616,7 @@ A taxonomy is a hierarchical classification scheme (e.g., *Engineering → Infra
 * **Multi-Faceted Navigation:**
 * Traditional taxonomies force an asset into a single branch. A Company Brain enables polyhierarchical indexing, meaning an incident post-mortem can simultaneously belong to *Client Relations*, *Kubernetes Cost Optimization*, and *Security*.
 
-3. Relation to Ontologies
+3. Relation to **Ontologies**
 
 While a taxonomy is a simple hierarchy, an **ontology** defines entities, their attributes, and the complex, typed relationships between them (e.g., `Employee` *owns* `Microservice`, which *runs on* `Kubernetes Cluster`, which *experienced* `Incident #402`).
 

@@ -425,11 +425,11 @@ Dont hide behind titles, show your track records *if you have one*
 
 Its pretty interesting that we have lost the good old meaning of an agent
 
-The one prior to all AI stuff
+The one prior to all AI stuff:
 
-> An entity that perceives its environment and its able to act with intent and pursue its goals
+> An **entity** that perceives its environment and its able to act with intent and pursue its goals
 
-> an entity capable of acting in ~~the world~~ and environkment in pursuit of sth
+> An entity capable of acting in ~~the world~~ and environkment in pursuit of sth
 
 Thats why im lately clearly distinguishing between: 
 
@@ -480,11 +480,10 @@ Its hard to make the switch OFF to the how brain *which you can still use for ot
 
 But if the idea is to increase speed, GTM, to not leave intelligence in the table and make the most of these new *virtual* resources, then start being more declarative, dont micro-manage
 
-Providing you agree with my statements above, we can agree that:
+Providing you agree with my statements above, we can conclude that:
 
-1. any manager who's job is to be declarative has to be shipping like a full division - Keep doing what you are supposed to be good at
-2. any engineer whos job was to get sh*it done has to be declaring outcomes like a full division - Mindset change required
-
+1. Any manager who's job is to be declarative has to be shipping like a full division - Keep doing what you are *supposed to be* good at ;)
+2. Any engineer whos job was to get sh*it done has to be declaring outcomes like a full division - Mindset change required!
 
 #### Funnels
 

@@ -20,19 +20,11 @@ https://www.youtube.com/@QuantumMakers
 
 {{< youtube "UjD94SGqIdM" >}}
 
-https://github.com/JAlcocerT/jalcocertech-services/blob/master/docs/destilled-ebooks/z-read-books-notes/z-hormozi-curated.md
-
-https://github.com/JAlcocerT/jalcocertech/tree/main-site-cloudflare-hub
-
-
 Put the time and the digital world is yours.
 
 All those backups, monitoring, IoT...
 
 Yes, all that.
-
-https://mermaid.js.org/syntax/entityRelationshipDiagram.html 
-
 
 ## HomeLab x OSS
 
@@ -184,9 +176,14 @@ nano /etc/systemd/resolved.conf
 # DNSSEC=allow-downgrade
 ```
 
+DNS are also important around mail setups
+
+Some ppl have put together tools around this `https://rafaelpfister.ch/en/consulting/spf-dkim-dmarc` and `https://rafaelpfister.ch/en/tools/mail-check`
+
 ### Back-Ups
 
 Ive built on [top of proton cli a RUST desktop app](#protoncli-x-rust) to finally have one solution that is good enough to sync and see all online files.
+
 
 #### Your Videos and Media
 
@@ -266,7 +263,6 @@ And believe it or not, this relates [with encryption](https://jalcocert.github.i
 Bc...how do you know who signed the content of the site you are visiting?
 
 With android apps, the process [is around p12](https://www.jalcocertech.com/support/articles/android-signing-key-vs-bitcoin-seed-phrase/)
-
 
 {{< filetree/container >}}
   {{< filetree/folder name="config" >}}
@@ -492,8 +488,8 @@ Now I dont care much if OpenAI knows what am I vibe coding.
 
 Pragmatism some may call it.
 
-* https://arena.ai/leaderboard
-* https://artificialanalysis.ai/models
+* `https://arena.ai/leaderboard`
+* `https://artificialanalysis.ai/models`
 
 Im not sure about the moat of the labs, beyond being first to general AI
 
@@ -541,7 +537,7 @@ To backup your code, I was wondering with: some custom scripts, [git-sync](https
 * [2608]
 
 {{< callout type="info" >}}
-MQTT vs Zigbee vs WIFi
+Bluetooth vs Zigbee vs WIFi, same frequency, 
 {{< /callout >}}
 
 * [2607]
@@ -730,7 +726,7 @@ I tested in summer the [proton-drive](https://proton.me/support/drive-cli) CLI h
 
 How about [taking this proton drive cli](https://proton.me/blog/proton-drive-cli) and making a desktop that doesnt s***?
 
-* `https://github.com/ProtonDriveApps/sdk`
+Based on: `https://github.com/ProtonDriveApps/sdk` and inspired with `https://github.com/kosidhar/proton-drive-linux`, `https://github.com/donniedice/protondrive-linux` and `https://github.com/narrrl/proton-drive-linux`
 
 You have:
 
@@ -765,7 +761,7 @@ If you are wondering why this is so much efficient than wifi, despite being in t
 
 1. A Spanish estufa took ~360w *which is few fridge days, considering mine does 0.58kwh or 0.47kwh of a fridge, aka ~20w avg* or...with 3 estufas is the ~ heating 1kw avg I was using in PL
 
-> With a heat pump, with a COP x4 would be giving such return 
+> With a heat pump, with a COP of ~ x4 would be giving such return 
 
 2. 
 
