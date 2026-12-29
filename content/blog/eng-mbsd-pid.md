@@ -1,6 +1,6 @@
 ---
 title: "Controlling: cars, bikes and heat pumps or whatever"
-date: 2026-12-23
+date: 2027-01-01
 draft: false
 tags: ["MBSD x 3D Simulation","PID","FRF vs Transfer Function","Optimization","PySymverse","Nyquist vs Bode","casADI vs SymPy","sg90"]
 description: 'From Control/System Theory, SISO, MIMO...to Hydronic design?'
@@ -19,7 +19,6 @@ How different control theory from my automatic watering setup for crop intellige
 
 Be a system theory pro with PIDs?
 
-
 <!-- https://www.youtube.com/watch?v=dFudZiQ5ocY -->
 
 {{< youtube dFudZiQ5ocY >}}
@@ -27,7 +26,6 @@ Be a system theory pro with PIDs?
 How could I not play by opening and closing windows to see how the temp/humidity that [the PicoW and/or the ESP32 are pusshing via MQTT](https://github.com/JAlcocerT/RPi/tree/main/Z_MicroControllers/dht-webapp)
 
 Yea, that kind of [setup that you do when you are so bored](https://jalcocert.github.io/JAlcocerT/plants-102-and-iot/#current-setup-mqtt-dht22-pgsql).
-
 
 Then...for some reason, I thought about [calculus](https://jalcocert.github.io/JAlcocerT/calculus-101/) with its [ODE's](https://jalcocert.github.io/JAlcocerT/calculus-101/#ode---ordinary-differential-equations), control theory, the frequency domain and transfer functions...
 
@@ -37,19 +35,17 @@ what?
 
 The relationship between the sensors, the window motor, and the air inside is a classic example of **Control Theory**, which is a major branch of **Systems Theory**.
 
-
 {{< callout type="warning" >}}
 You might travel to the world of frequencies and [FFT](https://jalcocert.github.io/JAlcocerT/inline-4-engine-balance/#fast-fourier-transform)
 {{< /callout >}}
 
-
-Here is how the two relate to your greenhouse project:
-
----
+Here is how the two relate to a greenhouse project:
 
 1. Systems Theory: The "Big Picture"
 
-Systems theory is the study of how different parts interact to create a whole. In your case, the "System" isn't just the greenhouse; it's an interconnected web:
+Systems theory is the study of how different parts interact to create a whole. 
+
+In your case, the "System" isn't just the greenhouse; it's an interconnected web:
 
 * **The Environment:** Sun, outside wind, and ambient temperature.
 * **The Plant:** The physical structure and the actual biological plants (which breathe and release moisture).
@@ -63,7 +59,9 @@ Systems theory helps you understand that you can't change one knob without affec
 
 2. Control Theory: The "Action"
 
-Control theory is the math and logic used to make that system behave the way you want. It focuses on the **Feedback Loop**.
+Control theory is the math and logic used to make that system behave the way you want.
+
+It focuses on the **Feedback Loop**.
 
 In your greenhouse, you are building a **Closed-Loop System**:
 1.  **Sense:** The sensors measure the current state.
@@ -90,7 +88,10 @@ The **Transfer Function** is exactly that: a mathematical bridge that moves you 
 Here’s why we do that:
 
 1. Why Frequency Space? (The Laplace Transform)
-In the real world (Time Domain), your greenhouse temperature changes according to an ODE. Solving those usually involves integration, which is a pain. 
+
+In the real world (Time Domain), your greenhouse temperature changes according to an ODE.
+
+Solving those usually involves integration, which is a pain. 
 
 By using the **Laplace Transform**, we swap the time variable ($t$) for a complex frequency variable ($s$). 
 * **Derivatives** in time become **multiplication** by $s$.
@@ -127,12 +128,13 @@ Even if you never write the $G(s)$ equation, you are "feeling out" the frequency
 * If you increase the **Integral (I)** term, you are improving the "Low Frequency" accuracy (making sure the temp hits the target eventually).
 * If you increase the **Derivative (D)** term, you are trying to predict "High Frequency" changes (catching the temp before it overshoots).
 
-
-## Why SISO is the "Gold Standard" for Beginners
+**Why SISO is the "Gold Standard" for Beginners**
 
 If you can treat your greenhouse as a **SISO** system, your life becomes much easier. 
 
-Even if you have humidity sensors, many people choose to "ignore" them for the primary control logic and just run a **SISO PID loop** for temperature. They then treat humidity as a **"Safety Override"** (e.g., "If humidity > 90%, open windows regardless of what the temp PID says").
+Even if you have humidity sensors, many people choose to "ignore" them for the primary control logic and just run a **SISO PID loop** for temperature. 
+
+They then treat humidity as a **"Safety Override"** (e.g., "If humidity > 90%, open windows regardless of what the temp PID says").
 
 ### The "Transfer Function" Concept
 
@@ -140,23 +142,21 @@ In a SISO system, control theorists often look for the **Transfer Function**. Th
 
 $$G(s) = \frac{Output(s)}{Input(s)}$$
 
+Even without the math, you are essentially trying to "find" this relationship by tuning your PID gains. 
 
+You're asking: *"If I move the window 10%, how many degrees does the temperature drop?"* 
 
-Even without the math, you are essentially trying to "find" this relationship by tuning your PID gains. You're asking: *"If I move the window 10%, how many degrees does the temperature drop?"* That ratio is the heart of SISO control.
+That ratio is the heart of SISO control.
 
-
----
-
-## 3. The "Black Box" vs. "White Box"
+3. The "Black Box" vs. "White Box"
 
 Do you need the equations at all? It depends on which box you pick:
 
 * **White Box (Model-Based):** You use ODEs because you know exactly how the system works internally. You have equations for the thermal conductivity of the glass and the airflow of the vents.
 * **Black Box (Data-Driven):** This is what you are doing with a PID. You don't care about the internal physics equations; you just watch the input (sensor) and the output (window) and adjust the "gains" until it works.
 
----
+4. Why this matters for your Greenhouse
 
-## 4. Why this matters for your Greenhouse
 Because you are dealing with two variables (Temp and Humidity) but only one primary tool (the Windows), you are entering the world of **MIMO (Multiple-Input Multiple-Output)** control.
 
 If you just use a simple PID for temperature, your humidity might go crazy. Control theory offers a few "hacks" for this without needing hard math:
@@ -298,7 +298,13 @@ If you try to run two separate PIDs—one for temp and one for humidity—using 
 
 This is the jump from a **Simple Feedback Controller** to **Feedforward Control**.
 
-In a standard PID loop (Feedback), the controller is "reactive." It waits for the humidity to change, realizes there is an error, and then moves the window. The problem? By the time the sensor sees the spike, your plants are already damp.
+In a standard PID loop (Feedback), the controller is "reactive." 
+
+It waits for the humidity to change, realizes there is an error, and then moves the window. 
+
+The problem?
+
+By the time the sensor sees the spike, your plants are already damp.
 
 By measuring the outside temperature and humidity, you are adding "Intelligence" to the system so it can anticipate trouble before it happens.
 
@@ -313,15 +319,27 @@ In control theory, **Feedforward** is an open-loop path that adjusts the output 
 
 2. Dealing with "Coupled" Variables
 
-The reason a "seasonal setup" is usually a bad idea: **the physics change.** In the winter, a 1-inch gap in the window might drop the humidity by 20% in one minute because the cold air is so dry. In the summer, that same 1-inch gap might do nothing. This is known as a change in **System Gain**.
+The reason a "seasonal setup" is usually a bad idea: **the physics change.**
+
+In the winter, a 1-inch gap in the window might drop the humidity by 20% in one minute because the cold air is so dry.
+
+In the summer, that same 1-inch gap might do nothing.
+
+This is known as a change in **System Gain**.
 
 Instead of a seasonal switch, you can use your sensors to calculate the **Delta ($\Delta$)**:
 * **$\Delta$ Temperature:** (Inside Temp - Outside Temp)
 * **$\Delta$ Humidity:** (Inside Humidity - Outside Humidity)
 
-And add the **wind**. The same gap lets much more air in on a windy day, whatever the temperatures say.
+And add the **wind**.
 
-You can use these deltas to "scale" your PID. If the Delta is huge, you turn the PID "Gain" ($K_p$) down so the window doesn't move too aggressively. If the Delta is small, you turn the Gain up so the window moves more to get the same effect.
+The same gap lets much more air in on a windy day, whatever the temperatures say.
+
+You can use these deltas to "scale" your PID.
+
+If the Delta is huge, you turn the PID "Gain" ($K_p$) down so the window doesn't move too aggressively.
+
+If the Delta is small, you turn the Gain up so the window moves more to get the same effect.
 
 3. The "Psychrometric" Logic
 
@@ -336,7 +354,9 @@ VPD tells you exactly how much "drying power" the air has.
 
 4. Should you do it?
 
-**Yes.** Measuring the outside "State" makes your system significantly more stable. 
+**Yes.**
+
+Measuring the outside "State" makes your system significantly more stable. 
 
 It prevents the "Hunting" behavior where the windows swing open and shut because the controller was surprised by how cold or dry the outside air was.
 
@@ -350,7 +370,9 @@ The bigger the difference, the more each centimetre of window does, so the gain 
 If you have an anemometer, scale it by the air that each opening lets in too:
 `Kp = Kp * reference_flow / max(flow_per_opening(wind, inside_temp - outside_temp), min_flow)`
 
-On a simulated cold and windy day, dividing by the temperature difference alone was not enough: the loop was still unstable. With the air flow included, the motor travelled 0.2 strokes in 5 hours instead of the 7.4 of a fixed gain.
+On a simulated cold and windy day, dividing by the temperature difference alone was not enough: the loop was still unstable. 
+
+With the air flow included, the motor travelled 0.2 strokes in 5 hours instead of the 7.4 of a fixed gain.
 
 This is **gain scheduling**. Nothing is learnt, it is a rule you write.
 
@@ -370,7 +392,9 @@ So who should control what? The obvious answer is window for temperature, mister
 
 ![Which knob should control temperature, against the outdoor temperature](/blog_img/mechanics/greenhouse-pairing.png)
 
-The *relative gain* says how well a knob and a measurement go together. Above 0.5 the window should take the temperature, below 0.5 it should not.
+The *relative gain* says how well a knob and a measurement go together. 
+
+Above 0.5 the window should take the temperature, below 0.5 it should not.
 
 Above roughly 23 °C it is better to **swap them**: the window looks after dryness and the mister after temperature.
 
@@ -470,7 +494,9 @@ Both had to keep the house at about 19.5 °C or more, with a made-up tariff of 0
 | Underfloor | 58.9 € | 48.5 € | -18% |
 | Underfloor + 3 kWp solar | 51.1 € | 41.5 € | -19% |
 
-The slower the house, the more it pays to know the future. A floor that needs hours to react has to be kept too warm all the time, just in case.
+The slower the house, the more it pays to know the future. 
+
+A floor that needs hours to react has to be kept too warm all the time, just in case.
 
 This is the best case: the weather forecast is perfect and the controller knows the house well. 
 
@@ -829,7 +855,10 @@ The terminology usually changes based on what you are trying to measure:
 | **Common Plot** | **Bode Plot** (Magnitude & Phase vs. Freq). | **Root Locus**, Nyquist, or Bode. |
 
 3. Is it the same "Nyquist"?
-**Yes, absolutely.** The Nyquist stability criterion used in control theory is directly applicable to the FRFs we’ve been discussing.
+
+**Yes, absolutely.**
+
+The Nyquist stability criterion used in control theory is directly applicable to the FRFs we’ve been discussing.
 
 In Control Theory, you use a **Nyquist Plot** (a polar plot of the Transfer Function) to see if the system will become unstable (go "infinite") when you close a feedback loop.
 
@@ -852,7 +881,6 @@ To ensure that the LMS algorithm doesn't blow up (as seen in the "instability" d
 * **FRF:** The "Slice" of the transfer function that tells you how the system vibrates at specific frequencies.
 * **Nyquist:** The tool used to make sure your **Active Damping** (Mechatronics) doesn't turn your engine into a giant, oscillating mechanical disaster.
 
-
 | | **FRF (mechanical / NVH)** | **Transfer function (control)** |
 |---|---|---|
 | Domain | `jω` only (steady state) | full `s`-plane (transient + steady) |
@@ -860,14 +888,14 @@ To ensure that the LMS algorithm doesn't blow up (as seen in the "instability" d
 | What you study | resonances, modal damping, frequency content | stability, gain margin, transient response |
 | Common plot | Bode (magnitude / phase vs frequency) | Bode, Nyquist, root locus |
 
-*Slight nuance worth being honest about:* "FRF = experimental" is the
-industry default (NVH engineers measure them in the lab) but not a
-rule. Our `T(ω)` and `H_cabin(ω)` are FRFs derived analytically from
-linear models — same mathematical object as a measured FRF, just a
-different origin. Conversely, control engineers do measure transfer
-functions experimentally too (system identification).
+*Slight nuance worth being honest about:* 
 
-### margen de fase
+"FRF = experimental" is the industry default (NVH engineers measure them in the lab) but not a
+rule. 
+
+Our `T(ω)` and `H_cabin(ω)` are FRFs derived analytically from linear models — same mathematical object as a measured FRF, just a different origin. Conversely, control engineers do measure transfer functions experimentally too (system identification).
+
+### Phase Margin
 
 The phase margin (*margen de fase*) answers: **how much more delay can my loop take before it goes crazy?**
 
@@ -891,7 +919,11 @@ As the loop is a product, the phases just add up. For [the heat pump](#controlli
 | **Total** | **-120°** |
 | **Phase margin** | **60°** |
 
-Those 60° are 27 more minutes of delay. The **gain margin** is the same idea with size: multiply the gain by 2.67 and it starts oscillating. The time simulation starts to diverge at that same gain.
+Those 60° are 27 more minutes of delay.
+
+The **gain margin** is the same idea with size: multiply the gain by 2.67 and it starts oscillating. 
+
+The time simulation starts to diverge at that same gain.
 
 ### Bode vs Nyquist
 
@@ -914,7 +946,6 @@ In theory, a PID can be thought of as a **mathematical processor** that sits bet
 
 In practice, it can take several physical forms depending on how high-tech you want to go.
 
-
 1. What a PID "Looks Like" Mathematically
 
 If you looked inside the "brain" of a PID controller, you would see three parallel paths.
@@ -923,7 +954,7 @@ Each path takes the **Error signal** ($e(t) = \text{Setpoint} - \text{Measured V
 
 * **The P-Branch:** Multiplies the error by a constant ($K_p$). It is the "Direct Action."
 * **The I-Branch:** Integrates the error over time ($K_i \int e(t) dt$). It is the "Memory."
-* **The D-Branch:** Calculates the rate of change of the error ($K_d \frac{de}{dt}$). It is the "Prediction."
+* **The D-Branch:** Calculates the rate of change of the error ($K_d \frac{de}{dt}$). It is the "Prediction"
 
 They are then summed together to create the **Control Signal ($u(t)$)**.
 

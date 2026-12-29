@@ -450,7 +450,7 @@ Why not all devices?
 
 Well, some apps, like Disney Plus can complain that you are not were you should be or they somehow realize that you are using a VPN. Probably they have some list of IPs or the [name of typical providers](https://jalcocert.github.io/JAlcocerT/private-dns-with-docker/#proton-for-all).
 
-I can imagine thats sth you can avoid with a VPS and wgeasy.
+I can imagine thats sth you can avoid with a VPS and [wgeasy](https://github.com/JAlcocerT/Home-Lab/tree/main/wg-easy).
 
 Also used this chance to improve the most brittle part of a homelab, the DNS setup: `https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns`
 
@@ -471,11 +471,9 @@ Ive been wondering to bring the setup to the homelab and use it from the router 
 
 Ive tested for few weeks first within Omarchy, asking codex to add to blacklist strange DNS queries programmaticaly
 
-
 ---
 
 ## FAQ
-
 
 * https://github.com/mortennordbye/homelab
 * https://github.com/lfnovo/open-notebook
@@ -646,9 +644,13 @@ https://www.youtube.com/watch?v=dd8lXZEvdXM -->
 
 #### W per m3 per K
 
-A really **nice KPI** to abstract the energetic efficiency of a home is this one:
+A really **nice KPI** to abstract the energetic efficiency of a home is this one: W/Km3
 
 That replies to: how much power do you need to spend over a certain volume to keep a delta of temperature with the exterior
+
+{{< callout type="info" >}}
+You can measure it with [such script](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2/z-setups/room_dht_usb), or do a test with a estufa
+{{< /callout >}}
 
 Nice and simple, isnt it?
 

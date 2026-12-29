@@ -1,16 +1,11 @@
 ---
 title: "What a Year...2026"
-date: 2026-12-25
+date: 2026-12-29
 draft: false
 tags: ["Year-Review","FY26","Looking back","Learnings"]
 description: 'Flee, my friend, into your solitude! I see you stung by poisonous flies'
 url: 'tech-recap-2026'
 ---
-
-
-Do we really need `betterpic` and similar tools?
-
-Or have they been superseeded by image 2 [from openai](https://developers.openai.com/cookbook/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations?site_locale=en)?
 
 **TL;DR**
 

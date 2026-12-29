@@ -1,6 +1,6 @@
 ---
 title: "Just SelfHosted"
-date: 2026-12-20
+date: 2026-12-27
 draft: false
 tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs","Proton CLI 2 Desktop"]
 description: 'Selfhosting in the AI era.'
@@ -15,6 +15,10 @@ Five (+) years with selfhosting...
 
 * Why Im writting this post: *bc i wanted to put together technitium DNS into my cable modem, bring security to the homelab and hhtps/ssl/authentication to the energy points im capturing in my home automation DIY app*
 * What Ive learnt with it: *ive ended up creating a desktop rust app for battery and another for proton drive cli, consolidated 2026 PoCs into pwas and giving you an [energy tldr](#energy-tldr)*
+
+Do we really need `betterpic` and similar tools?
+
+Or have they been superseeded by image 2 [from openai](https://developers.openai.com/cookbook/examples/multimodal/transparent-image-assets-for-campaigns-and-presentations?site_locale=en)?
 
 https://www.youtube.com/@QuantumMakers
 
@@ -817,7 +821,7 @@ The overall picture if you move around with an ICE engine instead of [exploring 
 
 [Some ppl](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) overpay for solar setup, which reduces ROI and missallocate resources that could be directed towards a battery to help [in case of blackouts](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#blackout-prep-work)
 
-After testing a 230$ [small bluetti](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) during a trip and later repurpusing it as home UPS for the homelab, I can say im happy with that setup that could last for a working day of ~2 laptops.
+After testing a 230$ [small 288wh bluetti](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) during a trip and later repurpusing it as home UPS for the homelab, I can say im happy with that setup that could last for a working day of ~2 laptops.
 
 {{< callout type="info" >}}
 The ~2000kwh/month figure I got from [this post](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#solar) still dont make sense to me, *even for the US* and accounting for the 3 above sections
@@ -837,25 +841,38 @@ To prove this, I got a ecoflow stream max with 1.92kwh for ~500$, with the idea 
 
 #### Energy Daily Pattern and Infra
 
-After measuring for a while at `https://iot.casa.jalcocertech.com/`, can I infer some of the consumption patterns as a sum of series?
+After measuring and [ingesting](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-shelly-learnings.md) for a while at `https://iot.casa.jalcocertech.com/`, can I [infer](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-shelly-patterns.md) some of the consumption patterns as a sum of series?
+
+Say thanks to **Fourier** for this: P(h) ≈ 150 + 90·cos(2π(h−13.1)/24) + 40·cos(2π(h−9.1)/12) + 31·cos(2π(h−1.5)/8)  + 24·cos(2π(h−2.8)/6) `http://192.168.1.2:3038/?range=7d&tab=insights`
 
 A fridge is quite predictable, a work week kind of is and washing machines and kettles could also be modelled to match your energy lifestyle
 
+> Making use of the ~72mb out of 80mb/day that the shelly pushes and ive recently improved :)
+
+```sh
+docker builder prune
+#docker tag iot-dashboard-v2:before-summary-cache-20261229 iot-dashboard-v2:202620
+cd ./iot-dashboard-v2
+python3 scripts/battery_pv_sim.py --from 2027-06-01 --to 2027-08-31
+```
+
 Why bother?
 
-Well, you will avoid overexpending money
+Well, you will avoid overexpending money if you [check for viability first](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md)
 
 And be able to get a pareto view of the cost to get that 80% of your demand covered, compare it with that 90%+ or for the nerds, for that 99% one on a daily scale
 
 {{< callout type="warning" >}}
-Long tail distribution, [Pareto](https://jalcocert.github.io/JAlcocerT/powerlaw-and-series-with-python/#power-law--pareto) and diminishing returns alert!
+Long tail distribution, [Pareto](https://jalcocert.github.io/JAlcocerT/powerlaw-and-series-with-python/#power-law--pareto) and ![diminishing returns](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#diminishing-returns) alert!
 {{< /callout >}}
 
-This all started with a questions and with:
+The sweet spot depends [on the city you are](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-roi-warsaw-sevilla.png) as latitude and radiation matters
+
+Anyways, just dont overshoot the size of the infra, assume it lasts 10y and model your [net gain](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#best-setup-in-each-place-if-it-lasts-exactly-10-years) and just forget about anything that is not [kwh, costs](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#what-each-kwh-costs) and IRR
+
+This all started with a questions and with: `https://go-solar.pages.dev/`
 
 ![alt text](/blog_img/data-experiments/gosolar-eu-ui.png)
-
-
 
 #### Serverless
 
