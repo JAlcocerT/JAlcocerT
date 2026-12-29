@@ -14,7 +14,7 @@ Five (+) years with selfhosting...
 **Intro**
 
 * Why Im writting this post: *bc i wanted to put together technitium DNS into my cable modem, bring security to the homelab and hhtps/ssl/authentication to the energy points im capturing in my home automation DIY app*
-* What Ive learnt with it: *ive ended up creating a desktop rust app for battery and another for proton drive cli, consolidated 2026 PoCs into pwas*
+* What Ive learnt with it: *ive ended up creating a desktop rust app for battery and another for proton drive cli, consolidated 2026 PoCs into pwas and giving you an [energy tldr](#energy-tldr)*
 
 https://www.youtube.com/@QuantumMakers
 
@@ -785,6 +785,8 @@ pie title Monthly Electricity (Kwh)
     "Other / Occasional Loads" : 5
 ```
 
+Some fridges are 0.5kwh a day, older ones ~1,25kwh+
+
 2. **Temperature** regulation: aka heat, AC, hot water...
 
 For a 70m2 i was using ~37kwh/year to maintain a ~confortable temp with 1kw during winter months, [this kpi](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#w-per-m3-per-k) had help of surrounded neighbours
@@ -795,18 +797,11 @@ For a 70m2 i was using ~37kwh/year to maintain a ~confortable temp with 1kw duri
 
 3. **Transport**: in case that you charge an EV at home, [from ~12.9 kWh/100 km](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#energy-data-points) of the cupra i measured to ~20kWh/100 km @ 70 km/h avg if you go faster in less ideal conditions or say a diesel of ~5l/100km would be ~50kw at 100km/h, aka 50kwh/100 km
 
-In spain, the avg car does 10k km a year, hence 500 kwh/month
+In spain, the avg car does 10k km a year, hence 500 kwh/month, which can be same as a home dedicates for electrical and temp regulation together
 
-{{< callout type="info" >}}
-The ~2000kwh/month figure I got from [this post](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#solar) still dont make sense to me, *even for the US* and accounting for the 3 above sections
-{{< /callout >}}
+Doing small routes doesnt help, as an ICE has to heat up the block, the water (at a [rate of ~3C/min](https://github.com/JAlcocerT/poc/blob/main/obd-logger/z-learnings.md)) and oil...
 
-[Some ppl](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) overpay for solar setup, which reduces ROI and missallocate resources that could be directed towards a battery to help [in case of blackouts](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#blackout-prep-work)
-
-
-{{< callout type="info" >}}
-The overall picture if you move around with an ICE engine instead of [exploring the world with a bike](https://jalcocert.github.io/JAlcocerT/blog/summary23/)
-{{< /callout >}}
+QQ for you: are you having unconfortable temps at home, yet going nowhere with you car? 
 
 ```mermaid
 pie title Sample Yearly Energy Spent kwh
@@ -816,9 +811,51 @@ pie title Sample Yearly Energy Spent kwh
          "Transport" : 5000
 ```
 
+{{< callout type="info" >}}
+The overall picture if you move around with an ICE engine instead of [exploring the world with a bike](https://jalcocert.github.io/JAlcocerT/blog/summary23/)
+{{< /callout >}}
+
+[Some ppl](https://jalcocert.github.io/JAlcocerT/how-to-check-hot-pump-viability/#the-experiment) overpay for solar setup, which reduces ROI and missallocate resources that could be directed towards a battery to help [in case of blackouts](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#blackout-prep-work)
+
+After testing a 230$ [small bluetti](https://jalcocert.github.io/JAlcocerT/understanding-batteries/#bluetti) during a trip and later repurpusing it as home UPS for the homelab, I can say im happy with that setup that could last for a working day of ~2 laptops.
+
+{{< callout type="info" >}}
+The ~2000kwh/month figure I got from [this post](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#solar) still dont make sense to me, *even for the US* and accounting for the 3 above sections
+{{< /callout >}}
+
+For a home that does ~100kwh/month or 3.5kwh a day: a small battery and one panel can reduce most of your load to the electrical network
+
+Most, aka 80% a year, backed with data: https://www.jalcocertech.com/tools/solar-water/?lat=40.42&lon=-3.70&name=Madrid
+
+To prove this, I got a ecoflow stream max with 1.92kwh for ~500$, with the idea to pair it with the [Shelly EM50](https://jalcocert.github.io/JAlcocerT/selfhosting-energy-monitoring/#shelly) that i got to measure my daily consumption patterns, 
+
+> not the [3EM](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy), for a zero-export setup, for which i read that HA and `https://github.com/sdeigm/uni-meter` are helpful
+
 > Depending on [the country](https://github.com/JAlcocerT/poc/tree/main/aerothermics/z-facturas-es) and [home](https://github.com/JAlcocerT/poc/tree/main/aerothermics/video-two-homes), you could get ~2500kwh electr + some gas for hot water
 
-> > You could also realize that you are using 700kwh for ac a summer, aka moving ~25kwh/day of heat to the outside, but you are getting ~1.5kw/m2 in 
+> > You could also realize that you are using 700kwh for AC a summer, aka moving ~25kwh/day of heat to the outside, but you are getting ~1.5kw/m2 in, hence...the house is an oven
+
+#### Energy Daily Pattern and Infra
+
+After measuring for a while at `https://iot.casa.jalcocertech.com/`, can I infer some of the consumption patterns as a sum of series?
+
+A fridge is quite predictable, a work week kind of is and washing machines and kettles could also be modelled to match your energy lifestyle
+
+Why bother?
+
+Well, you will avoid overexpending money
+
+And be able to get a pareto view of the cost to get that 80% of your demand covered, compare it with that 90%+ or for the nerds, for that 99% one on a daily scale
+
+{{< callout type="warning" >}}
+Long tail distribution, [Pareto](https://jalcocert.github.io/JAlcocerT/powerlaw-and-series-with-python/#power-law--pareto) and diminishing returns alert!
+{{< /callout >}}
+
+This all started with a questions and with:
+
+![alt text](/blog_img/data-experiments/gosolar-eu-ui.png)
+
+
 
 #### Serverless
 

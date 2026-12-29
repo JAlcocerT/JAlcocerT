@@ -312,6 +312,7 @@ Heat water and storage it for consumption?
 
 You can charge your fpv batteries, like the 4s ovonic I got of 1300mah aka 19.2wh
 
+Also, charge bluetti's or ecoflows that would feed your homelab or fridge during the night.
 
 ---
 
@@ -451,9 +452,11 @@ Well, some apps, like Disney Plus can complain that you are not were you should 
 
 I can imagine thats sth you can avoid with a VPS and wgeasy.
 
-Also used this chance to improve the DNS setup:
+Also used this chance to improve the most brittle part of a homelab, the DNS setup: `https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns`
 
-* `https://docs.gl-inet.com/router/en/4/features_update/firmware_v4.11/#dns`
+{{< callout type="warning" >}}
+You cant have one glintet as repeater of the other with the same 192.168.1.1 as gw admin, swap one of them for other like 192.168.2.1
+{{< /callout >}}
 
 
 #### x DNS
