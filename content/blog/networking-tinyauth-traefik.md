@@ -387,7 +387,7 @@ I have [vibe coded](https://jalcocert.github.io/JAlcocerT/vide-coding/#windsurf)
 It's the **3 body problem**, baby!
 
 {{< cards >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/" title="Three Body x Flas" image="/blog_img/dev/flask-vibe-coded.png" subtitle="Flask web app 101 | Blog Post" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/" title="Three Body x Flask" image="/blog_img/dev/flask-vibe-coded.png" subtitle="Flask web app 101 | Blog Post" >}}
   {{< card link="https://github.com/JAlcocerT/ThreeBodies" title="Three Bodies Web App" image="/blog_img/apps/gh-jalcocert.svg" subtitle="Flask Web App to test Traefik x TinyAuth" >}}
 {{< /cards >}}
 
@@ -407,7 +407,7 @@ Add the link as per your subdomain: https://tinyauth.jalcocertech.com/api/oauth/
 
 ![Github OAUTH](/blog_img/selfh/https/TinyAuth/gh-oauth-apps.png)
 
-2. Then, registre the application. Get its ID and and its client secret:
+2. Then, registre the application. Get its ID and and its `client secret`:
 
 ![Github Secret](/blog_img/selfh/https/TinyAuth/gh-client-secret.png)
 

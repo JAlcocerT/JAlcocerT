@@ -704,6 +704,8 @@ You cant have an AI business without a data first business.
 
 99. ~~Duckdb x motherduck...~~ For OLAP workloads , you can have a look to duckdb
  
+> Using [these **brand assets**](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together some goodies at [/talks](https://consulting.jalcocertech.com/talks/)
+
 #### Closed Projects
 
 Aka ~~,failed apps'~~: *projects where i ~~just~~ learnt*
@@ -1317,7 +1319,7 @@ Else, use a PaaS or watch a yt tutorial to setup wordpress and deal with PHP :)
 1. Promoting what I do via youtube/jalcocertech.com/fossengineer. *Curated niche posts, expanding knowledge I already gained here*
 2. Share and resonate with new peers on reddit/twitter/youtube/whatever forums. Its not ycombinator, nor producthunt but its sth
 3. New workflows and wraps are nice, but just over things that are worth doing. *Lean: DELETE before you Automate.*
-4. Build real stuff. 3d prints or metal with CNC like a Makera carvera air and what not
+4. Build real stuff. [3d prints](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#why-i-wont-buy-one) or metal with CNC like a Makera carvera air and what not
 
 ### Discovery of the Years
 

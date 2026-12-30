@@ -3,7 +3,7 @@ title: "Just SelfHosted"
 date: 2026-12-27
 draft: false
 tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs","Proton CLI 2 Desktop"]
-description: 'Selfhosting in the AI era.'
+description: 'Selfhosting in the AI era. With energy consumption insights.'
 url: 'selfhosting-and-servers-review'
 ---
 
@@ -245,7 +245,11 @@ But Traefik was a nice local setup for https and bring compatibility with TinyAu
 Create the **A DNS Record** pointing to the Pi home address BEFORE spinning the Traefik container!
 {{< /callout >}}
 
-ppl are talking well about pocketID v3: `https://techhut.tv/pocket-id-v3-immich`
+ppl are talking well about [pocketID v3](https://pocket-id.org/docs/client-examples): `https://techhut.tv/pocket-id-v3-immich`
+
+{{< callout type="info" >}}
+[Having tinyauth](https://jalcocert.github.io/JAlcocerT/testing-tinyauth/) working [with traefik](https://fossengineer.com/selfhosting-traefik/) with [gh oauth](https://jalcocert.github.io/JAlcocerT/testing-tinyauth/#traefik-x-tinyauth-x-flask) and what not, was a ~ weekend morning spent last year, now, its just 5 min and asking to [get it done](https://fossengineer.com/selfhosting-iot-dashboard-tailscale-traefik-tinyauth/)
+{{< /callout >}}
 
 
 
@@ -464,9 +468,7 @@ xychart
   >}}
 {{< /hextra/feature-grid >}}
 
-### Tech Talks
 
-Using [these **brand assets**](https://github.com/JAlcocerT/poc/tree/main/zzz-outbound) Ive put together one more [talk](https://consulting.jalcocertech.com/talks/)
 
 ---
 
@@ -528,7 +530,7 @@ Among VPS's I tried: hetzner, DO, ...
 
 Ive come up with some [interesting CI/CD worfklows](https://www.jalcocertech.com/blog/github-actions-one-person-business/), beyond the classic build images for your homelab 
 
-Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/)
+Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/). Or with [Endurain](https://fossengineer.com/selfhosting-endurain-fitness-tracking/) if you are trainning and want to get personalized plans around your rythm, heart and Garmin synced data.
 
 Wondering which [OS to get started](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/#which-linux-to-get-started)?
 
@@ -843,11 +845,11 @@ To prove this, I got a ecoflow stream max with 1.92kwh for ~500$, with the idea 
 
 After measuring and [ingesting](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-shelly-learnings.md) for a while at `https://iot.casa.jalcocertech.com/`, can I [infer](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-shelly-patterns.md) some of the consumption patterns as a sum of series?
 
-Say thanks to **Fourier** for this: P(h) ≈ 150 + 90·cos(2π(h−13.1)/24) + 40·cos(2π(h−9.1)/12) + 31·cos(2π(h−1.5)/8)  + 24·cos(2π(h−2.8)/6) `http://192.168.1.2:3038/?range=7d&tab=insights`
+Say thanks to **Fourier** for this: P(h) ≈ 150 + 90·cos(2π(h−13.1)/24) + 40·cos(2π(h−9.1)/12) + 31·cos(2π(h−1.5)/8)  + 24·cos(2π(h−2.8)/6), that ive mapped to ~~http://192.168.1.2:3038~~ `https://iot.casa.jalcocertech.com/?range=7d&tab=insights`
 
 A fridge is quite predictable, a work week kind of is and washing machines and kettles could also be modelled to match your energy lifestyle
 
-> Making use of the ~72mb out of 80mb/day that the shelly pushes and ive recently improved :)
+> Making use of the ~72mb out of 80mb/day that the shelly EM pushes and ive recently improved :)
 
 ```sh
 docker builder prune
@@ -868,11 +870,18 @@ Long tail distribution, [Pareto](https://jalcocert.github.io/JAlcocerT/powerlaw-
 
 The sweet spot depends [on the city you are](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-roi-warsaw-sevilla.png) as latitude and radiation matters
 
-Anyways, just dont overshoot the size of the infra, assume it lasts 10y and model your [net gain](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#best-setup-in-each-place-if-it-lasts-exactly-10-years) and just forget about anything that is not [kwh, costs](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#what-each-kwh-costs) and IRR
+Anyways, just dont overshoot the size of the infra, assume it lasts 10y and model your [net gain](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#best-setup-in-each-place-if-it-lasts-exactly-10-years) and just forget about anything that is not [BASED](https://jalcocert.github.io/JAlcocerT/thermodynamics/) thermodynamics [kwh, costs](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#what-each-kwh-costs) and IRR
 
 This all started with a questions and with: `https://go-solar.pages.dev/`
 
-![alt text](/blog_img/data-experiments/gosolar-eu-ui.png)
+<!-- ![alt text](/blog_img/data-experiments/gosolar-eu-ui.png) -->
+
+{{< cards >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/" title="Three Body x Flask" image="/blog_img/dev/flask-vibe-coded.png" subtitle="Flask web app - Vibe coded Q2 2025 | Blog Post" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/heat-transfer-ice/#solar-thermal-power" title="Three Body x Flask" image="/blog_img/data-experiments/gosolar-eu-ui.png" subtitle="Go Solar PoC - Vibe coded Q2 2026 | Blog Post" >}}
+{{< /cards >}}
+
+> People go to places like `PVWatts`, i just prefered to check my own and be a nerdy with FFT 
 
 #### Serverless
 

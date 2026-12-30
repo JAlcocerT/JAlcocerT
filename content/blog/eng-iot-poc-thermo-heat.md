@@ -159,9 +159,7 @@ docker logs emqx -f
 * https://github.com/JAlcocerT/RPi/tree/main/Z_MicroControllers/ESP32/esp32-c/mqtt-dht11-dashboard
 * https://github.com/JAlcocerT/RPi/blob/main/Z_MicroControllers/ESP32/esp32-c/esp32-dht11-mqtt-emqx.cpp
 
-https://www.youtube.com/shorts/ZcsaFZgWoEc
-
-Coming from https://jalcocert.github.io/JAlcocerT/thermodynamics/ and from https://jalcocert.github.io/JAlcocerT/heat-transfer-ice/
+Coming from https://jalcocert.github.io/JAlcocerT/thermodynamics/ and particularly, from https://jalcocert.github.io/JAlcocerT/heat-transfer-ice/
 
 Where some magic happend: `https://go-solar.pages.dev/era5-cities/`
 
@@ -258,6 +256,8 @@ cd ./RPi/
 ---
 
 ## FAQ
+
+Are you here bc of turbos? there are few types, like VGT, twin scroll, electric...
 
 ### How much Tilt matters for PV
 
