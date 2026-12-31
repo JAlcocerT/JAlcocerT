@@ -2,7 +2,7 @@
 title: "Just SelfHosted"
 date: 2026-12-27
 draft: false
-tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs","Proton CLI 2 Desktop"]
+tags: ["DNS x SSL","Glances","BackUps x P2P","Nala","PWAs","Proton CLI 2 Desktop","degoog",""BitGauge,"LanSheriff"]
 description: 'Selfhosting in the AI era. With energy consumption insights.'
 url: 'selfhosting-and-servers-review'
 ---
@@ -125,6 +125,9 @@ Or your services & wifi
 
 ## Networking
 
+Ive recently said bye to the ISP router for good, inspired by [people who recommended separating the ONT](https://forocoches.com/foro/showthread.php?t=9997173) router and AP.
+
+
 * http://192.168.1.2:3034/hermesagent/pi-connectivity
 #http://192.168.1.2:3034/hermesagent/tr471-checks
 #http://192.168.1.2:3034/hermesagent/selfhosted-connectivity
@@ -152,6 +155,18 @@ Self-hosted homelab infrastructure visualizer — interactive network diagram wi
 `https://github.com/henrygd/beszel/releases/tag/v0.21.0`
 `https://beszel.dev/guide/wifi`
 
+Projects like https://github.com/leinardi/bitgauge make things interesting
+
+> Self-hosted, browser-based network speed test for LAN, homelab and VPN links.
+
+{{< cards cols="2" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/LanSheriff" title="LanSheriff 🐋 ↗" >}}
+  {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/bitgauge" title="bitgauge 🐋 ↗" >}}
+{{< /cards >}}
+
+The UI/X is very nice and I also tested lansherr, to see where my connections are going.
+
+
 ### DNS
 
 When sth fails at your homelab, [start looking at DNS](https://fossengineer.com/dns-domain-ops/).
@@ -164,7 +179,7 @@ But [technitium](https://fossengineer.com/selfhosting-technitium-dns/) has been 
 
 * `https://selfh.st/survey/2026-results/`
 
-Some DNS just in case that there is `https://hayahora.futbol/`, you can try [XDP](https://xdp.es/about) 
+Some DNS just in case that there is `https://hayahora.futbol/`, you can try [XDP](https://xdp.es/about) , bc of all the reasons explained [here by dev null](https://www.devnull.es/laliga-bloqueos-ip-webs-inocentes-ooni/)
 
 {{< callout type="warning" >}}
 Forcing [XDP via DoT](https://fossengineer.com/xdp-dns-linux/) allow to see all my sites under cf, with just regular DNS over UDP most of them. Just that when using the laptop under another CM without DoT was blocking my internet
@@ -187,6 +202,9 @@ Some ppl have put together tools around this `https://rafaelpfister.ch/en/consul
 ### Back-Ups
 
 Ive built on [top of proton cli a RUST desktop app](#protoncli-x-rust) to finally have one solution that is good enough to sync and see all online files.
+
+With WinSCP, i got up to 40MB/s while exchanging videos with my homelab, using sftpgo.
+
 
 
 #### Your Videos and Media
@@ -287,6 +305,9 @@ With android apps, the process [is around p12](https://www.jalcocertech.com/supp
   {{< filetree/file name="cf-token" >}}
 {{< /filetree/container >}}
 
+You can combine it with services like deGoog: https://degoog-org.github.io/community-extensions/
+
+Which will get you sth like: `https://degoog.casa.jalcocertech.com/settings/engines`
 
 {{< callout type="info" >}}
 http challenge will require portforwarding if you are behind a NAT, but **with DNS Challenge we are good to go!**
@@ -404,7 +425,15 @@ A fast lap is an optimization problem of minimizing t, while being constrained i
 
 ## Conclusions
 
-Ready for BUGmaggedon?
+Ready for BUGmaggedon? To be more security concious? 
+
+To mind your privacy and OSINT?
+
+At least, the cost per task will keep going doing `https://artificialanalysis.ai/`
+
+Thanks to that, [my homelab has evolved](https://github.com/JAlcocerT/Home-Lab/tree/main/z-homelab-setup/evolution) during the last year quite a lot.
+
+
 
 BLDC pump
 
@@ -530,7 +559,9 @@ Among VPS's I tried: hetzner, DO, ...
 
 Ive come up with some [interesting CI/CD worfklows](https://www.jalcocertech.com/blog/github-actions-one-person-business/), beyond the classic build images for your homelab 
 
-Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/). Or with [Endurain](https://fossengineer.com/selfhosting-endurain-fitness-tracking/) if you are trainning and want to get personalized plans around your rythm, heart and Garmin synced data.
+Location data can also be interesting and you can gather it with [Dawarich](https://fossengineer.com/selfhosting-dawarich/) or wanderer.
+
+With [Endurain](https://fossengineer.com/selfhosting-endurain-fitness-tracking/) if you are trainning and want to get personalized plans around your rythm, heart and Garmin synced data.
 
 Wondering which [OS to get started](https://jalcocert.github.io/JAlcocerT/selfhosted-apps-sept-2025/#which-linux-to-get-started)?
 
@@ -603,7 +634,9 @@ I dont know, but for homelabs seems like a good choice
 
 Recently I was doubting if upgrading my [x13](https://jalcocert.github.io/JAlcocerT/laptop-lenovo-thinkpad-x13-benchmark/#battery-life) and i avoided macbooks and went with a very nice Dell just to play around with Omarchy
 
-> As this is going fast, ppl seem to have managed to get omarchy to work in M1/2/3 sillicon :) 
+> As this is going fast, ppl seem to have managed to get [omarchy to work](https://github.com/omacom/try-omarchy/blob/main/manual/omarchy-on-a-mac.md) in M1/2/3 [sillicon](https://omarchy.org/news/2026/09/introducing-omarchy-m/) :) 
+
+> > You can [try Omarchy here](https://github.com/omacom/try-omarchy), while its plugin ecosystem just grows `https://omarchy.org/news/2026/12/the-second-plugin-competition-winners/`
 
 In the meantime, ive added [battery optimization](https://github.com/JAlcocerT/battery-rust) goodies
 
@@ -618,7 +651,6 @@ Get a nice browser like: [zen](https://jalcocert.github.io/JAlcocerT/selfhosted-
 {{< cards cols="1" >}}
   {{< card link="https://github.com/JAlcocerT/Home-Lab/tree/main/z-benchmarks" title="Benchmarks | Script ↗" >}}
 {{< /cards >}}
-
 
 ```sh
 #df -h #check space
@@ -773,7 +805,9 @@ If you are wondering why this is so much efficient than wifi, despite being in t
 
 > With a heat pump, with a COP of ~ x4 would be giving such return 
 
-2. 
+2. In South Spain, 4.4 Kwp can give you during December on a clear day 14Kwh (x3) while in summer can be ~x5/6
+
+3. You can see the price of energy `https://ahoraoluego.com/luz` and country level energy generation data `https://www.esios.ree.es/en`, if you have a huawei inverter, you can also export the data
 
 #### Energy TLDR
 
@@ -837,6 +871,8 @@ To prove this, I got a ecoflow stream max with 1.92kwh for ~500$, with the idea 
 
 > not the [3EM](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#energy), for a zero-export setup, for which i read that HA and `https://github.com/sdeigm/uni-meter` are helpful
 
+> > yep, im planning to add a solar panel and use the built in inverter of the ecoflow
+
 > Depending on [the country](https://github.com/JAlcocerT/poc/tree/main/aerothermics/z-facturas-es) and [home](https://github.com/JAlcocerT/poc/tree/main/aerothermics/video-two-homes), you could get ~2500kwh electr + some gas for hot water
 
 > > You could also realize that you are using 700kwh for AC a summer, aka moving ~25kwh/day of heat to the outside, but you are getting ~1.5kw/m2 in, hence...the house is an oven
@@ -865,7 +901,7 @@ Well, you will avoid overexpending money if you [check for viability first](http
 And be able to get a pareto view of the cost to get that 80% of your demand covered, compare it with that 90%+ or for the nerds, for that 99% one on a daily scale
 
 {{< callout type="warning" >}}
-Long tail distribution, [Pareto](https://jalcocert.github.io/JAlcocerT/powerlaw-and-series-with-python/#power-law--pareto) and ![diminishing returns](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#diminishing-returns) alert!
+Long tail distribution, [Pareto](https://jalcocert.github.io/JAlcocerT/powerlaw-and-series-with-python/#power-law--pareto) and [diminishing returns](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-viability.md#diminishing-returns) alert!
 {{< /callout >}}
 
 The sweet spot depends [on the city you are](https://github.com/JAlcocerT/poc/blob/main/iot-dashboard-v2/z-battery-pv-roi-warsaw-sevilla.png) as latitude and radiation matters
@@ -877,7 +913,7 @@ This all started with a questions and with: `https://go-solar.pages.dev/`
 <!-- ![alt text](/blog_img/data-experiments/gosolar-eu-ui.png) -->
 
 {{< cards >}}
-  {{< card link="https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/" title="Three Body x Flask" image="/blog_img/dev/flask-vibe-coded.png" subtitle="Flask web app - Vibe coded Q2 2025 | Blog Post" >}}
+  {{< card link="https://jalcocert.github.io/JAlcocerT/web-apps-with-flask/" title="Three Body x Flask" image="/blog_img/dev/flask-vibe-coded.png" subtitle="Vibe coded Q2 2025 | Blog Post" >}}
   {{< card link="https://jalcocert.github.io/JAlcocerT/heat-transfer-ice/#solar-thermal-power" title="Three Body x Flask" image="/blog_img/data-experiments/gosolar-eu-ui.png" subtitle="Go Solar PoC - Vibe coded Q2 2026 | Blog Post" >}}
 {{< /cards >}}
 

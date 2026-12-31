@@ -655,7 +655,7 @@ From that point I started making quick videos: from [intro to tech talks](https:
 
 19. How i [mapped a canbus](https://youtube.com/shorts/q-BlvhkLqcU) and failed to connect it properly to a car and [get signals](https://www.youtube.com/shorts/j3N4mu-YAaI) before [Spa](https://jalcocert.github.io/JAlcocerT/optimal-karting-line/#spa)
 
-20. I ended up learning quite a lot about electronics, sent to [manufacture my first pcb](https://github.com/JAlcocerT/poc/tree/main/iot-esp-water/esp32-cpp-mqtt-pump/power-stage-104) and wrap it all around the automatic watering setup, with [a dashboard](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2) ofc
+20. I ended up learning quite a lot about electronics, sent to [manufacture my first pcb](https://github.com/JAlcocerT/poc/tree/main/iot-esp-water/esp32-cpp-mqtt-pump/power-stage-104), which didnt [ended up in a car](https://community.aisler.net/t/my-first-pcb-ended-up-on-a-race-car/5769), but which i wrapped it all around the automatic watering setup, with [a dashboard](https://github.com/JAlcocerT/poc/tree/main/iot-dashboard-v2) ofc
 
 Ive also put a new `/note` section with zettlekasten notes based on my posts
 
@@ -1318,7 +1318,7 @@ Else, use a PaaS or watch a yt tutorial to setup wordpress and deal with PHP :)
 
 1. Promoting what I do via youtube/jalcocertech.com/fossengineer. *Curated niche posts, expanding knowledge I already gained here*
 2. Share and resonate with new peers on reddit/twitter/youtube/whatever forums. Its not ycombinator, nor producthunt but its sth
-3. New workflows and wraps are nice, but just over things that are worth doing. *Lean: DELETE before you Automate.*
+3. New workflows and wraps are nice, but just over things that are worth doing. *Lean: DELETE before you Automate.* Also before you [delegate, even to AI](https://larsfaye.com/articles/everyone-can-delegate-now-to-ai).
 4. Build real stuff. [3d prints](https://jalcocert.github.io/JAlcocerT/starting-with-3dprinting/#why-i-wont-buy-one) or metal with CNC like a Makera carvera air and what not
 
 ### Discovery of the Years

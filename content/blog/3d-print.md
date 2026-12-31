@@ -2,7 +2,7 @@
 title: "[Learning] 3D Printing and FEA"
 date: 2026-09-15
 draft: false
-tags: ["Tinkering IRL","Blender","Dron Stand","FreeCad x Calculix Beso"]
+tags: ["Tinkering IRL","Blender","Dron Stand","FreeCad x Calculix Beso","PETG vs PLA"]
 description: 'Toys? or Additive manufacturing at home?'
 url: '3d-printing-101'
 ---
@@ -23,6 +23,8 @@ What are you waiting for?
 ## Design Hello World
 
 Its not the time to talk about design for manufacturing (yet).
+
+People are doing interesting things with 3d prints [here](https://forocoches.com/foro/showthread.php?t=10192269) and [here](https://forocoches.com/foro/showthread.php?t=9050791)
 
 ### Design Files 101
 
